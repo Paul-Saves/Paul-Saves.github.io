@@ -2,6 +2,7 @@
 permalink: /team/
 layout: page
 title: Research Group & Supervision
+description: "Ph.D. supervision, doctoral and postdoctoral mentoring, alumni, and international research collaborators of Dr. Paul Saves."
 ---
 
 <div class="row fade-in">
@@ -109,7 +110,7 @@ title: Research Group & Supervision
           <ul class="list-unstyled text-secondary">
             <li class="mb-2"><i class="fas fa-check text-success mr-2"></i> <strong>Raul Carreira Rufato</strong> (M2, 2021), ISAE-SUPAERO. <em>Mixed-variable Gaussian processes.</em></li>
             <li class="mb-2"><i class="fas fa-check text-success mr-2"></i> <strong>Robin Grapin</strong> (M2, 2022), ISAE-SUPAERO. <em>Multi-objective Bayesian optimization.</em></li>
-            <li class="mb-2"><i class="fas fa-check text-success mr-2"></i> <strong>Hugo Reimereinger</strong> (M1, 2023), ISAE-SUPAERO. <em>Orthogonal decomposition for shock reconstruction.</em></li>
+            <li class="mb-2"><i class="fas fa-check text-success mr-2"></i> <strong>Hugo Reimeringer</strong> (M1, 2023), ISAE-SUPAERO. <em>Orthogonal decomposition for shock reconstruction.</em></li>
             <li class="mb-2"><i class="fas fa-check text-success mr-2"></i> <strong>Nicolas Gonel</strong> (M2, 2024), INSA Toulouse. <em>Periodic Gaussian processes.</em></li>
           </ul>
         </div>
@@ -129,9 +130,9 @@ title: Research Group & Supervision
       
       <div class="alert alert-info shadow-sm mb-3" role="alert" style="border-left: 4px solid #17a2b8; background-color: #e0f7fa; color: #0c5460;">
         <h4 class="alert-heading h6 font-weight-bold"><i class="fas fa-user-graduate mr-2"></i> PhD / Master Thesis Opportunities</h4>
-        <p class="small mb-2">All fully funded positions have been filled. No more positions are available at the moment.</p>
+        <p class="small mb-2">All currently funded positions have been filled.</p>
         <hr style="border-top-color: #117a8b; opacity: 0.3;">
-        <p class="mb-0 small"><i class="fas fa-envelope mr-1"></i> <strong>Contact me</strong> with your CV and a brief statement of interest to discuss current openings.</p>
+        <p class="mb-0 small"><i class="fas fa-envelope mr-1"></i> Feel free to <a href="{{ '/contact/' | relative_url }}" class="font-weight-bold" style="color: #0c5460; text-decoration: underline;">contact me</a> with your CV and a brief statement of interest regarding potential future openings or externally funded fellowships.</p>
       </div>
     </section>
 
@@ -155,8 +156,11 @@ title: Research Group & Supervision
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Julien Aligon</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Charles Audet</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Nathalie Bartoli</span>
+            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Clément Blanco-Volle</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Jasper H. Bussemaker</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Anne Cambon-Thomsen</span>
+            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Raul Carreira Rufato</span>
+            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Rodrigo Cervantes-Salas</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Nicola Coley</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Christophe David</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Sébastien Defoort</span>
@@ -185,6 +189,7 @@ title: Research Group & Supervision
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Massimo Mandorino</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Joaquim R. R. A. Martins</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Matthieu Mastio</span>
+            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Hossein Mohammadi</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Joseph Morlier</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Feodor Murzin</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Nabih Naeem</span>
@@ -200,7 +205,9 @@ title: Research Group & Supervision
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Manon Prédhumeau</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Lisa Pretsch</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Rémy Priem</span>
+            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Restu Ananda Putra</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Rommel G. Regis</span>
+            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Hugo Reimeringer</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Muhammad Daffa Robani</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Aude Sauer-Avargues</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">James M. Shihua</span>
@@ -208,6 +215,7 @@ title: Research Group & Supervision
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Michelle Sibilla</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Julien Soulé</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Olivier Therond</span>
+            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Maël Tremouille</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Nicolas Verstaevel</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Jean Villerd</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Aigerim Yerimbetova</span>
@@ -222,7 +230,7 @@ title: Research Group & Supervision
       <div class="card border-0 bg-dark text-white shadow-sm">
         <div class="card-body py-3 d-flex justify-content-between align-items-center">
           <div>
-            <h3 class="h6 font-weight-bold mb-0">Interactive Collaboration Graph</h3>
+            <h3 class="h6 font-weight-bold mb-0 text-white">Interactive Collaboration Graph</h3>
             <p class="x-small text-white-50 mb-0">Explore connections and network topology via DBLP</p>
           </div>
           <a href="{{ site.dblp_url }}" target="_blank" class="btn btn-sm btn-outline-light shadow-sm">Open Graph <i class="fas fa-share-alt ml-1"></i></a>

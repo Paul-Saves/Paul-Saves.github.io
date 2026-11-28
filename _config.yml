@@ -3,7 +3,7 @@ title: Paul Saves | Academic Portfolio
 name: Paul Saves
 email: paul.saves@ird.fr
 description: "Chargé de Recherche - Tenured Research Scientist - AI for Sustainability | Frugal AI, Explainable AI, Multidisciplinarity"
-affiliation: "IRD · UMI 209 UMMISCO · LMI ACROSS"
+affiliation: "IRD · UMI 209 UMMISCO · IRIT · LMI ACROSS"
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://paul-saves.github.io" # the base hostname & protocol for your site
 
@@ -31,7 +31,8 @@ idref_url: "https://www.idref.fr/275839664#070"
 mathgenealogy_url: "https://www.mathgenealogy.org/id.php?id=311217"
 alphaxiv_url: "https://www.alphaxiv.org/@paul-saves"
 openalex_url: "https://openalex.org/authors/A5030392778"
-wikidata_id: "Q142139542"
+wikidata_id: "Q137433613"
+viaf_url: "https://viaf.org/viaf/219171185065047772312"
 
 # Keywords for SEO
 keywords: "Paul Saves, Paul Maxime Valentin Saves, Grand Prix Pierre de Fermat, Académie du Languedoc, Optimization, Surrogate Modeling, SMT 2.0, Frugal AI, Explainable AI, XAI, MDO, IRD, UMMISCO, Sorbonne Université, IRIT, LMI ACROSS, Sustainability, Climate, Complex Systems"

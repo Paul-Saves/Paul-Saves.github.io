@@ -2,6 +2,7 @@
 permalink: /teaching/
 layout: page
 title: Teaching Activities
+description: "Teaching philosophy and core courses in machine learning, artificial intelligence, and optimization at Université Toulouse Capitole, TSE, and ISAE-SUPAERO."
 ---
 
 <section id="philosophy" class="mb-5">

@@ -2,6 +2,7 @@
 permalink: /research/
 layout: page
 title: Research
+description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIMICO, COLOSSUS, AGILE 4.0), awards, grants, and service of Dr. Paul Saves."
 ---
 
 
@@ -64,7 +65,8 @@ title: Research
             <span class="badge badge-primary">Principal Investigator</span>
           </div>
           <p class="small text-dark font-weight-bold mb-1">Franco-Indonesian Cooperation with Institut Teknologi Bandung (ITB), Indonesia</p>
-          <p class="small text-muted mb-0 text-justify">A research mobility project addressing <strong>Uncertainty-Aware AI for Climate Resilience</strong> in the Global South. This grant supports a joint framework using active learning and Bayesian calibration to improve regional climate projections between IRD (France) and ITB (Indonesia).</p>
+          <p class="small text-muted mb-2 text-justify">A research mobility project addressing <strong>Uncertainty-Aware AI for Climate Resilience</strong> in the Global South. This grant supports a joint framework using active learning and Bayesian calibration to improve regional climate projections between IRD (France) and ITB (Indonesia).</p>
+          <a href="https://www.ut-capitole.fr/home/research/outreach/major-projects/european-and-international-projects/frindo-climai" target="_blank" class="small text-primary">Project Page (UT Capitole) <i class="fas fa-external-link-alt ml-1"></i></a>
         </div>
       </div>
 
@@ -89,7 +91,7 @@ title: Research
       
       <div class="row">
         <div class="col-md-6 mb-4">
-          <div class="card h-100 border-0 shadow-sm bg-light border-left border-primary">
+          <div class="card h-100 border-0 shadow-sm bg-light" style="border-left: 3px solid var(--ieee-blue) !important;">
             <div class="card-body">
               <h3 class="h6 font-weight-bold mb-3 text-dark text-uppercase"><i class="fas fa-medal text-primary mr-2"></i> Scientific Career Awards</h3>
               <ul class="list-unstyled small text-secondary">
@@ -104,7 +106,7 @@ title: Research
         </div>
 
         <div class="col-md-6 mb-4">
-          <div class="card h-100 border-0 shadow-sm bg-light border-left border-primary">
+          <div class="card h-100 border-0 shadow-sm bg-light" style="border-left: 3px solid var(--ieee-blue) !important;">
             <div class="card-body">
               <h3 class="h6 font-weight-bold mb-3 text-dark text-uppercase"><i class="fas fa-scroll text-primary mr-2"></i> Best Papers & Research Prizes</h3>
               <ul class="list-unstyled small text-secondary">
@@ -130,7 +132,7 @@ title: Research
             <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i> <strong>Post-doctoral Grant</strong>: ANR MIMICO (ANR-24-CE23-0380).</li>
             <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i> <strong>Post-doctoral Grant</strong>: Horizon Europe COLOSSUS (ID 101097120).</li>
             <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i> <strong>PhD Thesis Grant</strong>: ENAC/ISAE/ONERA Federation & ONERA.</li>
-            <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i> <strong>Master’s Thesis Grant</strong>: Horizon Europe AGILE 4.0 (ID 815122).</li>
+            <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i> <strong>Master’s Thesis Grant</strong>: Horizon 2020 AGILE 4.0 (ID 815122).</li>
             <li class="mb-2"><i class="fas fa-globe mr-2"></i> <strong>Mobility Grant</strong>: ISAE-SUPAERO & ONERA (4 months at GERAD Montréal).</li>
             <li class="mb-2"><i class="fas fa-globe mr-2"></i> <strong>Mobility Grant</strong>: CIMI & BQR (1 month at Univ. of Montréal).</li>
             <li class="mb-2"><i class="fas fa-user-tie mr-2"></i> <strong>British Council Springboard</strong>: PI (Co-PI with Hossein Mohammadi, Univ. of Exeter).</li>

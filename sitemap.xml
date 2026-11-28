@@ -1,0 +1,15 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  {% for page in site.pages %}
+    {% unless page.url contains '404' or page.url contains 'sitemap.xml' or page.url contains 'robots.txt' or page.url contains '.css' %}
+  <url>
+    <loc>{{ page.url | replace:'index.html','' | absolute_url }}</loc>
+    <changefreq>{% if page.url == '/' %}weekly{% else %}monthly{% endif %}</changefreq>
+    <priority>{% if page.url == '/' %}1.0{% else %}0.8{% endif %}</priority>
+  </url>
+    {% endunless %}
+  {% endfor %}
+</urlset>

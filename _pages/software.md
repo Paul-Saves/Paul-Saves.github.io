@@ -2,6 +2,7 @@
 permalink: /software/
 layout: page
 title: Scientific Software
+description: "Open-source scientific software developed by Dr. Paul Saves: SMT 2.0, smt-explainability, smt-design-space-ext, smt-optim, SEGOMOE, and GAMA Platform."
 ---
 
 <div class="row fade-in">

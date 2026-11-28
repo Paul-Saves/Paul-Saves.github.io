@@ -2,6 +2,7 @@
 permalink: /contact/
 layout: page
 title: Contact Information
+description: "Office locations (IRD Aubervilliers, Sorbonne Université Paris, CNRS/IRIT Toulouse, LMI ACROSS Hanoi) and contact emails for Dr. Paul Saves."
 ---
 
 <div class="row">
@@ -91,5 +92,5 @@ title: Contact Information
 <hr class="my-5">
 
 <div class="text-center">
-  <p class="small text-muted italic">Inquiries regarding frugal AI, surrogate modeling (SMT 2.0, SEGOMOE), complex systems, or research collaborations are welcome.</p>
+  <p class="small text-muted font-italic">Inquiries regarding frugal AI, surrogate modeling (SMT 2.0, SEGOMOE), complex systems, or research collaborations are welcome.</p>
 </div>
