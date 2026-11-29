@@ -50,11 +50,12 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
       <div class="card border-primary bg-light shadow-sm mb-4" style="border-left: 5px solid;">
         <div class="card-body">
           <div class="d-flex justify-content-between align-items-center mb-2">
-            <h3 class="h6 font-weight-bold mb-0 text-primary">British Council - Springboard Grant (Springboard2025-2175)</h3>
+            <h3 class="h6 font-weight-bold mb-0 text-primary">British Council - Springboard Grant (Springboard2025-2175) — SubstiMobili</h3>
             <span class="badge badge-primary">Principal Investigator</span>
           </div>
-          <p class="small text-dark font-weight-bold mb-1">International Collaboration with University of Exeter, UK</p>
-          <p class="small text-muted mb-0 text-justify">A collaborative initiative focused on <strong>Frugal AI for Climate Risk</strong>. This grant facilitates the joint development of statistical emulators for climate impact quantification between IRD (France) and Exeter (UK).</p>
+          <p class="small text-dark font-weight-bold mb-1">University of Exeter (UK) &amp; Université Toulouse Capitole (France) · Funded by FCDO</p>
+          <p class="small text-muted mb-2 text-justify"><strong>SubstiMobili</strong>: <em>Multi-Scale Agent-Based Simulations and Machine Learning for Smart, Sustainable Urban Mobility through Explainable Digital Twins</em>. This collaborative initiative develops frugal statistical emulators and explainable digital twins for sustainable urban mobility and climate risk quantification.</p>
+          <a href="https://www.britishcouncil.fr/education/enseignement-superieur/collaborations/programme-tremplin/laureats-springboard" target="_blank" rel="noopener noreferrer" class="small text-primary">Laureates Page (British Council) <i class="fas fa-external-link-alt ml-1"></i></a>
         </div>
       </div>
 
@@ -72,15 +73,20 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
 
       <div class="card border-0 bg-light shadow-sm mb-4">
         <div class="card-body">
-          <h3 class="h6 font-weight-bold mb-1">ANR MIMICO (2025 - 2026). Grant Number ANR-24-CE23-0380 </h3>
-          <p class="small text-muted mb-0"><strong>Hybrid Modeling for Agent-Based Systems</strong>. Combining ABM with simplified surrogate representations to evaluate urban mobility policies and dense crowd dynamics. These works were recognized by two Best Paper Awards for contributions to XAI and Surrogate Modelling.</p>
+          <h3 class="h6 font-weight-bold mb-1">ANR MIMICO (2025 - 2026). Grant Number ANR-24-CE23-0380</h3>
+          <p class="small text-muted mb-2"><strong>Hybrid Modeling for Agent-Based Systems</strong>. Combining ABM with simplified surrogate representations to evaluate urban mobility policies and dense crowd dynamics. These works were recognized by two Best Paper Awards for contributions to XAI and Surrogate Modeling.</p>
+          <a href="https://anr.fr/Projet-ANR-24-CE23-0380" target="_blank" rel="noopener noreferrer" class="small text-primary">Project Page (ANR) <i class="fas fa-external-link-alt ml-1"></i></a>
         </div>
       </div>
 
       <div class="card border-0 bg-light shadow-sm mb-4">
         <div class="card-body">
           <h3 class="h6 font-weight-bold mb-1">Sustainable Mobility Optimization. EU Commission, Horizon Europe COLOSSUS (ID 101097120) and Horizon 2020 AGILE 4.0 (ID 815122) projects.</h3>
-          <p class="small text-muted mb-0">Applying Bayesian optimization to the eco-design of complex transport systems. These works were recognized by two AIAA Best Paper Awards for methodological contributions to green aviation.</p>
+          <p class="small text-muted mb-2">Applying Bayesian optimization to the eco-design of complex transport systems. These works were recognized by two AIAA Best Paper Awards for methodological contributions to green aviation.</p>
+          <div class="d-flex flex-wrap small">
+            <a href="https://cordis.europa.eu/project/id/101097120" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">COLOSSUS (CORDIS) <i class="fas fa-external-link-alt ml-1"></i></a>
+            <a href="https://cordis.europa.eu/project/id/815122" target="_blank" rel="noopener noreferrer" class="text-primary">AGILE 4.0 (CORDIS) <i class="fas fa-external-link-alt ml-1"></i></a>
+          </div>
         </div>
       </div>
     </section>
