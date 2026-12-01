@@ -220,8 +220,9 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
             <p class="small mb-1 font-weight-bold text-dark">Éloge de l'Académie du Languedoc</p>
             <p class="small mb-1 text-secondary">"Grand Prix scientifique Pierre de Fermat attribué à Paul Saves"</p>
             <div class="d-flex flex-wrap small">
-              <a href="https://academiedulanguedoc.fr/26-11-23-prix-fermat-2026/" target="_blank" class="text-primary mr-3">Académie du Languedoc (Éloge) <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://academiedulanguedoc.fr/26-11-23-salle-des-illustres/" target="_blank" class="text-primary">Séance solennelle <i class="fas fa-external-link-alt ml-1"></i></a>
+              <a href="https://academiedulanguedoc.fr/26-11-23-prix-fermat-2026/" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">Académie du Languedoc (Éloge) <i class="fas fa-external-link-alt ml-1"></i></a>
+              <a href="https://academiedulanguedoc.fr/26-11-23-salle-des-illustres/" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">Séance solennelle <i class="fas fa-external-link-alt ml-1"></i></a>
+              <a href="https://intranet.irit.fr/Hebdo/Public/actus.php?numero=8368" target="_blank" rel="noopener noreferrer" class="text-primary">IRIT Hebdo <i class="fas fa-external-link-alt ml-1"></i></a>
             </div>
           </div>
 
