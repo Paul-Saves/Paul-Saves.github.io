@@ -240,7 +240,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
             <span class="badge badge-light border mr-1 mb-1 shadow-sm">PAAMS (3)</span>
             <span class="badge badge-light border mr-1 mb-1 shadow-sm">AAMAS (6)</span>
             <span class="badge badge-light border mr-1 mb-1 shadow-sm">MABS (1)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">J. Global Optimization (1)</span>
+            <span class="badge badge-light border mr-1 mb-1 shadow-sm">J. Global Optimization (2)</span>
             <span class="badge badge-light border mr-1 mb-1 shadow-sm">Neurocomputing (1)</span>
             <span class="badge badge-light border mr-1 mb-1 shadow-sm">INFORMS Journal of Comp. (1)</span>
             <span class="badge badge-light border mr-1 mb-1 shadow-sm">Sensors (1)</span>
