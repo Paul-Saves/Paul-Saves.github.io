@@ -214,6 +214,7 @@ description: "Ph.D. supervision, doctoral and postdoctoral mentoring, alumni, an
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Koji Shimoyama</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Michelle Sibilla</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Julien Soulé</span>
+            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Vincent Talon</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Olivier Therond</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Maël Tremouille</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Nicolas Verstaevel</span>

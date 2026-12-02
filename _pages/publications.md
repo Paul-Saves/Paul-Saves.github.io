@@ -41,7 +41,7 @@ description: "Journal articles, international conference proceedings, preprints,
   </div>
 
 <div class="ieee-citation mb-4 pb-3 border-bottom">
-    <span class="font-weight-bold">[J4]</span> P. Saves, Y. Diouane, N. Bartoli, T. Lefebvre, and J. Morlier, "A mixed-categorical correlation kernel for Gaussian process," <em>Neurocomputing</em>, vol. 558, 2023. <a href="https://doi.org/10.1016/j.neucom.2023.126472" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1</span> 
+    <span class="font-weight-bold">[J4]</span> P. Saves, Y. Diouane, N. Bartoli, T. Lefebvre, and J. Morlier, "A mixed-categorical correlation kernel for Gaussian process," <em>Neurocomputing</em>, vol. 550, 2023. <a href="https://doi.org/10.1016/j.neucom.2023.126472" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1</span> 
 
   </div>
 
@@ -50,15 +50,19 @@ description: "Journal articles, international conference proceedings, preprints,
 </h3>
 
   <div class="ieee-citation mb-4 pb-3 border-bottom">
-    <span class="font-weight-bold">[J5]</span> P. Palar, P. Saves, R. G. Regis, K. Shimoyama, S. Obayashi, N. Verstaevel, and J. Morlier, "Global Sensitivity Analysis For Engineering Design Based on Individual Conditional Expectations," <em>Aerospace Science and Technology</em>, 2026. <a href="https://doi.org/10.1016/j.ast.2026.112091" target="_blank" class="badge badge-light border ml-2">DOI</a>  <span class="badge ml-2 text-white" style="background-color: #d63384;">Engineering Q1</span> 
+    <span class="font-weight-bold">[J5]</span> J. Levy, P. Saves, M. Garouani, N. Verstaevel, B. Gaudou, and V. Talon, "Explainability-Guided Diversity for Unsupervised Anomaly Detection Ensembles," <em>Array</em>, 2026. <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1</span>
+  </div>
+
+  <div class="ieee-citation mb-4 pb-3 border-bottom">
+    <span class="font-weight-bold">[J6]</span> P. S. Palar, P. Saves, R. G. Regis, K. Shimoyama, S. Obayashi, N. Verstaevel, and J. Morlier, "Global Sensitivity Analysis for Engineering Design Based on Individual Conditional Expectations," <em>Aerospace Science and Technology</em>, vol. 176, 2026. <a href="https://doi.org/10.1016/j.ast.2026.112091" target="_blank" class="badge badge-light border ml-2">DOI</a>  <span class="badge ml-2 text-white" style="background-color: #d63384;">Engineering Q1</span> 
   </div>
 
 <div class="ieee-citation mb-4 pb-3 border-bottom">
-    <span class="font-weight-bold">[J6]</span> P. S. Palar, P. Saves, M. D. Robani, N. Verstaevel, M. Garouani, J. Aligon, K. Shimoyama, J. Morlier, and B. Gaudou, "Interpretable and Explainable Surrogate Modeling for Simulations: A State-of-the-Art Survey and Perspectives on Explainable AI for Decision-Making," <em>Archives of Computational Methods in Engineering</em>, 2026. <a href="https://doi.org/10.1007/s11831-026-10600-z" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1 and Maths Q1</span> 
+    <span class="font-weight-bold">[J7]</span> P. S. Palar, P. Saves, M. D. Robani, N. Verstaevel, M. Garouani, J. Aligon, K. Shimoyama, J. Morlier, and B. Gaudou, "Interpretable and Explainable Surrogate Modeling for Simulations: A State-of-the-Art Survey and Perspectives on Explainable AI for Decision-Making," <em>Archives of Computational Methods in Engineering</em>, 2026. <a href="https://doi.org/10.1007/s11831-026-10600-z" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1 and Maths Q1</span> 
   </div>
 
 <div class="ieee-citation mb-4 pb-3 border-bottom">
-    <span class="font-weight-bold">[J7]</span> J. H. Bussemaker, P. Saves, N. Bartoli, T. Lefebvre, and R. Lafage, "System Architecture Optimization Strategies: Dealing with Expensive Hierarchical Problems," <em>Journal of Global Optimization</em>, 2024. <a href="https://doi.org/10.1007/s10898-024-01443-8" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">Maths Q1</span> 
+    <span class="font-weight-bold">[J8]</span> J. H. Bussemaker, P. Saves, N. Bartoli, T. Lefebvre, and R. Lafage, "System Architecture Optimization Strategies: Dealing with Expensive Hierarchical Problems," <em>Journal of Global Optimization</em>, 2024. <a href="https://doi.org/10.1007/s10898-024-01443-8" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">Maths Q1</span> 
   </div>
 
 <h3 class="h6 text-muted mt-4 mb-2 font-weight-bold border-left pl-2">
@@ -66,11 +70,11 @@ description: "Journal articles, international conference proceedings, preprints,
 </h3>
 
   <div class="ieee-citation mb-4 pb-3 border-bottom">
-    <span class="font-weight-bold">[J8]</span> E. Hallé-Hannan, C. Audet, Y. Diouane, S. Le Digabel, and P. Saves, "A distance for mixed-variable and hierarchical domains with meta variables," <em>Neurocomputing</em>, 2025. <a href="https://doi.org/10.1016/j.neucom.2025.131208" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1</span> 
+    <span class="font-weight-bold">[J9]</span> E. Hallé-Hannan, C. Audet, Y. Diouane, S. Le Digabel, and P. Saves, "A distance for mixed-variable and hierarchical domains with meta variables," <em>Neurocomputing</em>, 2025. <a href="https://doi.org/10.1016/j.neucom.2025.131208" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1</span> 
   </div>
 
 <div class="ieee-citation mb-4 pb-3 border-bottom">
-    <span class="font-weight-bold">[J9]</span> R. Priem, Y. Diouane, N. Bartoli, S. Dubreuil, and P. Saves, "High-dimensional Bayesian optimization using both random and supervised embeddings," <em>AIAA Journal</em>, 2024. <a href="https://doi.org/10.2514/1.J063488" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">Engineering Q1</span> 
+    <span class="font-weight-bold">[J10]</span> R. Priem, Y. Diouane, N. Bartoli, S. Dubreuil, and P. Saves, "High-dimensional Bayesian optimization using both random and supervised embeddings," <em>AIAA Journal</em>, 2024. <a href="https://doi.org/10.2514/1.J063488" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">Engineering Q1</span> 
   </div>
 
 </section>
