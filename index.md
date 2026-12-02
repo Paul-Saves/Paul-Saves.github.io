@@ -217,9 +217,10 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
         <div class="media-press mb-5">
           <div class="news-item pl-4 mb-3 border-left border-primary" style="position: relative;">
             <div class="news-dot bg-primary" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <p class="small mb-1 font-weight-bold text-dark">Éloge de l'Académie du Languedoc</p>
-            <p class="small mb-1 text-secondary">"Grand Prix scientifique Pierre de Fermat attribué à Paul Saves"</p>
+            <p class="small mb-1 font-weight-bold text-dark">Grand Prix Pierre de Fermat Coverage</p>
+            <p class="small mb-1 text-secondary">"Paul Saves, lauréat du Grand Prix scientifique Pierre de Fermat 2026"</p>
             <div class="d-flex flex-wrap small">
+              <a href="https://sciences.sorbonne-universite.fr/actualites/paul-saves-laureat-du-grand-prix-scientifique-pierre-de-fermat-2026" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">Sorbonne Université <i class="fas fa-external-link-alt ml-1"></i></a>
               <a href="https://academiedulanguedoc.fr/26-11-23-prix-fermat-2026/" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">Académie du Languedoc (Éloge) <i class="fas fa-external-link-alt ml-1"></i></a>
               <a href="https://academiedulanguedoc.fr/26-11-23-salle-des-illustres/" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">Séance solennelle <i class="fas fa-external-link-alt ml-1"></i></a>
               <a href="https://intranet.irit.fr/Hebdo/Public/actus.php?numero=8368" target="_blank" rel="noopener noreferrer" class="text-primary">IRIT Hebdo <i class="fas fa-external-link-alt ml-1"></i></a>
