@@ -120,6 +120,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
                 <li class="mb-2"><i class="fas fa-star text-primary mr-2"></i> <strong>2026:</strong> Best Paper Award (JFSMA / AFIA) — <a href="https://www.ut-capitole.fr/home/research/outreach/prizes-and-distinctions/institutional-recognition/the-best-ai-paper-award-presented-to-researchers-from-irit-ut-capitole-at-jfsma-2026" target="_blank" class="text-primary">UT Capitole <i class="fas fa-external-link-alt ml-1"></i></a></li>
                 <li class="mb-2"><i class="fas fa-star text-primary mr-2"></i> <strong>2024:</strong> AIAA Best Student Paper Award (MDO TC) — <a href="https://aerospaceamerica.aiaa.org/bulletin/november-2024-aiaa-bulletin/" target="_blank" class="text-primary">Aerospace America <i class="fas fa-external-link-alt ml-1"></i></a></li>
                 <li class="mb-2"><i class="fas fa-star text-primary mr-2"></i> <strong>2022:</strong> AIAA Best Paper Award (MDO TC) — <a href="https://aerospaceamerica.aiaa.org/bulletin/november-2023-aiaa-bulletin/" target="_blank" class="text-primary">Aerospace America <i class="fas fa-external-link-alt ml-1"></i></a></li>
+                <li class="mb-2"><i class="fas fa-star text-primary mr-2"></i> <strong>2019:</strong> AIRBUS &amp; INSA National AI Contest (Finalist)</li>
               </ul>
             </div>
           </div>
@@ -140,7 +141,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
             <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i> <strong>PhD Thesis Grant</strong>: ENAC/ISAE/ONERA Federation & ONERA.</li>
             <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i> <strong>Master’s Thesis Grant</strong>: Horizon 2020 AGILE 4.0 (ID 815122).</li>
             <li class="mb-2"><i class="fas fa-globe mr-2"></i> <strong>Mobility Grant</strong>: ISAE-SUPAERO & ONERA (4 months at GERAD Montréal).</li>
-            <li class="mb-2"><i class="fas fa-globe mr-2"></i> <strong>Mobility Grant</strong>: CIMI & BQR (1 month at Univ. of Montréal).</li>
+            <li class="mb-2"><i class="fas fa-globe mr-2"></i> <strong>Mobility Grant (PI)</strong>: CIMI &amp; BQR (1 month at GERAD / Univ. of Montréal).</li>
             <li class="mb-2"><i class="fas fa-user-tie mr-2"></i> <strong>British Council Springboard</strong>: PI (Co-PI with Hossein Mohammadi, Univ. of Exeter).</li>
             <li class="mb-2"><i class="fas fa-user-tie mr-2"></i> <strong>Mobility Grant</strong>: French Embassy in Indonesia (1 month at ITB, Bandung).</li>
           </ul>
@@ -150,6 +151,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
           <ul class="list-unstyled text-secondary">
             <li class="mb-2"><i class="fas fa-user-plus text-primary mr-2"></i> <strong>PhD Grant</strong>: Frugal AI for HPC climate impact (ENAC/ISAE/ONERA & ONERA).</li>
             <li class="mb-2"><i class="fas fa-user-plus text-primary mr-2"></i> <strong>PhD Grant</strong>: Spatio-Temporal Agent-based Surrogates Simulation of Urban Resilience in Indonesia (LPDP).</li>
+            <li class="mb-2"><i class="fas fa-user-plus text-primary mr-2"></i> <strong>PhD Grant</strong>: Statistics applied to climate change impact quantification (British Council).</li>
             <li class="mb-2"><i class="fas fa-user-plus text-primary mr-2"></i> <strong>Intern Grant</strong>: Eco-material discovery for batteries (PEPR DIADEM, France 2030).</li>
             <li class="mb-2"><i class="fas fa-user-plus text-primary mr-2"></i> <strong>Intern Grant</strong>: Multi-objective Bayesian optimization (ISAE-SUPAERO).</li>
             <li class="mb-2"><i class="fas fa-user-plus text-primary mr-2"></i> <strong>Intern Grant</strong>: Time-frequency kernel engineering (ONERA).</li>
@@ -251,6 +253,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
             <span class="badge badge-light border mr-1 mb-1 shadow-sm">Complexities (1)</span>
             <span class="badge badge-light border mr-1 mb-1 shadow-sm">WISE (3)</span>
             <span class="badge badge-light border mr-1 mb-1 shadow-sm">GAMA Days (5)</span>
+            <span class="badge badge-light border mr-1 mb-1 shadow-sm">JFSMA (1)</span>
           </div>
         </div>
       </div>

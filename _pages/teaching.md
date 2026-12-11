@@ -31,7 +31,7 @@ description: "Teaching philosophy and core courses in machine learning, artifici
           <th class="py-2 pl-3">Subject</th>
           <th class="py-2 text-center">Level</th>
           <th class="py-2">Type</th>
-          <th class="py-2 text-right pr-3">Volume</th>
+          <th class="py-2 text-right pr-3">Volume/yr</th>
         </tr>
       </thead>
       <tbody>
@@ -55,7 +55,7 @@ description: "Teaching philosophy and core courses in machine learning, artifici
         </tr>
       </thead>
       <tbody>
-        <tr><td class="pl-3 font-weight-bold">Introduction to Research in AI for Climate</td><td class="text-center">Bachelor</td><td>Tutorial/Project</td><td class="text-right pr-3">1h</td></tr>
+        <tr><td class="pl-3 font-weight-bold">Introduction to Research in AI for Climate</td><td class="text-center">Bachelor</td><td>Lecture</td><td class="text-right pr-3">1h</td></tr>
       </tbody>
     </table>
   </div>

@@ -12,7 +12,7 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
   I am a <strong>Tenured Research Scientist (Chargé de Recherche)</strong> at the <strong>French National Research Institute for Sustainable Development (IRD)</strong>, affiliated with <strong>UMI 209 UMMISCO</strong> (Sorbonne Université, Paris), and an <strong>Associate Researcher</strong> at <strong>CNRS / IRIT (Université Toulouse Capitole)</strong> and the <strong>International Joint Laboratory ACROSS (Thuy Loi University, Hanoi)</strong>. My research focuses on <strong>frugal and explainable AI for complex systems</strong>, bridging surrogate modeling, active learning, Bayesian optimization, agent-based simulation, and interpretable machine learning to support decision-making under uncertainty in sustainability and engineering applications.
 </p>
 <p class="text-justify">
-  I hold a Ph.D. in Applied Mathematics from <strong>ISAE-SUPAERO</strong> (conducted at <strong>ONERA</strong> with a research secondment at <strong>Polytechnique Montréal</strong>). I serve as Principal Investigator on international collaborations exploring climate resilience in the Global South and am the lead developer of the open-source <strong>Surrogate Modeling Toolbox (SMT 2.0)</strong>, alongside <strong>smt-explainability</strong>, <strong>smt-design-space-ext</strong>, and <strong>smt-optim</strong>. My work has been recognized with nine scientific awards, including the <strong>Grand Prix de Science « Pierre de Fermat »</strong> (Académie du Languedoc, 2026) and the <strong>French Ministry of Research Open Science PhD Award</strong> (2025).
+  I hold a Ph.D. in Applied Mathematics from <strong>ISAE-SUPAERO</strong> (conducted at <strong>ONERA</strong> with a research secondment at <strong>Polytechnique Montréal</strong>). I serve as Principal Investigator on international collaborations exploring climate resilience in the Global South and am the lead developer of the open-source <strong>Surrogate Modeling Toolbox (SMT 2.0)</strong>, alongside <strong>smt-explainability</strong>, <strong>smt-design-space-ext</strong>, and <strong>smt-optim</strong>. My work has been recognized with ten scientific awards and distinctions, including the <strong>Grand Prix de Science « Pierre de Fermat »</strong> (Académie du Languedoc, 2026) and the <strong>French Ministry of Research Open Science PhD Award</strong> (2025).
 </p>
       
       <div class="mt-4 mb-5">
@@ -114,7 +114,7 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
           <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
             <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
             <span class="text-muted small font-weight-bold">June–July 2026 - 1 month mobility</span> 
-            <p class="small mb-0"><strong>Active Learning Post-doctoral research</strong> for a <strong>LabEx CIMI Project</strong> at GERAD, Canada.</p>
+            <p class="small mb-0"><strong>PI of an Active Learning mobility project</strong> for a <strong>LabEx CIMI Project</strong> at GERAD, Canada.</p>
           </div>
           <!-- Award 2026 Fermat -->
           <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
