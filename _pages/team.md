@@ -156,6 +156,7 @@ description: "Ph.D. supervision, doctoral and postdoctoral mentoring, alumni, an
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Julien Aligon</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Charles Audet</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Nathalie Bartoli</span>
+            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Arthur Baudet</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Clément Blanco-Volle</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Jasper H. Bussemaker</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Anne Cambon-Thomsen</span>
