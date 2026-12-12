@@ -179,7 +179,7 @@ description: "Journal articles, international conference proceedings, preprints,
     <span class="font-weight-bold">[C20]</span>  N. Bartoli, T. Lefebvre, R. Lafage, P. Saves, Y. Diouane, J. Morlier, “Efficient multidisciplinary design via Bayesian optimization”  in <em>Proc. CSMA 2026</em>, Hyères, France, 2026. <a href="https://hal.science/hal-05636767" target="_blank" class="badge badge-light border ml-2">HAL</a> </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C21]</span> B. Pianet, B. Lesquoy, P. Saves, B. Gaudou, J. Villerd, N. Verstaevel, and O. Therond, "Sensitivity Analysis of an Agro-Ecological Agent-Based Model within a Hierarchical Parameter Space," in <em>Principles and Practice of Multi-Agent Systems (PRIMA)</em>, Kumamoto, Japan, Springer, 2026. <a href="https://hal.science/hal-05724345" target="_blank" class="badge badge-light border ml-2">HAL</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE B</span>
+    <span class="font-weight-bold">[C21]</span> B. Pianet, B. Lesquoy, P. Saves, B. Gaudou, J. Villerd, N. Verstaevel, and O. Therond, "Sensitivity Analysis of an Agro-Ecological Agent-Based Model within a Hierarchical Parameter Space," in <em>Principles and Practice of Multi-Agent Systems (PRIMA)</em>, Lecture Notes in Artificial Intelligence, vol. 17237, Kumamoto, Japan, Springer, 2026. <a href="https://doi.org/10.1007/978-3-032-46902-1_8" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE B</span>
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
