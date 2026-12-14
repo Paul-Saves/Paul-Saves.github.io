@@ -219,6 +219,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
           <h3 class="h6 font-weight-bold mb-3 text-uppercase text-muted">Committees & Memberships</h3>
           <ul class="list-unstyled text-secondary">
             <li class="mb-2"><strong>AAMAS 2027</strong> – Program Committee Member.</li>
+            <li class="mb-2"><strong>ECAI 2027</strong> – Program Committee Member.</li>
             <li class="mb-2"><strong>RCIS 2026</strong> – Program Committee Member.</li>
             <li class="mb-2"><strong>RJCIA 2026</strong> – Program Committee Member.</li>
             <li class="mb-2"><strong>WISE 2026</strong> – Program Committee Member.</li>
@@ -253,6 +254,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
             <span class="badge badge-light border mr-1 mb-1 shadow-sm">WISE (3)</span>
             <span class="badge badge-light border mr-1 mb-1 shadow-sm">GAMA Days (5)</span>
             <span class="badge badge-light border mr-1 mb-1 shadow-sm">JFSMA (1)</span>
+            <span class="badge badge-light border mr-1 mb-1 shadow-sm">ECAI (5)</span>
           </div>
         </div>
       </div>
