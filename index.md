@@ -16,7 +16,8 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
 </p>
       
       <div class="mt-4 mb-5">
-        <a href="https://linkedin.com/in/{{ site.linkedin_username }}" target="_blank" class="btn btn-outline-secondary btn-sm shadow-sm"><i class="fab fa-linkedin mr-2"></i> LinkedIn Profile</a>
+        <a href="https://linkedin.com/in/{{ site.linkedin_username }}" target="_blank" class="btn btn-outline-secondary btn-sm shadow-sm mr-2"><i class="fab fa-linkedin mr-2"></i> LinkedIn Profile</a>
+        <a href="https://lopinion.com/articles/portraits/36553_portrait-mathematicien-informaticien-paul-saves-plus-jeune-toulousain-decrocher-grand-prix-scientifique-pierre-de-fermat" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm shadow-sm"><i class="fas fa-newspaper mr-2"></i> Press Portrait (2026)</a>
       </div>
     </section>
 
@@ -217,6 +218,13 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
         <div class="media-press mb-5">
           <div class="news-item pl-4 mb-3 border-left border-primary" style="position: relative;">
             <div class="news-dot bg-primary" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
+            <p class="small mb-1 font-weight-bold text-dark">L'Opinion Indépendante — Feature Portrait</p>
+            <p class="small mb-1 text-secondary">"Mathématicien et informaticien, Paul Saves est le plus jeune Toulousain à décrocher le Grand Prix Scientifique Pierre de Fermat"</p>
+            <a href="https://lopinion.com/articles/portraits/36553_portrait-mathematicien-informaticien-paul-saves-plus-jeune-toulousain-decrocher-grand-prix-scientifique-pierre-de-fermat" target="_blank" rel="noopener noreferrer" class="small text-primary">Read Portrait (Dec. 2026) <i class="fas fa-external-link-alt ml-1"></i></a>
+          </div>
+
+          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
+            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
             <p class="small mb-1 font-weight-bold text-dark">Grand Prix Pierre de Fermat Coverage</p>
             <p class="small mb-1 text-secondary">"Paul Saves, lauréat du Grand Prix scientifique Pierre de Fermat 2026"</p>
             <div class="d-flex flex-wrap small">

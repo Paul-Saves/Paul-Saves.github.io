@@ -203,7 +203,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
         <div class="card-body">
           <h3 class="h6 font-weight-bold mb-2 text-uppercase small text-muted">Societal Impact & Outreach</h3>
           <p class="small text-justify text-secondary mb-0">
-            Active contributor to public policy and industry awareness. Key speaker at the <strong>Towards Sustainable Aviation Summit</strong> (Airbus/Toulouse City Hall), emphasizing the critical limits of aviation decarbonization and the necessity of frugal engineering.
+            Active contributor to public policy and industry awareness. Key speaker at the <strong>Towards Sustainable Aviation Summit</strong> (Airbus/Toulouse City Hall), emphasizing the critical limits of aviation decarbonization and the necessity of frugal engineering. Public outreach on frugal AI, explainable modeling, and open science is also featured in a <a href="https://lopinion.com/articles/portraits/36553_portrait-mathematicien-informaticien-paul-saves-plus-jeune-toulousain-decrocher-grand-prix-scientifique-pierre-de-fermat" target="_blank" rel="noopener noreferrer" class="text-primary">2026 feature portrait in <em>L'Opinion Indépendante</em> <i class="fas fa-external-link-alt ml-1"></i></a>.
           </p>
         </div>
       </div>
