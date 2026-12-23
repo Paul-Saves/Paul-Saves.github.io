@@ -60,7 +60,8 @@ description: "Open-source scientific software developed by Dr. Paul Saves: SMT 2
               </p>
             </div>
             <div class="pt-2 border-top">
-              <a href="https://github.com/SMTorg/smt-explainability" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-dark"><i class="fab fa-github mr-1"></i> Code</a>
+              <a href="https://github.com/SMTorg/smt-explainability" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-dark mr-1"><i class="fab fa-github mr-1"></i> Code</a>
+              <a href="https://doi.org/10.2514/6.2025-0777" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary"><i class="fas fa-file-alt mr-1"></i> Paper</a>
             </div>
           </div>
         </div>
@@ -80,7 +81,8 @@ description: "Open-source scientific software developed by Dr. Paul Saves: SMT 2
               </p>
             </div>
             <div class="pt-2 border-top">
-              <a href="https://github.com/SMTorg/smt-design-space-ext" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-dark"><i class="fab fa-github mr-1"></i> Code</a>
+              <a href="https://github.com/SMTorg/smt-design-space-ext" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-dark mr-1"><i class="fab fa-github mr-1"></i> Code</a>
+              <a href="https://doi.org/10.1007/s00158-026-04249-2" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary"><i class="fas fa-file-alt mr-1"></i> Paper</a>
             </div>
           </div>
         </div>
