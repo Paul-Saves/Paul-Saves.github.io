@@ -241,6 +241,17 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
 
           <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
             <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
+            <p class="small mb-1 font-weight-bold text-dark">ONERA — Abertis &amp; RéFIA / AUF PhD Awards Coverage</p>
+            <p class="small mb-1 text-secondary">"Une thèse préparée à l'ONERA distinguée à Paris et à Bucarest"</p>
+            <div class="d-flex flex-wrap small">
+              <a href="https://www.linkedin.com/feed/update/urn:li:activity:7541534146729271296/" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">ONERA (LinkedIn) <i class="fas fa-external-link-alt ml-1"></i></a>
+              <a href="https://ecoledesponts.fr/actualites-evenements/jonas-aparicio-recoit-le-1er-prix-abertis-de-la-recherche-pour-la-mobilite-durable" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">Abertis Chair (École des Ponts) <i class="fas fa-external-link-alt ml-1"></i></a>
+              <a href="https://refia.net/prix-de-these-en-intelligence-artificielle-2025/" target="_blank" rel="noopener noreferrer" class="text-primary">RéFIA / AUF <i class="fas fa-external-link-alt ml-1"></i></a>
+            </div>
+          </div>
+
+          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
+            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
             <p class="small mb-1 font-weight-bold text-dark">Grand Prix Pierre de Fermat Coverage</p>
             <p class="small mb-1 text-secondary">"Paul Saves, lauréat du Grand Prix scientifique Pierre de Fermat 2026"</p>
             <div class="d-flex flex-wrap small">
