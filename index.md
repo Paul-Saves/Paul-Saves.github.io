@@ -241,17 +241,6 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
 
           <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
             <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <p class="small mb-1 font-weight-bold text-dark">ONERA — Abertis &amp; RéFIA / AUF PhD Awards Coverage</p>
-            <p class="small mb-1 text-secondary">"Une thèse préparée à l'ONERA distinguée à Paris et à Bucarest"</p>
-            <div class="d-flex flex-wrap small">
-              <a href="https://www.linkedin.com/feed/update/urn:li:activity:7541534146729271296/" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">ONERA (LinkedIn) <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://ecoledesponts.fr/actualites-evenements/jonas-aparicio-recoit-le-1er-prix-abertis-de-la-recherche-pour-la-mobilite-durable" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">Abertis Chair (École des Ponts) <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://refia.net/prix-de-these-en-intelligence-artificielle-2025/" target="_blank" rel="noopener noreferrer" class="text-primary">RéFIA / AUF <i class="fas fa-external-link-alt ml-1"></i></a>
-            </div>
-          </div>
-
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
             <p class="small mb-1 font-weight-bold text-dark">Grand Prix Pierre de Fermat Coverage</p>
             <p class="small mb-1 text-secondary">"Paul Saves, lauréat du Grand Prix scientifique Pierre de Fermat 2026"</p>
             <div class="d-flex flex-wrap small">
@@ -261,7 +250,8 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
               <a href="https://intranet.irit.fr/Hebdo/Public/actus.php?numero=8368" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">IRIT <i class="fas fa-external-link-alt ml-1"></i></a>
               <a href="https://academiedulanguedoc.fr/26-11-23-prix-fermat-2026/" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">Académie du Languedoc (Éloge) <i class="fas fa-external-link-alt ml-1"></i></a>
               <a href="https://academiedulanguedoc.fr/26-11-23-salle-des-illustres/" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">Séance solennelle <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://www.ladepeche.fr/2026/12/11/eric-neuhoff-parraine-la-136e-seance-de-lacademie-du-languedoc-et-celebre-limportance-des-arts-et-sciences-a-toulouse-13699000.php" target="_blank" rel="noopener noreferrer" class="text-primary">La Dépêche du Midi <i class="fas fa-external-link-alt ml-1"></i></a>
+              <a href="https://www.ladepeche.fr/2026/12/11/eric-neuhoff-parraine-la-136e-seance-de-lacademie-du-languedoc-et-celebre-limportance-des-arts-et-sciences-a-toulouse-13699000.php" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">La Dépêche du Midi <i class="fas fa-external-link-alt ml-1"></i></a>
+              <a href="https://occitaniematin.fr/haute-garonne/toulouse/paul-saves-recompense-par-le-grand-prix-scientifique-pierre-de-fermat-2026" target="_blank" rel="noopener noreferrer" class="text-primary">Occitanie Matin <i class="fas fa-external-link-alt ml-1"></i></a>
             </div>
           </div>
 
