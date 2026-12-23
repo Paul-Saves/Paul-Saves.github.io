@@ -244,10 +244,10 @@ description: "Journal articles, international conference proceedings, preprints,
   </div>
 
   <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C10]</span> J. Levy, P. Saves, M. Garouani, N. Verstaevel, and B. Gaudou, "Analyzing Shapley additive explanations to understand anomaly detection algorithm behaviors and their complementarity," in <em>Advances in Intelligent Data Analysis XXIV</em>, Lecture Notes in Computer Science, vol. 16513, pp. 126–140, Leiden, Netherlands, Springer, 2026. <strong>- Springer IDA Frontier Prize -</strong> <a href="https://doi.org/10.1007/978-3-032-23833-7_10" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE B</span>  </div>
+    <span class="font-weight-bold">[C10]</span> J. Levy, P. Saves, M. Garouani, N. Verstaevel, and B. Gaudou, "Analyzing Shapley additive explanations to understand anomaly detection algorithm behaviors and their complementarity," in <em>Advances in Intelligent Data Analysis XXIV</em>, Lecture Notes in Computer Science, vol. 16513, pp. 126–140, Leiden, Netherlands, Springer, 2026. <strong>- Springer IDA Frontier Prize -</strong> <a href="https://doi.org/10.1007/978-3-032-23833-7_10" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/jordanlv/SHAP-based-Complementarity-in-UAD" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE B</span>  </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C11]</span> J. Levy, P. Saves, M. Garouani, N. Verstaevel, and B. Gaudou, "Caractérisation de la complémentarité des détecteurs d'anomalies par l'analyse des contributions SHAP," in <em>Proc. CNIA & Proc. RJCIA 2026</em>, Arras, France, 2026. <a href="https://hal.science/hal-05686526" target="_blank" class="badge badge-light border ml-2">HAL</a>  <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE National</span>
+    <span class="font-weight-bold">[C11]</span> J. Levy, P. Saves, M. Garouani, N. Verstaevel, and B. Gaudou, "Caractérisation de la complémentarité des détecteurs d'anomalies par l'analyse des contributions SHAP," in <em>Proc. CNIA & Proc. RJCIA 2026</em>, Arras, France, 2026. <a href="https://hal.science/hal-05686526" target="_blank" class="badge badge-light border ml-2">HAL</a> <a href="https://github.com/jordanlv/SHAP-based-Complementarity-in-UAD" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE National</span>
  </div>
 
 <div class="ieee-citation mb-4 pb-2">
@@ -255,7 +255,7 @@ description: "Journal articles, international conference proceedings, preprints,
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C13]</span> M. Mastio, P. Saves, B. Gaudou, and N. Verstaevel, "Agents adaptatifs dans des marchés spatialisés à double enchère pour la modélisation de l'émergence de symbioses industrielles," in <em>Proc. JFSMA 2026</em>, Arras, France, 2026. <strong> - Best Paper Award -</strong> <a href="https://hal.science/hal-05678237" target="_blank" class="badge badge-light border ml-2">HAL</a>  <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE National</span>
+    <span class="font-weight-bold">[C13]</span> M. Mastio, P. Saves, B. Gaudou, and N. Verstaevel, "Agents adaptatifs dans des marchés spatialisés à double enchère pour la modélisation de l'émergence de symbioses industrielles," in <em>Proc. JFSMA 2026</em>, Arras, France, 2026. <strong> - Best Paper Award -</strong> <a href="https://hal.science/hal-05678237" target="_blank" class="badge badge-light border ml-2">HAL</a> <a href="https://github.com/matthieu-mastio/MASTIO" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE National</span>
  </div>
 
 <div class="ieee-citation mb-4 pb-2">
@@ -313,7 +313,7 @@ description: "Journal articles, international conference proceedings, preprints,
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C26]</span> R. Grapin, Y. Diouane, J. Morlier, N. Bartoli, T. Lefebvre, P. Saves, and J. H. Bussemaker, "Regularized Infill Criteria for Multi-Objective Bayesian Optimization with Application to Aircraft Design," in <em>Proc. AIAA AVIATION 2022</em>, Chicago, USA, 2022. <a href="https://doi.org/10.2514/6.2022-4053" target="_blank" class="badge badge-light border ml-2">DOI</a>
+    <span class="font-weight-bold">[C26]</span> R. Grapin, Y. Diouane, J. Morlier, N. Bartoli, T. Lefebvre, P. Saves, and J. H. Bussemaker, "Regularized Infill Criteria for Multi-Objective Bayesian Optimization with Application to Aircraft Design," in <em>Proc. AIAA AVIATION 2022</em>, Chicago, USA, 2022. <a href="https://doi.org/10.2514/6.2022-4053" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/mid2SUPAERO/Multi-objective-Bayesian-Optimization" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a>
   </div>
 
 </section>
@@ -323,7 +323,7 @@ description: "Journal articles, international conference proceedings, preprints,
   <h2 class="h5 font-weight-bold mb-4 text-primary text-uppercase border-bottom pb-2"><i class="fas fa-file-alt mr-2"></i> Preprints & Working Papers</h2>
 
   <div class="ieee-citation mb-4">
-    <span class="font-weight-bold">[P1]</span> P. Saves, M. Garouani, N. Verstaevel, and B. Gaudou, "All Models Are Wrong, but Some Are Interchangeably Right," 2026. <a href="https://openreview.net/forum?id=DnkmVcH2vT" target="_blank" class="badge badge-light border ml-2">OpenReview</a>
+    <span class="font-weight-bold">[P1]</span> P. Saves, M. Garouani, N. Verstaevel, and B. Gaudou, "All Models Are Wrong, but Some Are Interchangeably Right," 2026. <a href="https://openreview.net/forum?id=DnkmVcH2vT" target="_blank" class="badge badge-light border ml-2">OpenReview</a> <a href="https://github.com/sub920NeurIPS2026/RecoSHAP" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a>
   </div>
   <div class="ieee-citation mb-4">
     <span class="font-weight-bold">[P2]</span> P. Saves, T. Lefebvre, N. Bartoli, J. Bussemaker, N. Kalliatakis, N. Naeem, P. Prakasha, "Hierarchical Bayesian optimization of an aircraft-based multi-agent system-of-systems," 2026. <a href="https://doi.org/10.21203/rs.3.rs-10496293/v1" target="_blank" class="badge badge-light border ml-2">DOI</a>
