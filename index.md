@@ -228,95 +228,6 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
             <p class="small mb-0"><strong>Intern</strong> at <strong>DGA Techniques Aéronautiques</strong>.</p>
           </div>
         </div>
-
-        <!-- Media & Press Section -->
-        <h2 class="h5 font-weight-bold mb-4 text-uppercase text-primary" style="letter-spacing: 1px;"><i class="fas fa-newspaper mr-2"></i> Media & Press</h2>
-        <div class="media-press mb-5">
-          <div class="news-item pl-4 mb-3 border-left border-primary" style="position: relative;">
-            <div class="news-dot bg-primary" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <p class="small mb-1 font-weight-bold text-dark">L'Opinion Indépendante — Feature Portrait</p>
-            <p class="small mb-1 text-secondary">"Mathématicien et informaticien, Paul Saves est le plus jeune Toulousain à décrocher le Grand Prix Scientifique Pierre de Fermat"</p>
-            <a href="https://lopinion.com/articles/portraits/36553_portrait-mathematicien-informaticien-paul-saves-plus-jeune-toulousain-decrocher-grand-prix-scientifique-pierre-de-fermat" target="_blank" rel="noopener noreferrer" class="small text-primary">Read Portrait (Dec. 2026) <i class="fas fa-external-link-alt ml-1"></i></a>
-          </div>
-
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <p class="small mb-1 font-weight-bold text-dark">Grand Prix Pierre de Fermat Coverage</p>
-            <p class="small mb-1 text-secondary">"Paul Saves, lauréat du Grand Prix scientifique Pierre de Fermat 2026"</p>
-            <div class="d-flex flex-wrap small">
-              <a href="https://www.ird.fr/paul-saves-laureat-du-grand-prix-scientifique-pierre-de-fermat-2026" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">IRD <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://sciences.sorbonne-universite.fr/actualites/paul-saves-laureat-du-grand-prix-scientifique-pierre-de-fermat-2026" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">Sorbonne Université <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://www.ut-capitole.fr/accueil/recherche/rayonnement/prix-et-distinctions/distinctions-academiques/paul-saves-chercheur-associe-a-lirit-et-a-ut-capitole-laureat-du-grand-prix-scientifique-pierre-de-fermat-2026" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">UT Capitole <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://intranet.irit.fr/Hebdo/Public/actus.php?numero=8368" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">IRIT <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://academiedulanguedoc.fr/26-11-23-prix-fermat-2026/" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">Académie du Languedoc (Éloge) <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://academiedulanguedoc.fr/26-11-23-salle-des-illustres/" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">Séance solennelle <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://www.ladepeche.fr/2026/12/11/eric-neuhoff-parraine-la-136e-seance-de-lacademie-du-languedoc-et-celebre-limportance-des-arts-et-sciences-a-toulouse-13699000.php" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">La Dépêche du Midi <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://occitaniematin.fr/haute-garonne/toulouse/paul-saves-recompense-par-le-grand-prix-scientifique-pierre-de-fermat-2026" target="_blank" rel="noopener noreferrer" class="text-primary">Occitanie Matin <i class="fas fa-external-link-alt ml-1"></i></a>
-            </div>
-          </div>
-
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <p class="small mb-1 font-weight-bold text-dark">Redoc SPI Interview</p>
-            <p class="small mb-1 text-secondary">"Du code à l’avion vert : ce que ma thèse m’a appris..."</p>
-            <a href="https://www.docteurs-spi.org/post/du-code-%C3%A0-l-avion-vert-ce-que-ma-th%C3%A8se-m-a-appris-sur-la-complexit%C3%A9-le-doute-et-le-collectif" target="_blank" class="small text-primary">Read Interview <i class="fas fa-external-link-alt ml-1"></i></a>
-          </div>
-
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <p class="small mb-1 font-weight-bold text-dark">CNRS Interview</p>
-            <p class="small mb-1 text-secondary">"La science ouverte, moteur des avions éco-conçus"</p>
-            <div class="d-flex small">
-              <a href="https://www.insmi.cnrs.fr/fr/cnrsinfo/science-ouverte-moteur-avions-eco-concus" target="_blank" class="text-primary mr-3">CNRS Info <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://www.irit.fr/la-science-ouverte-moteur-pour-des-avions-eco-concus-avec-paul-saves-de-lirit/" target="_blank" class="text-primary">IRIT News <i class="fas fa-external-link-alt ml-1"></i></a>
-            </div>
-          </div>
-
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <p class="small mb-1 font-weight-bold text-dark">Open Science Award Coverage</p>
-            <p class="small mb-1 text-secondary">"Un prix national pour la science ouverte décerné à Paul Saves"</p>
-            <div class="d-flex flex-wrap small">
-              <a href="https://www.ouvrirlascience.fr/remise-de-prix-science-ouverte-de-la-these-edition-2025/" target="_blank" class="text-primary mr-3">Ministry of Research (MESR) <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://www.irit.fr/paul-saves-laureat-du-prix-science-ouverte-de-la-these-2025/" target="_blank" class="text-primary mr-3">IRIT <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://www.isae-supaero.fr/isae-supaero-6/notre-newsroom/toutes-nos-actualites/un-prix-national-pour-la-science-ouverte-decerne-a-paul-saves/" target="_blank" class="text-primary mr-3">ISAE-SUPAERO <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://lopinion.com/articles/actualite/32805_toulouse-un-jeune-chercheur-recompense-these-eco-conception-avions-science-ouverte" target="_blank" rel="noopener noreferrer" class="text-primary">L'Opinion Indépendante <i class="fas fa-external-link-alt ml-1"></i></a>
-            </div>
-          </div>
-
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <p class="small mb-1 font-weight-bold text-dark">JFSMA Best Paper Award Coverage</p>
-            <p class="small mb-1 text-secondary">"The Best AI Paper Award presented to researchers from IRIT / UT Capitole at JFSMA 2026"</p>
-            <a href="https://www.ut-capitole.fr/home/research/outreach/prizes-and-distinctions/institutional-recognition/the-best-ai-paper-award-presented-to-researchers-from-irit-ut-capitole-at-jfsma-2026" target="_blank" class="small text-primary">UT Capitole <i class="fas fa-external-link-alt ml-1"></i></a>
-          </div>
-
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <p class="small mb-1 font-weight-bold text-dark">IDA Frontier Prize Coverage</p>
-            <p class="small mb-1 text-secondary">"Une IA plus performante pour détecter les anomalies, récompensée à l’international"</p>
-            <div class="d-flex flex-wrap small">
-              <a href="https://www.ut-capitole.fr/accueil/recherche/prix-et-distinctions/distinctions-academiques/une-ia-plus-performante-pour-detecter-les-anomalies-recompensee-a-linternational" target="_blank" class="text-primary mr-3">UT Capitole <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://www.irit.fr/une-ia-plus-performante-pour-detecter-les-anomalies-recompensee-a-linternational/" target="_blank" class="text-primary mr-3">IRIT <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://lopinion.com/articles/actualite/33576_ecole-toulousaine-brille-international-ia" target="_blank" rel="noopener noreferrer" class="text-primary">L'Opinion Indépendante <i class="fas fa-external-link-alt ml-1"></i></a>
-            </div>
-          </div>
-
-
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <p class="small mb-1 font-weight-bold text-dark">AIAA Best Paper Awards Coverage</p>
-            <p class="small mb-1 text-secondary">Decarbonation methodologies for sustainable mobility</p>
-            <div class="d-flex flex-wrap small">
-              <a href="https://aerospaceamerica.aiaa.org/bulletin/november-2024-aiaa-bulletin/" target="_blank" class="text-primary mr-3">Aerospace America (2024) <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://aerospaceamerica.aiaa.org/bulletin/november-2023-aiaa-bulletin/" target="_blank" class="text-primary mr-3">Aerospace America (2023) <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://www.isae-supaero.fr/en/isae-supaero/our-newsroom/news/work-on-decarbonising-aviation-recognised-by-the-american-institute-of-aeronautics-and-astronautics-aiaa" target="_blank" class="text-primary mr-3">ISAE-SUPAERO <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://www.isae-alumni.net/fr/news/paul-saves-doctorant-isae-supaero-onera-remporte-le-prix-du-meilleur-papier-2022-delivre-par-l-aiaa-6791" target="_blank" class="text-primary mr-3">ISAE Alumni Interview <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://onera.fr/fr/actualites/un-doctorant-onera-obtient-un-prix-prestigieux" target="_blank" class="text-primary mr-3">ONERA News <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://engineeringnet.be/fr/actualites/item/20961/laiaa-recompense-des-travaux-sur-la-decarbonation-de-laviation" target="_blank" class="text-primary">EngineeringNet <i class="fas fa-external-link-alt ml-1"></i></a>
-            </div>
-          </div>
-        </div>
       </div>
 
       <div class="col-md-4">
@@ -372,5 +283,128 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
         </div>
       </div>
     </div>
+
+    <!-- Media & Press Section (Full Width) -->
+    <section id="media-press" class="mt-4 pt-4 border-top">
+      <div class="d-flex justify-content-between align-items-baseline flex-wrap mb-3">
+        <h2 class="h5 font-weight-bold mb-0 text-uppercase text-primary" style="letter-spacing: 1px;"><i class="fas fa-newspaper mr-2"></i> Media &amp; Press</h2>
+        <a href="{{ '/contact/' | relative_url }}#press-photos" class="x-small text-muted">Short Bio &amp; Press Photos &rarr;</a>
+      </div>
+
+      <!-- Featured Portraits & Interviews -->
+      <div class="row mb-3">
+        <div class="col-md-4 mb-3">
+          <div class="card border-0 bg-light shadow-sm h-100" style="border-top: 3px solid var(--ieee-blue) !important;">
+            <div class="card-body py-3 px-3 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge badge-primary">Feature Portrait</span>
+                  <span class="x-small text-muted font-weight-bold">Dec 2026</span>
+                </div>
+                <h3 class="h6 font-weight-bold text-dark mb-1">L'Opinion Indépendante</h3>
+                <p class="x-small text-secondary mb-2">« Paul Saves, plus jeune Toulousain à décrocher le Grand Prix Scientifique Pierre de Fermat »</p>
+              </div>
+              <a href="https://lopinion.com/articles/portraits/36553_portrait-mathematicien-informaticien-paul-saves-plus-jeune-toulousain-decrocher-grand-prix-scientifique-pierre-de-fermat" target="_blank" rel="noopener noreferrer" class="x-small font-weight-bold text-primary">Read portrait <i class="fas fa-external-link-alt ml-1"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+          <div class="card border-0 bg-light shadow-sm h-100" style="border-top: 3px solid var(--ieee-blue) !important;">
+            <div class="card-body py-3 px-3 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge badge-secondary">Interview</span>
+                  <span class="x-small text-muted font-weight-bold">2025</span>
+                </div>
+                <h3 class="h6 font-weight-bold text-dark mb-1">CNRS Info (INSMI)</h3>
+                <p class="x-small text-secondary mb-2">« La science ouverte, moteur des avions éco-conçus »</p>
+              </div>
+              <div class="x-small font-weight-bold">
+                <a href="https://www.insmi.cnrs.fr/fr/cnrsinfo/science-ouverte-moteur-avions-eco-concus" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">CNRS Info <i class="fas fa-external-link-alt ml-1"></i></a>
+                <a href="https://www.irit.fr/la-science-ouverte-moteur-pour-des-avions-eco-concus-avec-paul-saves-de-lirit/" target="_blank" rel="noopener noreferrer" class="text-secondary">IRIT</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+          <div class="card border-0 bg-light shadow-sm h-100" style="border-top: 3px solid var(--ieee-blue) !important;">
+            <div class="card-body py-3 px-3 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge badge-secondary">Interview</span>
+                  <span class="x-small text-muted font-weight-bold">2025</span>
+                </div>
+                <h3 class="h6 font-weight-bold text-dark mb-1">Redoc SPI</h3>
+                <p class="x-small text-secondary mb-2">« Du code à l'avion vert : ce que ma thèse m'a appris sur la complexité, le doute et le collectif »</p>
+              </div>
+              <a href="https://www.docteurs-spi.org/post/du-code-%C3%A0-l-avion-vert-ce-que-ma-th%C3%A8se-m-a-appris-sur-la-complexit%C3%A9-le-doute-et-le-collectif" target="_blank" rel="noopener noreferrer" class="x-small font-weight-bold text-primary">Read interview <i class="fas fa-external-link-alt ml-1"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Compact Selected Coverage Index -->
+      <div class="card border-0 bg-light shadow-sm">
+        <div class="card-body py-3 px-3">
+          <h3 class="x-small font-weight-bold text-uppercase text-muted mb-2" style="letter-spacing: 0.6px;">Selected Press &amp; Institutional Coverage</h3>
+
+          <div class="d-flex flex-column flex-md-row align-items-md-baseline py-2 border-bottom">
+            <div class="small font-weight-bold text-dark mr-md-3 mb-1 mb-md-0" style="min-width: 245px;">
+              <span class="text-primary mr-2">2026</span> Grand Prix Pierre de Fermat
+            </div>
+            <div class="d-flex flex-wrap" style="gap: 6px;">
+              <a href="https://www.ladepeche.fr/2026/12/11/eric-neuhoff-parraine-la-136e-seance-de-lacademie-du-languedoc-et-celebre-limportance-des-arts-et-sciences-a-toulouse-13699000.php" target="_blank" rel="noopener noreferrer" class="badge badge-white border text-dark font-weight-normal px-2 py-1">La Dépêche du Midi</a>
+              <a href="https://occitaniematin.fr/haute-garonne/toulouse/paul-saves-recompense-par-le-grand-prix-scientifique-pierre-de-fermat-2026" target="_blank" rel="noopener noreferrer" class="badge badge-white border text-dark font-weight-normal px-2 py-1">Occitanie Matin</a>
+              <a href="https://www.ird.fr/paul-saves-laureat-du-grand-prix-scientifique-pierre-de-fermat-2026" target="_blank" rel="noopener noreferrer" class="badge badge-white border text-secondary font-weight-normal px-2 py-1">IRD</a>
+              <a href="https://sciences.sorbonne-universite.fr/actualites/paul-saves-laureat-du-grand-prix-scientifique-pierre-de-fermat-2026" target="_blank" rel="noopener noreferrer" class="badge badge-white border text-secondary font-weight-normal px-2 py-1">Sorbonne Université</a>
+              <a href="https://www.ut-capitole.fr/accueil/recherche/rayonnement/prix-et-distinctions/distinctions-academiques/paul-saves-chercheur-associe-a-lirit-et-a-ut-capitole-laureat-du-grand-prix-scientifique-pierre-de-fermat-2026" target="_blank" rel="noopener noreferrer" class="badge badge-white border text-secondary font-weight-normal px-2 py-1">UT Capitole</a>
+              <a href="https://intranet.irit.fr/Hebdo/Public/actus.php?numero=8368" target="_blank" rel="noopener noreferrer" class="badge badge-white border text-secondary font-weight-normal px-2 py-1">IRIT</a>
+              <a href="https://academiedulanguedoc.fr/26-11-23-prix-fermat-2026/" target="_blank" rel="noopener noreferrer" class="badge badge-white border text-secondary font-weight-normal px-2 py-1">Académie du Languedoc (Éloge)</a>
+              <a href="https://academiedulanguedoc.fr/26-11-23-salle-des-illustres/" target="_blank" rel="noopener noreferrer" class="badge badge-white border text-secondary font-weight-normal px-2 py-1">Séance solennelle</a>
+            </div>
+          </div>
+
+          <div class="d-flex flex-column flex-md-row align-items-md-baseline py-2 border-bottom">
+            <div class="small font-weight-bold text-dark mr-md-3 mb-1 mb-md-0" style="min-width: 245px;">
+              <span class="text-primary mr-2">2026</span> IDA Frontier &amp; JFSMA Prizes
+            </div>
+            <div class="d-flex flex-wrap" style="gap: 6px;">
+              <a href="https://lopinion.com/articles/actualite/33576_ecole-toulousaine-brille-international-ia" target="_blank" rel="noopener noreferrer" class="badge badge-white border text-dark font-weight-normal px-2 py-1">L'Opinion Indépendante</a>
+              <a href="https://www.ut-capitole.fr/accueil/recherche/prix-et-distinctions/distinctions-academiques/une-ia-plus-performante-pour-detecter-les-anomalies-recompensee-a-linternational" target="_blank" rel="noopener noreferrer" class="badge badge-white border text-secondary font-weight-normal px-2 py-1">UT Capitole (IDA)</a>
+              <a href="https://www.irit.fr/une-ia-plus-performante-pour-detecter-les-anomalies-recompensee-a-linternational/" target="_blank" rel="noopener noreferrer" class="badge badge-white border text-secondary font-weight-normal px-2 py-1">IRIT (IDA)</a>
+              <a href="https://www.ut-capitole.fr/home/research/outreach/prizes-and-distinctions/institutional-recognition/the-best-ai-paper-award-presented-to-researchers-from-irit-ut-capitole-at-jfsma-2026" target="_blank" rel="noopener noreferrer" class="badge badge-white border text-secondary font-weight-normal px-2 py-1">UT Capitole (JFSMA)</a>
+            </div>
+          </div>
+
+          <div class="d-flex flex-column flex-md-row align-items-md-baseline py-2 border-bottom">
+            <div class="small font-weight-bold text-dark mr-md-3 mb-1 mb-md-0" style="min-width: 245px;">
+              <span class="text-primary mr-2">2025</span> Open Science PhD Award
+            </div>
+            <div class="d-flex flex-wrap" style="gap: 6px;">
+              <a href="https://lopinion.com/articles/actualite/32805_toulouse-un-jeune-chercheur-recompense-these-eco-conception-avions-science-ouverte" target="_blank" rel="noopener noreferrer" class="badge badge-white border text-dark font-weight-normal px-2 py-1">L'Opinion Indépendante</a>
+              <a href="https://www.ouvrirlascience.fr/remise-de-prix-science-ouverte-de-la-these-edition-2025/" target="_blank" rel="noopener noreferrer" class="badge badge-white border text-secondary font-weight-normal px-2 py-1">Ministry of Research (MESR)</a>
+              <a href="https://www.irit.fr/paul-saves-laureat-du-prix-science-ouverte-de-la-these-2025/" target="_blank" rel="noopener noreferrer" class="badge badge-white border text-secondary font-weight-normal px-2 py-1">IRIT</a>
+              <a href="https://www.isae-supaero.fr/isae-supaero-6/notre-newsroom/toutes-nos-actualites/un-prix-national-pour-la-science-ouverte-decerne-a-paul-saves/" target="_blank" rel="noopener noreferrer" class="badge badge-white border text-secondary font-weight-normal px-2 py-1">ISAE-SUPAERO</a>
+            </div>
+          </div>
+
+          <div class="d-flex flex-column flex-md-row align-items-md-baseline pt-2 pb-1">
+            <div class="small font-weight-bold text-dark mr-md-3 mb-1 mb-md-0" style="min-width: 245px;">
+              <span class="text-primary mr-2">2022–24</span> AIAA Best Paper Awards
+            </div>
+            <div class="d-flex flex-wrap" style="gap: 6px;">
+              <a href="https://aerospaceamerica.aiaa.org/bulletin/november-2024-aiaa-bulletin/" target="_blank" rel="noopener noreferrer" class="badge badge-white border text-dark font-weight-normal px-2 py-1">Aerospace America (2024)</a>
+              <a href="https://aerospaceamerica.aiaa.org/bulletin/november-2023-aiaa-bulletin/" target="_blank" rel="noopener noreferrer" class="badge badge-white border text-dark font-weight-normal px-2 py-1">Aerospace America (2023)</a>
+              <a href="https://engineeringnet.be/fr/actualites/item/20961/laiaa-recompense-des-travaux-sur-la-decarbonation-de-laviation" target="_blank" rel="noopener noreferrer" class="badge badge-white border text-dark font-weight-normal px-2 py-1">EngineeringNet</a>
+              <a href="https://onera.fr/fr/actualites/un-doctorant-onera-obtient-un-prix-prestigieux" target="_blank" rel="noopener noreferrer" class="badge badge-white border text-secondary font-weight-normal px-2 py-1">ONERA</a>
+              <a href="https://www.isae-supaero.fr/en/isae-supaero/our-newsroom/news/work-on-decarbonising-aviation-recognised-by-the-american-institute-of-aeronautics-and-astronautics-aiaa" target="_blank" rel="noopener noreferrer" class="badge badge-white border text-secondary font-weight-normal px-2 py-1">ISAE-SUPAERO</a>
+              <a href="https://www.isae-alumni.net/fr/news/paul-saves-doctorant-isae-supaero-onera-remporte-le-prix-du-meilleur-papier-2022-delivre-par-l-aiaa-6791" target="_blank" rel="noopener noreferrer" class="badge badge-white border text-secondary font-weight-normal px-2 py-1">ISAE Alumni</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </div>
 </div>
