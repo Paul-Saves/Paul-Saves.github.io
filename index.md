@@ -16,8 +16,24 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
 </p>
       
       <div class="mt-4 mb-5">
-        <a href="https://linkedin.com/in/{{ site.linkedin_username }}" target="_blank" class="btn btn-outline-secondary btn-sm shadow-sm mr-2"><i class="fab fa-linkedin mr-2"></i> LinkedIn Profile</a>
-        <a href="https://lopinion.com/articles/portraits/36553_portrait-mathematicien-informaticien-paul-saves-plus-jeune-toulousain-decrocher-grand-prix-scientifique-pierre-de-fermat" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm shadow-sm"><i class="fas fa-newspaper mr-2"></i> Press Portrait (2026)</a>
+        <a href="{{ '/assets/docs/CV_Paul_Saves.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm shadow-sm mr-2 mb-2"><i class="fas fa-file-pdf mr-2"></i> Download CV (PDF)</a>
+        <a href="https://linkedin.com/in/{{ site.linkedin_username }}" target="_blank" class="btn btn-outline-secondary btn-sm shadow-sm mr-2 mb-2"><i class="fab fa-linkedin mr-2"></i> LinkedIn Profile</a>
+        <a href="https://lopinion.com/articles/portraits/36553_portrait-mathematicien-informaticien-paul-saves-plus-jeune-toulousain-decrocher-grand-prix-scientifique-pierre-de-fermat" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm shadow-sm mb-2"><i class="fas fa-newspaper mr-2"></i> Press Portrait (2026)</a>
+      </div>
+    </section>
+
+    <section id="latest-news" class="mb-5">
+      <h2 class="h5 font-weight-bold mb-3 text-uppercase text-primary" style="letter-spacing: 1px;"><i class="fas fa-bullhorn mr-2"></i> Latest News</h2>
+      <div class="card border-0 bg-light shadow-sm" style="border-left: 4px solid var(--ieee-blue) !important;">
+        <div class="card-body py-3">
+          <ul class="list-unstyled small mb-0">
+            <li class="mb-2"><span class="badge badge-primary mr-2">Dec 2026</span> Two new 2027 acceptances: first-author paper in <strong>Findings of AAMAS 2027</strong> (Hanoi, Vietnam) and Springer edited-volume chapter at <strong>CUPUM 2027</strong> (Sydney, Australia). <a href="{{ '/publications/' | relative_url }}#conferences" class="text-primary">Publications &rarr;</a></li>
+            <li class="mb-2"><span class="badge badge-primary mr-2">Dec 2026</span> Feature portrait in <strong><em>L'Opinion Indépendante</em></strong> following the Grand Prix Scientifique Pierre de Fermat. <a href="https://lopinion.com/articles/portraits/36553_portrait-mathematicien-informaticien-paul-saves-plus-jeune-toulousain-decrocher-grand-prix-scientifique-pierre-de-fermat" target="_blank" rel="noopener noreferrer" class="text-primary">Read &rarr;</a></li>
+            <li class="mb-2"><span class="badge badge-secondary mr-2">Dec 2026</span> Paper accepted at <strong>ICAART 2027</strong> (Valletta, Malta); appointed Program Committee Member for <strong>ECAI 2027</strong> (Athens) and <strong>AAMAS 2027</strong> (Hanoi).</li>
+            <li class="mb-2"><span class="badge badge-warning text-dark mr-2">Nov 2026</span> Awarded the <strong>Grand Prix de Science « Pierre de Fermat »</strong> (Académie du Languedoc) and appointed Associate Researcher at <strong>CNRS / IRIT</strong> and <strong>LMI ACROSS</strong> (Hanoi).</li>
+            <li class="mb-0"><span class="badge badge-success mr-2">Oct 2026</span> Joined <strong>IRD (UMI 209 UMMISCO, Sorbonne Université)</strong> as a Tenured Research Scientist (Chargé de Recherche); research stay at the <strong>University of Exeter</strong> (British Council Springboard PI).</li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -193,11 +209,11 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
             <span class="text-muted small font-weight-bold">2022</span> 
             <p class="small mb-0"><strong>International Research Secondment</strong> at Polytechnique Montréal, Canada.</p>
           </div>
-          <!-- Award 2019 -->
+          <!-- Award 2020 -->
           <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
             <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <span class="text-muted small font-weight-bold">2019</span> 
-            <p class="small mb-0"><i class="fas fa-award text-warning mr-1"></i> <strong>AIRBUS &amp; INSA National AI Contest</strong> – Finalist.</p>
+            <span class="text-muted small font-weight-bold">2020</span> 
+            <p class="small mb-0"><i class="fas fa-award text-warning mr-1"></i> <strong>Airbus &amp; INSA Toulouse National AI Contest (Défi IA)</strong> – Finalist (6th / 89 teams) — <a href="https://defi-ia.insa-toulouse.fr/" target="_blank" rel="noopener noreferrer" class="text-primary">Défi IA <i class="fas fa-external-link-alt ml-1"></i></a>.</p>
           </div>
           <!-- Role 2019 -->
           <div class="news-item pl-4 mb-3 border-left" style="position: relative;">	

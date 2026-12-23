@@ -91,6 +91,33 @@ description: "Office locations (IRD Aubervilliers, Sorbonne Université Paris, C
 
 <hr class="my-5">
 
+<!-- Short Bio for Seminars, Conferences & Press -->
+<section id="short-bio" class="mb-5">
+  <h2 class="h5 font-weight-bold mb-3 text-primary text-uppercase"><i class="fas fa-id-card mr-2"></i> Short Biography (Seminars, Conferences &amp; Press)</h2>
+  <div class="row">
+    <div class="col-md-6 mb-3">
+      <div class="card border-0 bg-light shadow-sm h-100">
+        <div class="card-body py-3">
+          <h3 class="h6 font-weight-bold text-uppercase text-muted small mb-2">English</h3>
+          <p class="small text-justify text-secondary mb-0">
+            <strong>Dr. Paul Saves</strong> is a Tenured Research Scientist (Chargé de Recherche) at the French National Research Institute for Sustainable Development (IRD, UMI 209 UMMISCO, Sorbonne Université) and an Associate Researcher at CNRS/IRIT (Université Toulouse Capitole) and LMI ACROSS (Thuy Loi University, Hanoi). He holds a Ph.D. in Applied Mathematics from ISAE-SUPAERO/ONERA (2024). His research focuses on frugal and explainable AI, surrogate modeling, Bayesian optimization, and agent-based simulations for complex socio-environmental and engineering systems. Lead developer of SMT 2.0, he has received ten scientific distinctions, including the French Ministry of Research Open Science PhD Award (2025) and the Grand Prix Scientifique Pierre de Fermat (2026).
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6 mb-3">
+      <div class="card border-0 bg-light shadow-sm h-100">
+        <div class="card-body py-3">
+          <h3 class="h6 font-weight-bold text-uppercase text-muted small mb-2">Français</h3>
+          <p class="small text-justify text-secondary mb-0">
+            <strong>Paul Saves</strong> est chargé de recherche à l'Institut de Recherche pour le Développement (IRD, UMI 209 UMMISCO, Sorbonne Université) et chercheur associé au CNRS/IRIT (Université Toulouse Capitole) ainsi qu'au LMI ACROSS (Université Thuy Loi, Hanoï). Docteur en mathématiques appliquées de l'ISAE-SUPAERO/ONERA (2024), il développe des méthodes d'intelligence artificielle frugale et explicable, des modèles de substitution et de l'optimisation bayésienne pour les systèmes complexes socio-environnementaux et l'éco-conception. Développeur principal de la boîte à outils open source SMT 2.0, il a reçu dix distinctions scientifiques, dont le Prix Science Ouverte de la thèse du MESR (2025) et le Grand Prix Scientifique Pierre de Fermat (2026).
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <div class="text-center">
   <p class="small text-muted font-italic">Inquiries regarding frugal AI, surrogate modeling (SMT 2.0, SEGOMOE), complex systems, or research collaborations are welcome.</p>
 </div>

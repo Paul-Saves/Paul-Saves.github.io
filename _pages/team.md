@@ -126,13 +126,19 @@ description: "Ph.D. supervision, doctoral and postdoctoral mentoring, alumni, an
 
     <!-- Open Positions -->
     <section id="open-positions" class="mb-5">
-      <h2 class="h5 font-weight-bold mb-4 text-info text-uppercase"><i class="fas fa-door-open mr-2"></i> Open Positions</h2>
+      <h2 class="h5 font-weight-bold mb-4 text-info text-uppercase"><i class="fas fa-door-open mr-2"></i> Open Positions &amp; External Fellowships</h2>
       
       <div class="alert alert-info shadow-sm mb-3" role="alert" style="border-left: 4px solid #17a2b8; background-color: #e0f7fa; color: #0c5460;">
-        <h4 class="alert-heading h6 font-weight-bold"><i class="fas fa-user-graduate mr-2"></i> PhD / Master Thesis Opportunities</h4>
-        <p class="small mb-2">All currently funded positions have been filled.</p>
+        <h4 class="alert-heading h6 font-weight-bold"><i class="fas fa-user-graduate mr-2"></i> PhD, Postdoc &amp; Master Thesis Opportunities</h4>
+        <p class="small mb-2">All currently funded internal positions have been filled. However, I actively welcome and support strong candidates applying for <strong>externally funded doctoral or mobility fellowships</strong>, including:</p>
+        <ul class="small mb-2 pl-3">
+          <li><strong>France Excellence Eiffel</strong> (Campus France — PhD / Master)</li>
+          <li><strong>IRD ARTS</strong> (Allocations de Recherche pour une Thèse au Sud)</li>
+          <li><strong>LPDP</strong> (Indonesia), <strong>CSC</strong> (China), and national doctoral scholarships</li>
+          <li><strong>CIFRE</strong> industrial PhD partnerships and bilateral mobility grants (e.g., British Council, French Embassy Science &amp; Impact)</li>
+        </ul>
         <hr style="border-top-color: #117a8b; opacity: 0.3;">
-        <p class="mb-0 small"><i class="fas fa-envelope mr-1"></i> Feel free to <a href="{{ '/contact/' | relative_url }}" class="font-weight-bold" style="color: #0c5460; text-decoration: underline;">contact me</a> with your CV and a brief statement of interest regarding potential future openings or externally funded fellowships.</p>
+        <p class="mb-0 small"><i class="fas fa-envelope mr-1"></i> Feel free to <a href="{{ '/contact/' | relative_url }}" class="font-weight-bold" style="color: #0c5460; text-decoration: underline;">contact me</a> well ahead of fellowship deadlines with your CV, transcripts, and a brief research statement aligned with Frugal AI, XAI, Surrogate Modeling, or Agent-Based Simulations.</p>
       </div>
     </section>
 

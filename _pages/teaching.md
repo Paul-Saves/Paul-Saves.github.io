@@ -86,4 +86,27 @@ description: "Teaching philosophy and core courses in machine learning, artifici
   </div>
 </section>
 
+<hr class="my-5">
+
+<!-- Open Teaching Resources & Tutorials -->
+<section id="open-resources" class="mb-5">
+  <h2 class="h5 font-weight-bold mb-4 text-primary text-uppercase"><i class="fas fa-laptop-code mr-2"></i> Open Teaching Resources &amp; Interactive Tutorials</h2>
+  <div class="card border-0 bg-light shadow-sm" style="border-left: 4px solid #28a745 !important;">
+    <div class="card-body">
+      <p class="small text-secondary text-justify mb-3">
+        In line with my commitment to open science and reproducible education, hands-on Jupyter &amp; Google Colab tutorials covering surrogate modeling, Gaussian processes, uncertainty quantification (PCE / Sobol), multi-fidelity modeling, explainable surrogates, and Bayesian optimization are freely accessible online:
+      </p>
+      <div class="d-flex flex-wrap mb-3" style="gap: 8px;">
+        <a href="https://github.com/SMTorg/smt/blob/master/tutorial/README.md" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-dark shadow-sm"><i class="fab fa-github mr-1"></i> SMT Jupyter / Colab Tutorials</a>
+        <a href="https://github.com/SMTorg/smt-use-cases" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-dark shadow-sm"><i class="fas fa-flask mr-1"></i> Applied Use Cases</a>
+        <a href="https://smt.readthedocs.io/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary shadow-sm"><i class="fas fa-book mr-1"></i> SMT Documentation</a>
+        <a href="https://github.com/SMTorg/smt-explainability" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-secondary shadow-sm"><i class="fas fa-search mr-1"></i> XAI Surrogates (SMT-EX)</a>
+      </div>
+      <p class="x-small text-muted mb-0">
+        <i class="fas fa-envelope mr-1"></i> Course slides and lab notebooks for Université Toulouse Capitole and ISAE-SUPAERO modules are available to educators and students upon <a href="{{ '/contact/' | relative_url }}" class="text-primary">request</a>.
+      </p>
+    </div>
+  </div>
+</section>
+
 

@@ -6,6 +6,7 @@ description: "Journal articles, international conference proceedings, preprints,
 ---
 
 <div class="btn-group btn-group-sm mb-5 shadow-sm" role="group">
+  <a href="#selected" class="btn btn-outline-primary">Selected</a>
   <a href="#journals" class="btn btn-outline-secondary">Journals</a>
   <a href="#conferences" class="btn btn-outline-secondary">Conferences</a>
   <a href="#preprints" class="btn btn-outline-secondary">Preprints</a>
@@ -18,6 +19,118 @@ description: "Journal articles, international conference proceedings, preprints,
   <a href="{{ site.dblp_url }}" target="_blank" class="badge badge-light border text-secondary p-2"><i class="ai ai-dblp mr-1"></i> DBLP</a>
 </div>
 
+<!-- Selected Highlights -->
+<section id="selected" class="mb-5">
+  <h2 class="h5 font-weight-bold mb-3 text-primary text-uppercase border-bottom pb-2"><i class="fas fa-star mr-2"></i> Selected Highlights</h2>
+  <div class="card border-0 bg-light shadow-sm" style="border-left: 4px solid var(--ieee-blue) !important;">
+    <div class="card-body py-3 small">
+      <div class="mb-3 pb-2 border-bottom">
+        <strong>SMT 2.0: A Surrogate Modeling Toolbox with a focus on hierarchical and mixed variables Gaussian processes</strong><br>
+        <span class="text-muted">P. Saves, R. Lafage, N. Bartoli, Y. Diouane, J. Bussemaker, T. Lefebvre, J. T. Hwang, J. Morlier, and J. R. R. A. Martins — <em>Advances in Engineering Software</em>, vol. 188, 2024.</span>
+        <div class="mt-1">
+          <a href="https://doi.org/10.1016/j.advengsoft.2023.103571" target="_blank" class="badge badge-light border mr-1">DOI</a>
+          <a href="https://github.com/SMTorg/smt" target="_blank" class="badge badge-dark mr-1"><i class="fab fa-github mr-1"></i>Code</a>
+          <span class="badge text-white" style="background-color: #d63384;">CS Q1</span>
+        </div>
+        <details class="mt-1">
+          <summary class="text-primary x-small" style="cursor: pointer;">BibTeX</summary>
+<pre class="bg-white border rounded p-2 mt-1 mb-0 x-small"><code>@article{saves2024smt,
+  title={SMT 2.0: A Surrogate Modeling Toolbox with a focus on hierarchical and mixed variables Gaussian processes},
+  author={Saves, Paul and Lafage, R{\'e}mi and Bartoli, Nathalie and Diouane, Youssef and Bussemaker, Jasper and Lefebvre, Thierry and Hwang, John T. and Morlier, Joseph and Martins, Joaquim R. R. A.},
+  journal={Advances in Engineering Software},
+  volume={188},
+  pages={103571},
+  year={2024},
+  doi={10.1016/j.advengsoft.2023.103571}
+}</code></pre>
+        </details>
+      </div>
+
+      <div class="mb-3 pb-2 border-bottom">
+        <strong>Interpretable and Explainable Surrogate Modeling for Simulations: A State-of-the-Art Survey and Perspectives on Explainable AI for Decision-Making</strong><br>
+        <span class="text-muted">P. S. Palar, P. Saves, M. D. Robani, N. Verstaevel, M. Garouani, J. Aligon, K. Shimoyama, J. Morlier, and B. Gaudou — <em>Archives of Computational Methods in Engineering</em>, vol. 33, no. 9, pp. 12511–12565, 2026.</span>
+        <div class="mt-1">
+          <a href="https://doi.org/10.1007/s11831-026-10600-z" target="_blank" class="badge badge-light border mr-1">DOI</a>
+          <a href="https://github.com/SMTorg/smt-explainability" target="_blank" class="badge badge-dark mr-1"><i class="fab fa-github mr-1"></i>Code</a>
+          <span class="badge text-white" style="background-color: #d63384;">CS Q1 and Maths Q1</span>
+        </div>
+        <details class="mt-1">
+          <summary class="text-primary x-small" style="cursor: pointer;">BibTeX</summary>
+<pre class="bg-white border rounded p-2 mt-1 mb-0 x-small"><code>@article{palar2026interpretable,
+  title={Interpretable and Explainable Surrogate Modeling for Simulations: A State-of-the-Art Survey and Perspectives on Explainable AI for Decision-Making},
+  author={Palar, Pramudita Satria and Saves, Paul and Robani, Muhammad Daffa and Verstaevel, Nicolas and Garouani, Moncef and Aligon, Julien and Shimoyama, Koji and Morlier, Joseph and Gaudou, Benoit},
+  journal={Archives of Computational Methods in Engineering},
+  volume={33},
+  number={9},
+  pages={12511--12565},
+  year={2026},
+  doi={10.1007/s11831-026-10600-z}
+}</code></pre>
+        </details>
+      </div>
+
+      <div class="mb-3 pb-2 border-bottom">
+        <strong>Modeling hierarchical spaces: a review and unified framework for surrogate-based architecture design</strong><br>
+        <span class="text-muted">P. Saves, E. Hallé-Hannan, J. Bussemaker, Y. Diouane, and N. Bartoli — <em>Structural and Multidisciplinary Optimization</em>, vol. 69, no. 3, art. 65, 2026.</span>
+        <div class="mt-1">
+          <a href="https://doi.org/10.1007/s00158-026-04249-2" target="_blank" class="badge badge-light border mr-1">DOI</a>
+          <a href="https://github.com/SMTorg/smt-design-space-ext" target="_blank" class="badge badge-dark mr-1"><i class="fab fa-github mr-1"></i>Code</a>
+          <span class="badge text-white" style="background-color: #d63384;">CS Q1</span>
+        </div>
+        <details class="mt-1">
+          <summary class="text-primary x-small" style="cursor: pointer;">BibTeX</summary>
+<pre class="bg-white border rounded p-2 mt-1 mb-0 x-small"><code>@article{saves2026hierarchical,
+  title={Modeling hierarchical spaces: a review and unified framework for surrogate-based architecture design},
+  author={Saves, Paul and Hall{\'e}-Hannan, Edward and Bussemaker, Jasper and Diouane, Youssef and Bartoli, Nathalie},
+  journal={Structural and Multidisciplinary Optimization},
+  volume={69},
+  number={3},
+  pages={65},
+  year={2026},
+  doi={10.1007/s00158-026-04249-2}
+}</code></pre>
+        </details>
+      </div>
+
+      <div class="mb-3 pb-2 border-bottom">
+        <strong>Adaptive Agents in Spatial Double-Auction Markets: Modeling the Emergence of Industrial Symbiosis</strong><br>
+        <span class="text-muted">M. Mastio, P. Saves, B. Gaudou, and N. Verstaevel — <em>Proc. AAMAS 2026</em>, Paphos, Cyprus, 2026.</span>
+        <div class="mt-1">
+          <a href="https://doi.org/10.65109/EXII2056" target="_blank" class="badge badge-light border mr-1">DOI</a>
+          <span class="badge text-white" style="background-color: #d63384;">CORE A*</span>
+        </div>
+        <details class="mt-1">
+          <summary class="text-primary x-small" style="cursor: pointer;">BibTeX</summary>
+<pre class="bg-white border rounded p-2 mt-1 mb-0 x-small"><code>@inproceedings{mastio2026adaptive,
+  title={Adaptive Agents in Spatial Double-Auction Markets: Modeling the Emergence of Industrial Symbiosis},
+  author={Mastio, Matthieu and Saves, Paul and Gaudou, Benoit and Verstaevel, Nicolas},
+  booktitle={Proceedings of the 25th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2026)},
+  year={2026},
+  doi={10.65109/EXII2056}
+}</code></pre>
+        </details>
+      </div>
+
+      <div class="mb-0">
+        <strong>Black-box Active Learning for Discovering New Explanations in Complex System Exploration</strong><br>
+        <span class="text-muted">P. Saves, M. Mastio, J. Soulé, B. Gaudou, and N. Verstaevel — <em>Findings of AAMAS 2027</em>, Hanoi, Vietnam, 2027.</span>
+        <div class="mt-1">
+          <span class="badge text-white" style="background-color: #d63384;">CORE A* (Findings)</span>
+        </div>
+        <details class="mt-1">
+          <summary class="text-primary x-small" style="cursor: pointer;">BibTeX</summary>
+<pre class="bg-white border rounded p-2 mt-1 mb-0 x-small"><code>@inproceedings{saves2027blackbox,
+  title={Black-box Active Learning for Discovering New Explanations in Complex System Exploration},
+  author={Saves, Paul and Mastio, Matthieu and Soul{\'e}, Julien and Gaudou, Benoit and Verstaevel, Nicolas},
+  booktitle={Findings of the 26th International Conference on Autonomous Agents and Multiagent Systems (Findings of AAMAS 2027)},
+  year={2027}
+}</code></pre>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
 
 
 <!-- IEEE Section: Journals -->
@@ -29,7 +142,7 @@ description: "Journal articles, international conference proceedings, preprints,
 </h3>
 
   <div class="ieee-citation mb-4 pb-3 border-bottom">
-    <span class="font-weight-bold">[J1]</span> P. Saves, E. Hallé-Hannan, J. Bussemaker, Y. Diouane, and N. Bartoli, "Modeling hierarchical spaces: a review and unified framework for surrogate-based architecture design," <em>Structural and Multidisciplinary Optimization</em>, vol. 69, no. 3, art. 65, 2026. <a href="https://doi.org/10.1007/s00158-026-04249-2" target="_blank" class="badge badge-light border ml-2">DOI</a>  <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1</span>  </div>
+    <span class="font-weight-bold">[J1]</span> P. Saves, E. Hallé-Hannan, J. Bussemaker, Y. Diouane, and N. Bartoli, "Modeling hierarchical spaces: a review and unified framework for surrogate-based architecture design," <em>Structural and Multidisciplinary Optimization</em>, vol. 69, no. 3, art. 65, 2026. <a href="https://doi.org/10.1007/s00158-026-04249-2" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/SMTorg/smt-design-space-ext" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1</span>  </div>
 
 <div class="ieee-citation mb-4 pb-3 border-bottom">
     <span class="font-weight-bold">[J2]</span> P. Saves, Y. Diouane, N. Bartoli, T. Lefebvre, and J. Morlier, "High-dimensional mixed-categorical Gaussian processes with application to multidisciplinary design optimization for a green aircraft," <em>Structural and Multidisciplinary Optimization</em>, vol. 67, no. 5, art. 81, 2024. <a href="https://doi.org/10.1007/s00158-024-03785-z" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1</span> 
@@ -37,7 +150,7 @@ description: "Journal articles, international conference proceedings, preprints,
   </div>
 
 <div class="ieee-citation mb-4 pb-3 border-bottom">
-    <span class="font-weight-bold">[J3]</span> P. Saves, R. Lafage, N. Bartoli, Y. Diouane, J. Bussemaker, T. Lefebvre, J. T. Hwang, J. Morlier, and J. R. R. A. Martins, "SMT 2.0: A Surrogate Modeling Toolbox with a focus on hierarchical and mixed variables Gaussian processes," <em>Advances in Engineering Software</em>, vol. 188, art. 103571, 2024. <a href="https://doi.org/10.1016/j.advengsoft.2023.103571" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1</span> 
+    <span class="font-weight-bold">[J3]</span> P. Saves, R. Lafage, N. Bartoli, Y. Diouane, J. Bussemaker, T. Lefebvre, J. T. Hwang, J. Morlier, and J. R. R. A. Martins, "SMT 2.0: A Surrogate Modeling Toolbox with a focus on hierarchical and mixed variables Gaussian processes," <em>Advances in Engineering Software</em>, vol. 188, art. 103571, 2024. <a href="https://doi.org/10.1016/j.advengsoft.2023.103571" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/SMTorg/smt" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1</span> 
   </div>
 
 <div class="ieee-citation mb-4 pb-3 border-bottom">
@@ -156,7 +269,7 @@ description: "Journal articles, international conference proceedings, preprints,
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C17]</span> M. D. Robani, P. Saves, L. R. Zuhal, P. S. Palar, and J. Morlier, "SMT-EX: An Explainable Surrogate Modeling Toolbox for Mixed-Variables Design Exploration," in <em>Proc. AIAA SciTech 2025 Forum</em>, Orlando, USA, 2025. <a href="https://doi.org/10.2514/6.2025-0777" target="_blank" class="badge badge-light border ml-2">DOI</a>
+    <span class="font-weight-bold">[C17]</span> M. D. Robani, P. Saves, L. R. Zuhal, P. S. Palar, and J. Morlier, "SMT-EX: An Explainable Surrogate Modeling Toolbox for Mixed-Variables Design Exploration," in <em>Proc. AIAA SciTech 2025 Forum</em>, Orlando, USA, 2025. <a href="https://doi.org/10.2514/6.2025-0777" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/SMTorg/smt-explainability" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a>
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
@@ -235,7 +348,7 @@ description: "Journal articles, international conference proceedings, preprints,
   <h2 class="h5 font-weight-bold mb-4 text-primary text-uppercase border-bottom pb-2"><i class="fas fa-microphone-alt mr-2"></i> Oral Communications & Selected Talks</h2>
   <ul class="list-unstyled small">
     <li class="mb-3">
-      <span class="text-muted font-weight-bold mr-2">2026:</span> <strong>5ème Symposium de la Recherche Scientifique Francophone en Europe centrale et orientale (AUF)</strong>, Académie d'études économiques de Bucarest, Romania. "Multidisciplinarity, Pluridisciplinarity, or Interdisciplinarity? A Practitioner's View for Complex Systems" (Remise du prix de thèse IA RéFIA / AUF).
+      <span class="text-muted font-weight-bold mr-2">2026:</span> <strong>5ème Symposium de la Recherche Scientifique Francophone en Europe centrale et orientale (AUF)</strong>, Académie d'études économiques de Bucarest, Romania. "Multidisciplinarity, Pluridisciplinarity, or Interdisciplinarity? A Practitioner's View for Complex Systems" (Remise du prix de thèse IA RéFIA / AUF). <a href="https://hal.science/hal-05867699" target="_blank" class="badge badge-light border ml-2">HAL</a>
     </li>
     <li class="mb-3">
       <span class="text-muted font-weight-bold mr-2">2026:</span> <strong>Chaire Abertis – École nationale des Ponts et Chaussées</strong>, Paris, France. (Remise du prix Abertis de la recherche pour la Mobilité Durable).
@@ -250,22 +363,28 @@ description: "Journal articles, international conference proceedings, preprints,
       <span class="text-muted font-weight-bold mr-2">2025:</span> <strong>Towards Sustainable Aviation Summit</strong>, Toulouse, France. "Sustainable Eco-design of Hybrid-electric Aircraft."
     </li>
     <li class="mb-3">
-      <span class="text-muted font-weight-bold mr-2">2025:</span> <strong>Docteur, raconte-moi ta thèse en 3 minutes !</strong>, Toulouse, France. (Prix de thèse de la Fondation ISAE-SUPAERO).
+      <span class="text-muted font-weight-bold mr-2">2025:</span> <strong>Docteur, raconte-moi ta thèse en 3 minutes !</strong>, Toulouse, France. (Prix de thèse de la Fondation ISAE-SUPAERO). <a href="https://www.youtube.com/watch?v=bWrtZ0eiwNY" target="_blank" class="badge badge-light border ml-2"><i class="fab fa-youtube text-danger mr-1"></i>Video</a>
     </li>
     <li class="mb-3">
       <span class="text-muted font-weight-bold mr-2">2025:</span> <strong>ANR MIMICO 1st Workshop</strong>, Toulouse, France. "Explainability with mixed variables applied to MAS."
     </li>
     <li class="mb-3">
-      <span class="text-muted font-weight-bold mr-2">2024:</span> <strong>A graph-structured distance for heterogeneous datasets with meta variables</strong>, Toulouse, France, AISSAI (AI for Science).
+      <span class="text-muted font-weight-bold mr-2">2024:</span> <strong>A graph-structured distance for heterogeneous datasets with meta variables</strong>, Toulouse, France, AISSAI (AI for Science). <a href="https://indico.in2p3.fr/event/33412/" target="_blank" class="badge badge-light border ml-2">Program</a>
     </li>
     <li class="mb-3">
-      <span class="text-muted font-weight-bold mr-2">2024:</span> <strong>Workshop on Bayesian optimization & related topics</strong>, Paris, France.
+      <span class="text-muted font-weight-bold mr-2">2024:</span> <strong>Workshop on Bayesian optimization &amp; related topics</strong>, RT-UQ CNRS, Paris, France. "Gaussian process for Bayesian optimization with mixed hierarchical variables." <a href="https://uq.math.cnrs.fr/media/rtuq-bayesopt2024-04-saves.pdf" target="_blank" class="badge badge-light border ml-2"><i class="fas fa-file-pdf text-danger mr-1"></i>Slides</a>
     </li>
     <li class="mb-3">
-      <span class="text-muted font-weight-bold mr-2">2021:</span> <strong>Surrogate Day</strong>, Organizer & Speaker, ISAE-SUPAERO.
+      <span class="text-muted font-weight-bold mr-2">2023:</span> <strong>MASCOT-NUM 2023 Annual Meeting</strong>, Le Croisic, France. "A new mixed-categorical correlation kernel for Gaussian process." <a href="https://mascotnum2023.sciencesconf.org/data/mascotnum2023_Saves.pdf" target="_blank" class="badge badge-light border ml-2"><i class="fas fa-file-pdf text-danger mr-1"></i>Slides</a>
     </li>
     <li class="mb-3">
-      <span class="text-muted font-weight-bold mr-2">2021:</span> <strong>Enhanced kriging models within a Bayesian optimization framework, to handle both continuous and categorical inputs</strong>, Fort Worth, USA, SIAM Conference on Computational Science and Engineering.
+      <span class="text-muted font-weight-bold mr-2">2021:</span> <strong>Surrogate Day</strong>, Organizer &amp; Speaker, ISAE-SUPAERO, Toulouse, France. <a href="https://sites.google.com/view/surday2021/programme" target="_blank" class="badge badge-light border ml-2">Program</a>
+    </li>
+    <li class="mb-3">
+      <span class="text-muted font-weight-bold mr-2">2021:</span> <strong>MASCOT-NUM 2021 PhD Day</strong>, France. "High dimensional multidisciplinary design optimization with Gaussian process for eco-design aircraft." <a href="https://www.gdr-mascotnum.fr/media/mascot21_poster-saves.pdf" target="_blank" class="badge badge-light border ml-2"><i class="fas fa-file-pdf text-danger mr-1"></i>Poster</a>
+    </li>
+    <li class="mb-3">
+      <span class="text-muted font-weight-bold mr-2">2021:</span> <strong>Enhanced kriging models within a Bayesian optimization framework, to handle both continuous and categorical inputs</strong>, Fort Worth, USA, SIAM Conference on Computational Science and Engineering (CSE21). <a href="https://meetings.siam.org/sess/dsp_talk.cfm?p=109302" target="_blank" class="badge badge-light border ml-2">Abstract</a>
     </li>
   </ul>
 </section>

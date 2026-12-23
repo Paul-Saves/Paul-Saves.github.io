@@ -120,7 +120,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
                 <li class="mb-2"><i class="fas fa-star text-primary mr-2"></i> <strong>2026:</strong> Best Paper Award (JFSMA / AFIA) — <a href="https://www.ut-capitole.fr/home/research/outreach/prizes-and-distinctions/institutional-recognition/the-best-ai-paper-award-presented-to-researchers-from-irit-ut-capitole-at-jfsma-2026" target="_blank" class="text-primary">UT Capitole <i class="fas fa-external-link-alt ml-1"></i></a></li>
                 <li class="mb-2"><i class="fas fa-star text-primary mr-2"></i> <strong>2024:</strong> AIAA Best Student Paper Award (MDO TC) — <a href="https://aerospaceamerica.aiaa.org/bulletin/november-2024-aiaa-bulletin/" target="_blank" class="text-primary">Aerospace America <i class="fas fa-external-link-alt ml-1"></i></a></li>
                 <li class="mb-2"><i class="fas fa-star text-primary mr-2"></i> <strong>2022:</strong> AIAA Best Paper Award (MDO TC) — <a href="https://aerospaceamerica.aiaa.org/bulletin/november-2023-aiaa-bulletin/" target="_blank" class="text-primary">Aerospace America <i class="fas fa-external-link-alt ml-1"></i></a></li>
-                <li class="mb-2"><i class="fas fa-star text-primary mr-2"></i> <strong>2019:</strong> AIRBUS &amp; INSA National AI Contest (Finalist)</li>
+                <li class="mb-2"><i class="fas fa-star text-primary mr-2"></i> <strong>2020:</strong> Airbus &amp; INSA Toulouse National AI Contest (Finalist, 6th / 89 teams) — <a href="https://defi-ia.insa-toulouse.fr/" target="_blank" rel="noopener noreferrer" class="text-primary">Défi IA <i class="fas fa-external-link-alt ml-1"></i></a></li>
               </ul>
             </div>
           </div>
@@ -216,12 +216,13 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
       <h2 class="h5 font-weight-bold mb-4 text-primary text-uppercase"><i class="fas fa-bullseye mr-2"></i> Professional Service</h2>
       <div class="row small">
         <div class="col-md-6 mb-4">
-          <h3 class="h6 font-weight-bold mb-3 text-uppercase text-muted">Committees & Memberships</h3>
+          <h3 class="h6 font-weight-bold mb-3 text-uppercase text-muted">Committees &amp; Memberships</h3>
           <ul class="list-unstyled text-secondary">
+            <li class="mb-2"><strong>PhD Monitoring Committee (CSI)</strong> – Member, IMT Mines Albi (CGI / ED EDSYS), <em>Decision-making under multidimensional uncertainty</em> (2026–Present).</li>
             <li class="mb-2"><strong>AAMAS 2027</strong> – Program Committee Member.</li>
             <li class="mb-2"><strong>ECAI 2027</strong> – Program Committee Member.</li>
             <li class="mb-2"><strong>RCIS 2026</strong> – Program Committee Member.</li>
-            <li class="mb-2"><strong>RJCIA 2026</strong> – Program Committee Member.</li>
+            <li class="mb-2"><strong>RJCIA 2026</strong> – Program Committee Member &amp; Best Paper Award Jury.</li>
             <li class="mb-2"><strong>WISE 2026</strong> – Program Committee Member.</li>
             <li class="mb-2"><strong>GDR I-GAIA</strong> – Active Member.</li>
             <li class="mb-2"><strong>RT-UQ CNRS</strong> – Active Member.</li>
