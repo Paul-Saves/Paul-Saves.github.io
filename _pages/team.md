@@ -186,8 +186,8 @@ description: "Ph.D. supervision, doctoral and postdoctoral mentoring, alumni, an
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">John T. Hwang</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Nikolaos Kalliatakis</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Rémi Lafage</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Thierry Lefebvre</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Sébastien Le Digabel</span>
+            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Thierry Lefebvre</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Emilie Lerigoleur</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Baptiste Lesquoy</span>
             <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Jordan Levy</span>

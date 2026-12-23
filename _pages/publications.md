@@ -10,6 +10,7 @@ description: "Journal articles, international conference proceedings, preprints,
   <a href="#journals" class="btn btn-outline-secondary">Journals</a>
   <a href="#conferences" class="btn btn-outline-secondary">Conferences</a>
   <a href="#preprints" class="btn btn-outline-secondary">Preprints</a>
+  <a href="#theses" class="btn btn-outline-secondary">Theses</a>
   <a href="#talks" class="btn btn-outline-secondary">Talks</a>
 </div>
 
@@ -212,7 +213,7 @@ description: "Journal articles, international conference proceedings, preprints,
   </div>
 
   <div class="ieee-citation mb-4 pb-2">
-        <span class="font-weight-bold">[C3]</span> P. Saves, M. Mastio, N. Verstaevel, and B. Gaudou, "From Model-Based Screening to Data-Driven Surrogates: A Multi-Stage Workflow for Exploring Stochastic Agent-Based Models," in <em>MABS 2026 - The 27th International Workshop on Multi-Agent-Based Simulation</em>, Springer, Lecture Notes in Artificial Intelligence, 16939, 2026. <a href="https://doi.org/10.1007/978-3-032-39354-8_11" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/ANR-MIMICO/MABS2026_Preys_Predators" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE C</span>  </div>
+        <span class="font-weight-bold">[C3]</span> P. Saves, M. Mastio, N. Verstaevel, and B. Gaudou, "From Model-Based Screening to Data-Driven Surrogates: A Multi-Stage Workflow for Exploring Stochastic Agent-Based Models," in <em>MABS 2026 - The 27th International Workshop on Multi-Agent-Based Simulation</em>, Springer, Lecture Notes in Artificial Intelligence, vol. 16939, 2026. <a href="https://doi.org/10.1007/978-3-032-39354-8_11" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/ANR-MIMICO/MABS2026_Preys_Predators" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE C</span>  </div>
 
 <div class="ieee-citation mb-4 pb-2">
     <span class="font-weight-bold">[C4]</span> P. Saves, N. Verstaevel, and B. Gaudou, "Modèles de substitution pour les modèles basés agents : enjeux, méthodes et applications," in <em>Proc. JFSMA 2025</em>, Dijon, France, 2025. <a href="https://hal.science/hal-05035806" target="_blank" class="badge badge-light border ml-2">HAL</a> <a href="https://github.com/ANR-MIMICO/JFSMA_Schelling" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE National</span>
@@ -299,7 +300,7 @@ description: "Journal articles, international conference proceedings, preprints,
   </div>
 
   <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C22]</span>  N. Bartoli, T. Lefebvre, R. Lafage, P. Saves, Y. Diouane, J. Morlier, “Efficient multidisciplinary design via Bayesian optimization”  in <em>Proc. CSMA 2026</em>, Hyères, France, 2026. <a href="https://hal.science/hal-05636767" target="_blank" class="badge badge-light border ml-2">HAL</a> <a href="https://github.com/SMTorg/smt-optim" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code (SMT-Optim)</a> </div>
+    <span class="font-weight-bold">[C22]</span> N. Bartoli, T. Lefebvre, R. Lafage, P. Saves, Y. Diouane, and J. Morlier, "Efficient multidisciplinary design via Bayesian optimization," in <em>Proc. CSMA 2026</em>, Hyères, France, 2026. <a href="https://hal.science/hal-05636767" target="_blank" class="badge badge-light border ml-2">HAL</a> <a href="https://github.com/SMTorg/smt-optim" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code (SMT-Optim)</a> </div>
 
 <div class="ieee-citation mb-4 pb-2">
     <span class="font-weight-bold">[C23]</span> B. Pianet, B. Lesquoy, P. Saves, B. Gaudou, J. Villerd, N. Verstaevel, and O. Therond, "Sensitivity Analysis of an Agro-Ecological Agent-Based Model within a Hierarchical Parameter Space," in <em>Principles and Practice of Multi-Agent Systems (PRIMA)</em>, Lecture Notes in Artificial Intelligence, vol. 17237, Kumamoto, Japan, Springer, 2026. <a href="https://doi.org/10.1007/978-3-032-46902-1_8" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/BenjaminPianet/Sensitivity_analysis_MAELIA" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE B</span>

@@ -279,7 +279,7 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
               <a href="https://www.ouvrirlascience.fr/remise-de-prix-science-ouverte-de-la-these-edition-2025/" target="_blank" class="text-primary mr-3">Ministry of Research (MESR) <i class="fas fa-external-link-alt ml-1"></i></a>
               <a href="https://www.irit.fr/paul-saves-laureat-du-prix-science-ouverte-de-la-these-2025/" target="_blank" class="text-primary mr-3">IRIT <i class="fas fa-external-link-alt ml-1"></i></a>
               <a href="https://www.isae-supaero.fr/isae-supaero-6/notre-newsroom/toutes-nos-actualites/un-prix-national-pour-la-science-ouverte-decerne-a-paul-saves/" target="_blank" class="text-primary mr-3">ISAE-SUPAERO <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://lopinion.com/amp/articles/actualite/32805_toulouse-un-jeune-chercheur-recompense-these-eco-conception-avions-science-ouverte" target="_blank" class="text-primary">L'Opinion <i class="fas fa-external-link-alt ml-1"></i></a>
+              <a href="https://lopinion.com/articles/actualite/32805_toulouse-un-jeune-chercheur-recompense-these-eco-conception-avions-science-ouverte" target="_blank" rel="noopener noreferrer" class="text-primary">L'Opinion Indépendante <i class="fas fa-external-link-alt ml-1"></i></a>
             </div>
           </div>
 
@@ -297,7 +297,7 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
             <div class="d-flex flex-wrap small">
               <a href="https://www.ut-capitole.fr/accueil/recherche/prix-et-distinctions/distinctions-academiques/une-ia-plus-performante-pour-detecter-les-anomalies-recompensee-a-linternational" target="_blank" class="text-primary mr-3">UT Capitole <i class="fas fa-external-link-alt ml-1"></i></a>
               <a href="https://www.irit.fr/une-ia-plus-performante-pour-detecter-les-anomalies-recompensee-a-linternational/" target="_blank" class="text-primary mr-3">IRIT <i class="fas fa-external-link-alt ml-1"></i></a>
-              <a href="https://lopinion.com/articles/actualite/33576_ecole-toulousaine-brille-international-ia" target="_blank" class="text-primary">L'Opinion <i class="fas fa-external-link-alt ml-1"></i></a>
+              <a href="https://lopinion.com/articles/actualite/33576_ecole-toulousaine-brille-international-ia" target="_blank" rel="noopener noreferrer" class="text-primary">L'Opinion Indépendante <i class="fas fa-external-link-alt ml-1"></i></a>
             </div>
           </div>
 
