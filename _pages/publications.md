@@ -97,6 +97,7 @@ description: "Journal articles, international conference proceedings, preprints,
         <span class="text-muted">M. Mastio, P. Saves, B. Gaudou, and N. Verstaevel — <em>Proc. AAMAS 2026</em>, Paphos, Cyprus, 2026.</span>
         <div class="mt-1">
           <a href="https://doi.org/10.65109/EXII2056" target="_blank" class="badge badge-light border mr-1">DOI</a>
+          <a href="https://github.com/matthieu-mastio/MASTIO" target="_blank" class="badge badge-dark mr-1"><i class="fab fa-github mr-1"></i>Code</a>
           <span class="badge text-white" style="background-color: #d63384;">CORE A*</span>
         </div>
         <details class="mt-1">
@@ -249,7 +250,7 @@ description: "Journal articles, international conference proceedings, preprints,
  </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C12]</span> M. Mastio, P. Saves, B. Gaudou, and N. Verstaevel, "Adaptive Agents in Spatial Double-Auction Markets: Modeling the Emergence of Industrial Symbiosis," in <em>Proc. AAMAS 2026</em>, Paphos, Cyprus, 2026. <a href="https://doi.org/10.65109/EXII2056" target="_blank" class="badge badge-light border ml-2">DOI</a>  <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE A*</span>
+    <span class="font-weight-bold">[C12]</span> M. Mastio, P. Saves, B. Gaudou, and N. Verstaevel, "Adaptive Agents in Spatial Double-Auction Markets: Modeling the Emergence of Industrial Symbiosis," in <em>Proc. AAMAS 2026</em>, Paphos, Cyprus, 2026. <a href="https://doi.org/10.65109/EXII2056" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/matthieu-mastio/MASTIO" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE A*</span>
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
