@@ -116,6 +116,7 @@ description: "Journal articles, international conference proceedings, preprints,
         <strong>Black-box Active Learning for Discovering New Explanations in Complex System Exploration</strong><br>
         <span class="text-muted">P. Saves, M. Mastio, J. Soulé, B. Gaudou, and N. Verstaevel — <em>Findings of AAMAS 2027</em>, Hanoi, Vietnam, 2027.</span>
         <div class="mt-1">
+          <a href="https://github.com/aamasal2026/AAMAS_sub315" target="_blank" class="badge badge-dark mr-1"><i class="fab fa-github mr-1"></i>Code</a>
           <span class="badge text-white" style="background-color: #d63384;">CORE A* (Findings)</span>
         </div>
         <details class="mt-1">
@@ -203,7 +204,7 @@ description: "Journal articles, international conference proceedings, preprints,
 </h3>
 
   <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C1]</span> P. Saves, M. Mastio, J. Soulé, B. Gaudou, and N. Verstaevel, "Black-box Active Learning for Discovering New Explanations in Complex System Exploration," in <em>Findings of AAMAS 2027</em>, Hanoi, Vietnam, 2027. <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE A* (Findings)</span>
+    <span class="font-weight-bold">[C1]</span> P. Saves, M. Mastio, J. Soulé, B. Gaudou, and N. Verstaevel, "Black-box Active Learning for Discovering New Explanations in Complex System Exploration," in <em>Findings of AAMAS 2027</em>, Hanoi, Vietnam, 2027. <a href="https://github.com/aamasal2026/AAMAS_sub315" target="_blank" class="badge badge-dark ml-2"><i class="fab fa-github mr-1"></i>Code</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE A* (Findings)</span>
   </div>
 
   <div class="ieee-citation mb-4 pb-2">
