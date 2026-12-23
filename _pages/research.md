@@ -2,7 +2,7 @@
 permalink: /research/
 layout: page
 title: Research
-description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIMICO, COLOSSUS, AGILE 4.0), awards, grants, and service of Dr. Paul Saves."
+description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIMICO, COLOSSUS, AGILE 4.0), awards, grants, outreach & media, and service of Dr. Paul Saves."
 ---
 
 
@@ -184,27 +184,119 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
       </div>
 
       <!-- Economic Production -->
-      <div class="card border-0 bg-light shadow-sm mb-4">
+      <div class="card border-0 bg-light shadow-sm mb-0">
         <div class="card-body">
           <h3 class="h6 font-weight-bold mb-3 text-uppercase text-muted small">Economic Impact & Industrial Partnerships</h3>
           <p class="x-small text-justify text-secondary mb-3">
                Industrial collaborations conducted under confidentiality agreements with major aerospace partners:
           </p>
-          <ul class="list-unstyled small text-secondary">
+          <ul class="list-unstyled small text-secondary mb-0">
             <li class="mb-2"><i class="fas fa-industry mr-2 text-primary"></i> <strong>Bombardier (Canada)</strong>: Principal Investigator for a contract utilizing <strong>SEGOMOE</strong> for vehicle design (2021).</li>
             <li class="mb-2"><i class="fas fa-industry mr-2 text-primary"></i> <strong>Airbus (France) & Embraer (Brazil)</strong>: Design of hybrid-electric aircraft and production chain planning for Global South logistics.</li>
-            <li class="mb-2"><i class="fas fa-industry mr-2 text-primary"></i> <strong>SAAB (Sweden) & Tecnam (Italy)</strong>: Multimodal mobility and firefighting system optimization.</li>
+            <li class="mb-0"><i class="fas fa-industry mr-2 text-primary"></i> <strong>SAAB (Sweden) & Tecnam (Italy)</strong>: Multimodal mobility and firefighting system optimization.</li>
           </ul>
         </div>
       </div>
+    </section>
 
-      <!-- Societal Production -->
-      <div class="card border-0 bg-light shadow-sm mb-4">
-        <div class="card-body">
-          <h3 class="h6 font-weight-bold mb-2 text-uppercase small text-muted">Societal Impact & Outreach</h3>
-          <p class="small text-justify text-secondary mb-0">
-            Active contributor to public policy and industry awareness. Key speaker at the <strong>Towards Sustainable Aviation Summit</strong> (Airbus/Toulouse City Hall), emphasizing the critical limits of aviation decarbonization and the necessity of frugal engineering. Public outreach on frugal AI, explainable modeling, and open science is also featured in a <a href="https://lopinion.com/articles/portraits/36553_portrait-mathematicien-informaticien-paul-saves-plus-jeune-toulousain-decrocher-grand-prix-scientifique-pierre-de-fermat" target="_blank" rel="noopener noreferrer" class="text-primary">2026 feature portrait in <em>L'Opinion Indépendante</em> <i class="fas fa-external-link-alt ml-1"></i></a>.
-          </p>
+    <!-- Societal Impact, Outreach & Media -->
+    <section id="media-press" class="mb-5">
+      <div class="d-flex justify-content-between align-items-baseline flex-wrap mb-3">
+        <h2 class="h5 font-weight-bold mb-0 text-primary text-uppercase"><i class="fas fa-newspaper mr-2"></i> Societal Impact, Outreach &amp; Media</h2>
+        <a href="{{ '/contact/' | relative_url }}#press-photos" class="x-small text-muted text-underline-hover">Short Bio &amp; Press Photos &rarr;</a>
+      </div>
+      <p class="small text-justify text-secondary mb-3">
+        Active contributor to public policy, open science dissemination, and industry awareness — including speaker participation at the <strong>Towards Sustainable Aviation Summit</strong> (Airbus / Toulouse City Hall) on aviation decarbonization limits and frugal engineering.
+      </p>
+
+      <div class="small border-top">
+        <!-- Row 1: Dec 2026 L'Opinion Portrait + Prix Fermat -->
+        <div class="d-flex flex-column flex-md-row py-2 border-bottom">
+          <div class="mr-md-4 mb-1 mb-md-0 flex-shrink-0" style="width: 225px;">
+            <span class="text-primary font-weight-bold mr-1">Dec. 2026</span>
+            <span class="text-dark font-weight-bold">&middot; L'Opinion Indépendante</span>
+          </div>
+          <div>
+            <a href="https://lopinion.com/articles/portraits/36553_portrait-mathematicien-informaticien-paul-saves-plus-jeune-toulousain-decrocher-grand-prix-scientifique-pierre-de-fermat" target="_blank" rel="noopener noreferrer" class="text-dark font-weight-bold text-underline-hover">« Mathématicien et informaticien, Paul Saves est le plus jeune Toulousain à décrocher le Grand Prix Scientifique Pierre de Fermat »</a>
+            <span class="text-muted x-small ml-1">(Feature Portrait)</span>
+            <div class="x-small text-muted mt-1">
+              Award coverage:
+              <a href="https://www.ladepeche.fr/2026/12/11/eric-neuhoff-parraine-la-136e-seance-de-lacademie-du-languedoc-et-celebre-limportance-des-arts-et-sciences-a-toulouse-13699000.php" target="_blank" rel="noopener noreferrer" class="text-muted text-underline-hover">La Dépêche du Midi</a> &middot;
+              <a href="https://occitaniematin.fr/haute-garonne/toulouse/paul-saves-recompense-par-le-grand-prix-scientifique-pierre-de-fermat-2026" target="_blank" rel="noopener noreferrer" class="text-muted text-underline-hover">Occitanie Matin</a> &middot;
+              <a href="https://www.ird.fr/paul-saves-laureat-du-grand-prix-scientifique-pierre-de-fermat-2026" target="_blank" rel="noopener noreferrer" class="text-muted text-underline-hover">IRD</a> &middot;
+              <a href="https://sciences.sorbonne-universite.fr/actualites/paul-saves-laureat-du-grand-prix-scientifique-pierre-de-fermat-2026" target="_blank" rel="noopener noreferrer" class="text-muted text-underline-hover">Sorbonne Université</a> &middot;
+              <a href="https://www.ut-capitole.fr/accueil/recherche/rayonnement/prix-et-distinctions/distinctions-academiques/paul-saves-chercheur-associe-a-lirit-et-a-ut-capitole-laureat-du-grand-prix-scientifique-pierre-de-fermat-2026" target="_blank" rel="noopener noreferrer" class="text-muted text-underline-hover">UT Capitole</a> &middot;
+              <a href="https://intranet.irit.fr/Hebdo/Public/actus.php?numero=8368" target="_blank" rel="noopener noreferrer" class="text-muted text-underline-hover">IRIT</a> &middot;
+              Académie du Languedoc (<a href="https://academiedulanguedoc.fr/26-11-23-prix-fermat-2026/" target="_blank" rel="noopener noreferrer" class="text-muted text-underline-hover">Éloge</a> &middot; <a href="https://academiedulanguedoc.fr/26-11-23-salle-des-illustres/" target="_blank" rel="noopener noreferrer" class="text-muted text-underline-hover">Séance solennelle</a>)
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 2: 2026 IDA & JFSMA -->
+        <div class="d-flex flex-column flex-md-row py-2 border-bottom">
+          <div class="mr-md-4 mb-1 mb-md-0 flex-shrink-0" style="width: 225px;">
+            <span class="text-primary font-weight-bold mr-1">2026</span>
+            <span class="text-dark font-weight-bold">&middot; L'Opinion Indépendante</span>
+          </div>
+          <div>
+            <a href="https://lopinion.com/articles/actualite/33576_ecole-toulousaine-brille-international-ia" target="_blank" rel="noopener noreferrer" class="text-dark font-weight-bold text-underline-hover">« L'école toulousaine brille à l'international en IA »</a>
+            <span class="text-muted x-small ml-1">(IDA Frontier &amp; JFSMA Best Paper Awards)</span>
+            <div class="x-small text-muted mt-1">
+              Institutional releases:
+              UT Capitole (<a href="https://www.ut-capitole.fr/accueil/recherche/prix-et-distinctions/distinctions-academiques/une-ia-plus-performante-pour-detecter-les-anomalies-recompensee-a-linternational" target="_blank" rel="noopener noreferrer" class="text-muted text-underline-hover">IDA</a> &middot; <a href="https://www.ut-capitole.fr/home/research/outreach/prizes-and-distinctions/institutional-recognition/the-best-ai-paper-award-presented-to-researchers-from-irit-ut-capitole-at-jfsma-2026" target="_blank" rel="noopener noreferrer" class="text-muted text-underline-hover">JFSMA</a>) &middot;
+              <a href="https://www.irit.fr/une-ia-plus-performante-pour-detecter-les-anomalies-recompensee-a-linternational/" target="_blank" rel="noopener noreferrer" class="text-muted text-underline-hover">IRIT</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 3: 2025 CNRS Info + Open Science Award -->
+        <div class="d-flex flex-column flex-md-row py-2 border-bottom">
+          <div class="mr-md-4 mb-1 mb-md-0 flex-shrink-0" style="width: 225px;">
+            <span class="text-primary font-weight-bold mr-1">2025</span>
+            <span class="text-dark font-weight-bold">&middot; CNRS Info (INSMI)</span>
+          </div>
+          <div>
+            <a href="https://www.insmi.cnrs.fr/fr/cnrsinfo/science-ouverte-moteur-avions-eco-concus" target="_blank" rel="noopener noreferrer" class="text-dark font-weight-bold text-underline-hover">« La science ouverte, moteur des avions éco-conçus »</a>
+            <span class="text-muted x-small ml-1">(Interview)</span>
+            <div class="x-small text-muted mt-1">
+              Open Science PhD Award coverage:
+              <a href="https://www.ouvrirlascience.fr/remise-de-prix-science-ouverte-de-la-these-edition-2025/" target="_blank" rel="noopener noreferrer" class="text-muted text-underline-hover">Ministry of Research (MESR)</a> &middot;
+              <a href="https://lopinion.com/articles/actualite/32805_toulouse-un-jeune-chercheur-recompense-these-eco-conception-avions-science-ouverte" target="_blank" rel="noopener noreferrer" class="text-muted text-underline-hover">L'Opinion Indépendante</a> &middot;
+              <a href="https://www.isae-supaero.fr/isae-supaero-6/notre-newsroom/toutes-nos-actualites/un-prix-national-pour-la-science-ouverte-decerne-a-paul-saves/" target="_blank" rel="noopener noreferrer" class="text-muted text-underline-hover">ISAE-SUPAERO</a> &middot;
+              IRIT (<a href="https://www.irit.fr/paul-saves-laureat-du-prix-science-ouverte-de-la-these-2025/" target="_blank" rel="noopener noreferrer" class="text-muted text-underline-hover">Award</a> &middot; <a href="https://www.irit.fr/la-science-ouverte-moteur-pour-des-avions-eco-concus-avec-paul-saves-de-lirit/" target="_blank" rel="noopener noreferrer" class="text-muted text-underline-hover">Interview</a>)
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 4: 2025 Redoc SPI -->
+        <div class="d-flex flex-column flex-md-row py-2 border-bottom">
+          <div class="mr-md-4 mb-1 mb-md-0 flex-shrink-0" style="width: 225px;">
+            <span class="text-primary font-weight-bold mr-1">2025</span>
+            <span class="text-dark font-weight-bold">&middot; Redoc SPI</span>
+          </div>
+          <div>
+            <a href="https://www.docteurs-spi.org/post/du-code-%C3%A0-l-avion-vert-ce-que-ma-th%C3%A8se-m-a-appris-sur-la-complexit%C3%A9-le-doute-et-le-collectif" target="_blank" rel="noopener noreferrer" class="text-dark font-weight-bold text-underline-hover">« Du code à l'avion vert : ce que ma thèse m'a appris sur la complexité, le doute et le collectif »</a>
+            <span class="text-muted x-small ml-1">(Interview)</span>
+          </div>
+        </div>
+
+        <!-- Row 5: 2022-24 AIAA -->
+        <div class="d-flex flex-column flex-md-row pt-2 pb-1">
+          <div class="mr-md-4 mb-1 mb-md-0 flex-shrink-0" style="width: 225px;">
+            <span class="text-primary font-weight-bold mr-1">2022–24</span>
+            <span class="text-dark font-weight-bold">&middot; EngineeringNet</span>
+          </div>
+          <div>
+            <a href="https://engineeringnet.be/fr/actualites/item/20961/laiaa-recompense-des-travaux-sur-la-decarbonation-de-laviation" target="_blank" rel="noopener noreferrer" class="text-dark font-weight-bold text-underline-hover">« L'AIAA récompense des travaux sur la décarbonation de l'aviation »</a>
+            <span class="text-muted x-small ml-1">(AIAA MDO Best Paper Awards)</span>
+            <div class="x-small text-muted mt-1">
+              Also covered by:
+              Aerospace America (<a href="https://aerospaceamerica.aiaa.org/bulletin/november-2024-aiaa-bulletin/" target="_blank" rel="noopener noreferrer" class="text-muted text-underline-hover">2024</a> &middot; <a href="https://aerospaceamerica.aiaa.org/bulletin/november-2023-aiaa-bulletin/" target="_blank" rel="noopener noreferrer" class="text-muted text-underline-hover">2023</a>) &middot;
+              <a href="https://onera.fr/fr/actualites/un-doctorant-onera-obtient-un-prix-prestigieux" target="_blank" rel="noopener noreferrer" class="text-muted text-underline-hover">ONERA</a> &middot;
+              <a href="https://www.isae-supaero.fr/en/isae-supaero/our-newsroom/news/work-on-decarbonising-aviation-recognised-by-the-american-institute-of-aeronautics-and-astronautics-aiaa" target="_blank" rel="noopener noreferrer" class="text-muted text-underline-hover">ISAE-SUPAERO</a> &middot;
+              <a href="https://www.isae-alumni.net/fr/news/paul-saves-doctorant-isae-supaero-onera-remporte-le-prix-du-meilleur-papier-2022-delivre-par-l-aiaa-6791" target="_blank" class="text-muted text-underline-hover" rel="noopener noreferrer">ISAE Alumni</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
