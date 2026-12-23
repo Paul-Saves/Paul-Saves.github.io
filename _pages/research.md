@@ -130,30 +130,28 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
 
     <!-- Grants & Funding -->
     <section id="funding" class="mb-5">
-      <h2 class="h5 font-weight-bold mb-4 text-primary text-uppercase"><i class="fas fa-hand-holding-usd mr-2"></i> Grants & Funding</h2>
+      <h2 class="h5 font-weight-bold mb-4 text-primary text-uppercase"><i class="fas fa-hand-holding-usd mr-2"></i> Grants &amp; Funding</h2>
       
       <div class="row small">
-        <div class="col-md-6">
-          <h3 class="h6 font-weight-bold mb-3 text-uppercase text-muted">Fellowships & Research Grants</h3>
-          <ul class="list-unstyled text-secondary">
-            <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i> <strong>Post-doctoral Grant</strong>: ANR MIMICO (ANR-24-CE23-0380).</li>
-            <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i> <strong>Post-doctoral Grant</strong>: Horizon Europe COLOSSUS (ID 101097120).</li>
-            <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i> <strong>PhD Thesis Grant</strong>: ENAC/ISAE/ONERA Federation & ONERA.</li>
-            <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i> <strong>Master’s Thesis Grant</strong>: Horizon 2020 AGILE 4.0 (ID 815122).</li>
-            <li class="mb-2"><i class="fas fa-globe mr-2"></i> <strong>Mobility Grant</strong>: ISAE-SUPAERO & ONERA (4 months at GERAD Montréal).</li>
-            <li class="mb-2"><i class="fas fa-globe mr-2"></i> <strong>Mobility Grant (PI)</strong>: CIMI &amp; BQR (1 month at GERAD / Univ. of Montréal).</li>
-            <li class="mb-2"><i class="fas fa-user-tie mr-2"></i> <strong>British Council Springboard</strong>: PI (Co-PI with Hossein Mohammadi, Univ. of Exeter).</li>
-            <li class="mb-2"><i class="fas fa-user-tie mr-2"></i> <strong>Mobility Grant</strong>: French Embassy in Indonesia (1 month at ITB, Bandung).</li>
+        <div class="col-md-6 mb-3 mb-md-0">
+          <h3 class="h6 font-weight-bold mb-3 text-uppercase text-muted">PI Grants &amp; Fellowships</h3>
+          <ul class="list-unstyled text-secondary mb-0">
+            <li class="mb-2"><i class="fas fa-user-tie text-primary mr-2"></i> <strong>British Council Springboard (PI, 2026)</strong> — Co-PI with H. Mohammadi, Univ. of Exeter.</li>
+            <li class="mb-2"><i class="fas fa-user-tie text-primary mr-2"></i> <strong>French Embassy Science &amp; Impact (PI, 2026)</strong> — 1-month mobility at ITB Bandung, Indonesia.</li>
+            <li class="mb-2"><i class="fas fa-globe text-primary mr-2"></i> <strong>LabEx CIMI &amp; BQR Mobility (PI, 2026)</strong> — 1-month mobility at GERAD / Univ. of Montréal.</li>
+            <li class="mb-2"><i class="fas fa-globe text-muted mr-2"></i> <strong>ISAE-SUPAERO &amp; ONERA Mobility (2022)</strong> — 4-month secondment at GERAD / Polytechnique Montréal.</li>
+            <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i> <strong>Postdoctoral Fellowships (2024–2026)</strong> — ANR MIMICO (ANR-24-CE23-0380) &amp; Horizon Europe COLOSSUS (101097120).</li>
+            <li class="mb-0"><i class="fas fa-check text-primary mr-2"></i> <strong>Doctoral &amp; Master's Fellowships (2020–2024)</strong> — ENAC/ISAE/ONERA Federation &amp; Horizon 2020 AGILE 4.0 (815122).</li>
           </ul>
         </div>
         <div class="col-md-6">
-          <h3 class="h6 font-weight-bold mb-3 text-uppercase text-muted">Funded Positions (Team)</h3>
-          <ul class="list-unstyled text-secondary">
-            <li class="mb-2"><i class="fas fa-user-plus text-primary mr-2"></i> <strong>PhD Grant</strong>: Frugal AI for HPC climate impact (ENAC/ISAE/ONERA & ONERA).</li>
-            <li class="mb-2"><i class="fas fa-user-plus text-primary mr-2"></i> <strong>PhD Grant</strong>: Spatio-Temporal Agent-based Surrogates Simulation of Urban Resilience in Indonesia (LPDP).</li>
-            <li class="mb-2"><i class="fas fa-user-plus text-primary mr-2"></i> <strong>Intern Grant</strong>: Eco-material discovery for batteries (PEPR DIADEM, France 2030).</li>
-            <li class="mb-2"><i class="fas fa-user-plus text-primary mr-2"></i> <strong>Intern Grant</strong>: Multi-objective Bayesian optimization (ISAE-SUPAERO).</li>
-            <li class="mb-2"><i class="fas fa-user-plus text-primary mr-2"></i> <strong>Intern Grant</strong>: Time-frequency kernel engineering (ONERA).</li>
+          <h3 class="h6 font-weight-bold mb-3 text-uppercase text-muted">Team Funding Secured</h3>
+          <ul class="list-unstyled text-secondary mb-0">
+            <li class="mb-2"><i class="fas fa-user-plus text-primary mr-2"></i> <strong>Ph.D. Grant</strong> — Frugal AI for HPC climate impact (ENAC/ISAE/ONERA &amp; ONERA).</li>
+            <li class="mb-2"><i class="fas fa-user-plus text-primary mr-2"></i> <strong>Ph.D. Grant</strong> — Spatio-temporal agent-based surrogates for urban resilience in Indonesia (LPDP).</li>
+            <li class="mb-2"><i class="fas fa-user-plus text-primary mr-2"></i> <strong>Internship Grant</strong> — Eco-material discovery for batteries (PEPR DIADEM, France 2030).</li>
+            <li class="mb-2"><i class="fas fa-user-plus text-primary mr-2"></i> <strong>Internship Grant</strong> — Multi-objective Bayesian optimization (ISAE-SUPAERO).</li>
+            <li class="mb-0"><i class="fas fa-user-plus text-primary mr-2"></i> <strong>Internship Grant</strong> — Time-frequency kernel engineering (ONERA).</li>
           </ul>
         </div>
       </div>
@@ -322,64 +320,22 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
         </div>
         <div class="col-md-6 mb-4">
           <h3 class="h6 font-weight-bold mb-3 text-uppercase text-muted">Peer Reviewing</h3>
-          <p class="small text-secondary mb-2">Active reviewing activity (60+ verified reviews) for international journals and conferences, including:</p>
-          <div class="d-flex flex-wrap small">
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">Nature Scientific Reports (5)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">Comp. Opt. and Applications (4)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">Journal of Comp. Science (3)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">Journal of Supercomputing (2)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">SMO (3)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">RJCIA (5)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">RCIS (3)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">PRIMA (2)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">PAAMS (3)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">AAMAS (6)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">MABS (1)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">J. Global Optimization (2)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">Neurocomputing (1)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">INFORMS Journal of Comp. (1)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">Sensors (1)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">Optics Letters (1)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">Optimization and Engineering (1)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">ML and Knowledge Extraction (1)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">Discover Applied Sciences (1)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">Complexities (1)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">WISE (3)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">GAMA Days (5)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">JFSMA (1)</span>
-            <span class="badge badge-light border mr-1 mb-1 shadow-sm">ECAI (5)</span>
-          </div>
+          <p class="small text-secondary mb-2"><strong>60+ verified reviews</strong> across 14 international journals and 10 conferences/workshops:</p>
+          <p class="small text-secondary mb-2">
+            <strong class="text-dark">Journals:</strong> <em>Structural and Multidisciplinary Optimization</em> &middot; <em>Journal of Global Optimization</em> &middot; <em>INFORMS Journal on Computing</em> &middot; <em>Computational Optimization and Applications</em> &middot; <em>Neurocomputing</em> &middot; <em>Nature Scientific Reports</em> &middot; <em>Journal of Computational Science</em> &middot; <em>The Journal of Supercomputing</em> &middot; <em>Optimization and Engineering</em> &middot; <em>Optics Letters</em> &middot; <em>Machine Learning and Knowledge Extraction</em> &middot; <em>Discover Applied Sciences</em> &middot; <em>Sensors</em> &middot; <em>Complexities</em>.
+          </p>
+          <p class="small text-secondary mb-0">
+            <strong class="text-dark">Conferences &amp; Workshops:</strong> AAMAS &middot; ECAI &middot; RCIS &middot; PRIMA &middot; PAAMS &middot; WISE &middot; MABS &middot; GAMA Days &middot; RJCIA &middot; JFSMA.
+          </p>
         </div>
       </div>
     </section>
-<section id="qualifications" class="mb-5">
-  <h2 class="h5 font-weight-bold mb-4 text-primary text-uppercase">
-    <i class="fas fa-certificate mr-2"></i> Academic Qualifications
-  </h2>
-  <div class="row">
-    
-    <div class="col-md-4">
-      <div class="p-3 bg-light rounded border mb-3">
-        <h3 class="h6 font-weight-bold mb-1 small text-uppercase text-primary">CNU Section 26</h3>
-        <p class="small text-muted mb-0">Applied Mathematics – <strong>Qualified 2025</strong></p>
-      </div>
-    </div>
 
-    <div class="col-md-4">
-      <div class="p-3 bg-light rounded border mb-3">
-        <h3 class="h6 font-weight-bold mb-1 small text-uppercase text-primary">CNU Section 27</h3>
-        <p class="small text-muted mb-0">Computer Science – <strong>Qualified 2026</strong></p>
+    <section id="qualifications" class="mb-4 pt-3 border-top">
+      <div class="d-flex flex-column flex-md-row align-items-md-baseline justify-content-between small">
+        <span class="font-weight-bold text-uppercase text-primary mr-3 mb-1 mb-md-0" style="letter-spacing: 0.5px;"><i class="fas fa-certificate mr-2"></i> French National Qualifications (CNU — Maître de Conférences)</span>
+        <span class="text-secondary"><strong class="text-dark">Section 26</strong> Applied Mathematics (2025) &middot; <strong class="text-dark">Section 27</strong> Computer Science (2026) &middot; <strong class="text-dark">Section 61</strong> Control &amp; Signal (2026)</span>
       </div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="p-3 bg-light rounded border mb-3">
-        <h3 class="h6 font-weight-bold mb-1 small text-uppercase text-primary">CNU Section 61</h3>
-        <p class="small text-muted mb-0">Computer Science: Automatic & Signals – <strong>Qualified 2026</strong></p>
-      </div>
-    </div>
-
-  </div>
-</section>
+    </section>
   </div>
 </div>

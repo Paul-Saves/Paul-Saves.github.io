@@ -12,135 +12,98 @@ description: "Open-source scientific software developed by Dr. Paul Saves: SMT 2
     </p>
 
     <!-- SMT 2.0 -->
-    <div class="card border-0 shadow-sm bg-light mb-5" style="border-left: 5px solid #28a745 !important;">
+    <div class="card border-0 shadow-sm bg-light mb-3" style="border-left: 5px solid #28a745 !important;">
       <div class="card-body">
-        <div class="d-flex justify-content-between align-items-start mb-2">
+        <div class="d-flex justify-content-between align-items-start flex-wrap mb-2">
           <div>
             <h2 class="h4 font-weight-bold mb-1 text-dark">
               SMT 2.0: Surrogate Modeling Toolbox
             </h2>
-            <div class="mb-3">
+            <div class="mb-2">
               <span class="badge badge-success mr-2"><i class="fas fa-lock-open mr-1"></i> Open Source (BSD-3)</span>
               <span class="badge badge-warning text-dark shadow-sm"><i class="fas fa-trophy mr-1"></i> French Open Science PhD Award 2025</span>
             </div>
           </div>
-          <div class="text-right">
+          <div class="text-md-right">
             <span class="text-muted small font-weight-bold text-uppercase">Role</span><br>
-            <span class="font-weight-bold text-primary">Lead Developer & Maintainer</span>
+            <span class="font-weight-bold text-primary">Lead Developer &amp; Maintainer</span>
           </div>
         </div>
 
-        <p class="small text-justify text-secondary">
+        <p class="small text-justify text-secondary mb-2">
           SMT is a Python toolbox for surrogate modeling, Bayesian optimization, and design-space exploration, developed for researchers and engineers. The framework has been applied to diverse high-stakes engineering problems including rocket engine injectors, aircraft fuel consumption modeling, high-order finite element methods, solar energy planning, and wind turbine design.
         </p>
+        <p class="small text-secondary mb-3">
+          <strong>Interoperability:</strong> Includes a <code>Scikit-learn</code> interface bridging SMT surrogate models with the broader Python <code>sklearn</code> machine learning ecosystem.
+        </p>
 
-        <h4 class="h6 font-weight-bold text-dark mt-4">Interfaces & Interoperability:</h4>
-        <ul class="small text-secondary mb-4">
-          <li class="mb-2"><strong><code>Scikit-learn Interface</code></strong>: Developed interoperability layers bridging SMT surrogate models with the broader Python <code>sklearn</code> machine learning ecosystem.</li>
-        </ul>
-
-
-
-        <div class="mt-3 border-top pt-3">
-          <a href="https://github.com/SMTorg/smt" target="_blank" class="btn btn-sm btn-outline-dark mr-2 shadow-sm mb-2"><i class="fab fa-github mr-1"></i> Source Code</a>
-          <a href="https://smt.readthedocs.io/" target="_blank" class="btn btn-sm btn-outline-primary shadow-sm mr-2 mb-2"><i class="fas fa-book mr-1"></i> Documentation</a>
+        <div class="mt-2 border-top pt-3">
+          <a href="https://github.com/SMTorg/smt" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-dark mr-2 shadow-sm"><i class="fab fa-github mr-1"></i> Source Code</a>
+          <a href="https://smt.readthedocs.io/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary shadow-sm"><i class="fas fa-book mr-1"></i> Documentation</a>
         </div>
       </div>
     </div>
 
-    <!-- smt-explainability -->
-    <div class="card border-0 shadow-sm bg-light mb-5" style="border-left: 5px solid #6f42c1 !important;">
-      <div class="card-body">
-        <div class="d-flex justify-content-between align-items-start mb-2">
-          <div>
-            <h2 class="h4 font-weight-bold mb-1 text-dark">
-              smt-explainability: Explainable Surrogate Modeling
-            </h2>
-            <div class="mb-3">
-              <span class="badge text-white mr-2" style="background-color: #6f42c1;"><i class="fas fa-lock-open mr-1"></i> Open Source (BSD-3)</span>
+    <!-- SMT Official Extensions (3-Column Grid) -->
+    <div class="row mb-5">
+      <div class="col-md-4 mb-3 mb-md-0">
+        <div class="card border-0 shadow-sm bg-light h-100" style="border-top: 3px solid #6f42c1 !important;">
+          <div class="card-body py-3 px-3 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-1">
+                <span class="badge text-white" style="background-color: #6f42c1;">BSD-3</span>
+                <span class="x-small font-weight-bold text-primary">Core Developer</span>
+              </div>
+              <h3 class="h6 font-weight-bold text-dark mb-2">smt-explainability</h3>
+              <p class="x-small text-justify text-secondary mb-3">
+                Standalone SMT extension for mixed-hierarchical Explainable AI (XAI), providing automated XAI metrics, global sensitivity analysis, and visualization workflows to interpret expensive surrogate models.
+              </p>
+            </div>
+            <div class="pt-2 border-top">
+              <a href="https://github.com/SMTorg/smt-explainability" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-dark"><i class="fab fa-github mr-1"></i> Code</a>
             </div>
           </div>
-          <div class="text-right">
-            <span class="text-muted small font-weight-bold text-uppercase">Role</span><br>
-            <span class="font-weight-bold text-primary">Core Developer</span>
-          </div>
-        </div>
-
-        <p class="small text-justify text-secondary">
-          <strong>smt-explainability</strong> is a standalone extension <strong>based on SMT</strong> dedicated to mixed-hierarchical Explainable AI (XAI). It provides automated XAI metrics, advanced global sensitivity analysis, and comprehensive visualization workflows to interpret expensive surrogate models.
-        </p>
-
-
-
-        <div class="mt-3 border-top pt-3">
-          <a href="https://github.com/SMTorg/smt-explainability" target="_blank" class="btn btn-sm btn-outline-dark mr-2 shadow-sm"><i class="fab fa-github mr-1"></i> Source Code</a>
         </div>
       </div>
-    </div>
 
-    <!-- smt-design-space-ext -->
-    <div class="card border-0 shadow-sm bg-light mb-5" style="border-left: 5px solid #fd7e14 !important;">
-      <div class="card-body">
-        <div class="d-flex justify-content-between align-items-start mb-2">
-          <div>
-            <h2 class="h4 font-weight-bold mb-1 text-dark">
-              smt-design-space-ext: Hierarchical Variable Handling
-            </h2>
-            <div class="mb-3">
-              <span class="badge text-white mr-2" style="background-color: #fd7e14;"><i class="fas fa-lock-open mr-1"></i> Open Source (BSD-3)</span>
+      <div class="col-md-4 mb-3 mb-md-0">
+        <div class="card border-0 shadow-sm bg-light h-100" style="border-top: 3px solid #fd7e14 !important;">
+          <div class="card-body py-3 px-3 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-1">
+                <span class="badge text-white" style="background-color: #fd7e14;">BSD-3</span>
+                <span class="x-small font-weight-bold text-primary">Core Developer</span>
+              </div>
+              <h3 class="h6 font-weight-bold text-dark mb-2">smt-design-space-ext</h3>
+              <p class="x-small text-justify text-secondary mb-3">
+                Standalone SMT extension providing robust support for mixed-discrete, conditional, and hierarchical design variables essential for high-dimensional system architecture engineering problems.
+              </p>
+            </div>
+            <div class="pt-2 border-top">
+              <a href="https://github.com/SMTorg/smt-design-space-ext" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-dark"><i class="fab fa-github mr-1"></i> Code</a>
             </div>
           </div>
-          <div class="text-right">
-            <span class="text-muted small font-weight-bold text-uppercase">Role</span><br>
-            <span class="font-weight-bold text-primary">Core Developer</span>
-          </div>
-        </div>
-
-        <p class="small text-justify text-secondary">
-          <strong>smt-design-space-ext</strong> is a standalone extension <strong>based on SMT</strong> that provides robust support for complex mixed-discrete and hierarchical design variables, which are essential for framing high-dimensional system engineering problems.
-        </p>
-
-
-
-        <div class="mt-3 border-top pt-3">
-          <a href="https://github.com/SMTorg/smt-design-space-ext" target="_blank" class="btn btn-sm btn-outline-dark mr-2 shadow-sm"><i class="fab fa-github mr-1"></i> Source Code</a>
         </div>
       </div>
-    </div>
 
-    <!-- SMT-optim -->
-    <div class="card border-0 shadow-sm bg-light mb-5" style="border-left: 5px solid #20c997 !important;">
-      <div class="card-body">
-        <div class="d-flex justify-content-between align-items-start mb-2">
-          <div>
-            <h2 class="h4 font-weight-bold mb-1 text-dark">
-              SMT-optim: Surrogate-Based Optimization
-            </h2>
-            <div class="mb-3">
-              <span class="badge text-white mr-2" style="background-color: #20c997;"><i class="fas fa-lock-open mr-1"></i> Open Source (Apache-2.0)</span>
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm bg-light h-100" style="border-top: 3px solid #20c997 !important;">
+          <div class="card-body py-3 px-3 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-1">
+                <span class="badge text-white" style="background-color: #20c997;">Apache-2.0</span>
+                <span class="x-small font-weight-bold text-primary">Core Developer</span>
+              </div>
+              <h3 class="h6 font-weight-bold text-dark mb-2">smt-optim</h3>
+              <p class="x-small text-justify text-secondary mb-3">
+                Standalone SMT extension for constrained and multi-fidelity Bayesian optimization across mixed-variable spaces (MFSEGO, VF-PI for nested/non-nested spaces, equality/inequality constraints with feasibility penalization).
+              </p>
+            </div>
+            <div class="pt-2 border-top">
+              <a href="https://github.com/SMTorg/smt-optim" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-dark mr-1"><i class="fab fa-github mr-1"></i> Code</a>
+              <a href="https://smtorg.github.io/smt-optim/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary"><i class="fas fa-book mr-1"></i> Docs</a>
             </div>
           </div>
-          <div class="text-right">
-            <span class="text-muted small font-weight-bold text-uppercase">Role</span><br>
-            <span class="font-weight-bold text-primary">Core Developer</span>
-          </div>
-        </div>
-
-        <p class="small text-justify text-secondary">
-          <strong>smt-optim</strong> is an open-source Python package for Bayesian optimization tailored for expensive-to-evaluate black-box research applications. It is a standalone extension <strong>based on SMT</strong> that provides scalable frameworks for <strong>constrained</strong> and <strong>multi-fidelity</strong> global optimization across mixed-variable design spaces.
-        </p>
-
-        <h4 class="h6 font-weight-bold text-dark mt-4">Key Features:</h4>
-        <ul class="small text-secondary mb-4">
-          <li class="mb-2"><strong>Multi-fidelity:</strong> Implements state-of-the-art multi-fidelity frameworks (MFSEGO, VF-PI) for both nested and non-nested design spaces.</li>
-          <li class="mb-2"><strong>Constraints Handling:</strong> Supports both equality and inequality black-box constraints with automated boundary management and probability of feasibility penalization.</li>
-        </ul>
-
-
-
-        <div class="mt-3 border-top pt-3">
-          <a href="https://github.com/SMTorg/smt-optim" target="_blank" class="btn btn-sm btn-outline-dark mr-2 shadow-sm"><i class="fab fa-github mr-1"></i> Source Code</a>
-          <a href="https://smtorg.github.io/smt-optim/" target="_blank" class="btn btn-sm btn-outline-primary shadow-sm"><i class="fas fa-book mr-1"></i> Documentation</a>
         </div>
       </div>
     </div>

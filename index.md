@@ -81,205 +81,97 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
         <p class="small text-justify text-secondary">Postdoctoral research on <strong>agent-based simulations surrogate modeling</strong> (ANR MIMICO).</p>
       </div>
 
-      <div class="exp-item mb-4 pb-2 border-bottom">
+      <div class="exp-item mb-0">
         <div class="d-flex justify-content-between align-items-center mb-1">
-          <h3 class="h6 font-weight-bold mb-0">Eco-Design Optimizer / Researcher & Engineer</h3>
-          <span class="badge badge-light border font-weight-normal">2020 - 2025</span>
+          <h3 class="h6 font-weight-bold mb-0">Postdoctoral &amp; Doctoral Researcher</h3>
+          <span class="badge badge-light border font-weight-normal">Sept. 2020 - Jan. 2025</span>
         </div>
-        <div class="small text-muted mb-2">ONERA / ISAE-SUPAERO / ENAC, France</div>
-        <div class="small text-muted mb-2">Ecole Polytechnique de Montréal, Canada</div>
-        <p class="small text-justify text-secondary">Optimization for the eco-design of complex transport systems (EU projects AGILE 4.0, COLOSSUS).</p>
+        <div class="small text-muted mb-2">ONERA / ISAE-SUPAERO / ENAC (France) · Visiting at Polytechnique Montréal (Canada)</div>
+        <p class="small text-justify text-secondary mb-0">Postdoctoral (2024–2025, Horizon Europe <strong>COLOSSUS</strong>) and Ph.D. research (2020–2024, Horizon 2020 <strong>AGILE 4.0</strong>) on high-dimensional multidisciplinary design optimization for sustainable transport systems.</p>
       </div>
     </section>
 
     <div class="row mt-5">
-      <div class="col-md-8">
-        <!-- Professional Milestones -->
-        <h2 class="h5 font-weight-bold mb-4 text-uppercase text-primary" style="letter-spacing: 1px;"><i class="fas fa-stream mr-2"></i> Professional Milestones</h2>
-        <div class="news-timeline mb-5">
-          <!-- Role Nov 2026 Associate -->
+      <div class="col-md-7 mb-4 mb-md-0">
+        <!-- International Mobility & Visiting Research -->
+        <h2 class="h5 font-weight-bold mb-4 text-uppercase text-primary" style="letter-spacing: 1px;"><i class="fas fa-globe-americas mr-2"></i> International Mobility &amp; Visiting Research</h2>
+        <div class="news-timeline mb-4">
           <div class="news-item pl-4 mb-3 border-left border-primary" style="position: relative;">
-            <div class="news-dot bg-primary" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <span class="text-primary small font-weight-bold">Nov 2026</span> 
-            <p class="small mb-0"><strong>Appointed Associate Researcher</strong> at <strong>CNRS / IRIT</strong> and <strong>Université Toulouse Capitole</strong>.</p>
+            <div class="news-dot bg-primary" style="position: absolute; left: -5px; top: 8px; width: 10px; height: 10px; border-radius: 50%;"></div>
+            <span class="text-primary small font-weight-bold">Oct.–Nov. 2026 · University of Exeter (UK)</span>
+            <p class="small text-secondary mb-0"><strong class="text-dark">Visiting Principal Investigator</strong> — <em>British Council Springboard</em> (<a href="{{ '/research/' | relative_url }}#projects" class="text-primary">SubstiMobili</a>). Ecosystem modeling and frugal statistical emulators for climate risk quantification.</p>
           </div>
-          <!-- Role Nov 2026 Associate ACROSS -->
+
           <div class="news-item pl-4 mb-3 border-left border-primary" style="position: relative;">
-            <div class="news-dot bg-primary" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <span class="text-primary small font-weight-bold">Nov 2026</span> 
-            <p class="small mb-0"><strong>Appointed Associate Researcher</strong> at the <strong>International Joint Laboratory ACROSS</strong> (<strong>Thuy Loi University</strong>, Hanoi, Vietnam).</p>
+            <div class="news-dot bg-primary" style="position: absolute; left: -5px; top: 8px; width: 10px; height: 10px; border-radius: 50%;"></div>
+            <span class="text-primary small font-weight-bold">Aug.–Sept. 2026 · Institut Teknologi Bandung (Indonesia)</span>
+            <p class="small text-secondary mb-0"><strong class="text-dark">Visiting Principal Investigator</strong> — <em>French Embassy Science &amp; Impact</em> (<a href="{{ '/research/' | relative_url }}#projects" class="text-primary">FRINDO-CLIMAI</a>). Uncertainty-aware AI and Bayesian calibration for regional climate projections.</p>
           </div>
-          <!-- Role Oct 2026 CRCN -->
-          <div class="news-item pl-4 mb-3 border-left border-success" style="position: relative;">
-            <div class="news-dot bg-success" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <span class="text-success small font-weight-bold">Oct 2026</span> 
-            <p class="small mb-0"><strong>Appointed Tenured Research Scientist (Chargé de Recherche)</strong> at the French National Research Institute for Sustainable Development (IRD).</p>
-          </div>
-          <!-- Role Oct-Nov 2026 -->
-          <div class="news-item pl-4 mb-3 border-left border-primary" style="position: relative;">
-            <div class="news-dot bg-primary" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <span class="text-muted small font-weight-bold">Oct.–Nov. 2026 - 1 month mobility</span> 
-            <p class="small mb-0"><strong>PI of an ecosystem modeling and simulation project</strong> for a <strong>Springboard British Council Project</strong> at the University of Exeter, United Kingdom.</p>
-          </div>
-          <!-- Role Aug-Sept 2026 -->
+
           <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <span class="text-muted small font-weight-bold">Aug.–Sept. 2026 - 1 month mobility</span> 
-            <p class="small mb-0"><strong>PI of a climate science simulation project</strong> for a <strong>Science and Impact IFI Project</strong> at IT Bandung, Indonesia.</p>
+            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 8px; width: 10px; height: 10px; border-radius: 50%;"></div>
+            <span class="text-muted small font-weight-bold">June–July 2026 · GERAD, Montréal (Canada)</span>
+            <p class="small text-secondary mb-0"><strong class="text-dark">Visiting Researcher &amp; PI</strong> — <em>LabEx CIMI / BQR</em> mobility project. Active learning methodologies for complex system modeling and simulation.</p>
           </div>
-          <!-- Role June-July 2026 -->
+
           <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <span class="text-muted small font-weight-bold">June–July 2026 - 1 month mobility</span> 
-            <p class="small mb-0"><strong>PI of an Active Learning mobility project</strong> for a <strong>LabEx CIMI Project</strong> at GERAD, Canada.</p>
+            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 8px; width: 10px; height: 10px; border-radius: 50%;"></div>
+            <span class="text-muted small font-weight-bold">2022 (4 months) · Polytechnique Montréal (Canada)</span>
+            <p class="small text-secondary mb-0"><strong class="text-dark">Visiting Ph.D. Researcher</strong> — International research secondment on hierarchical and mixed-variable Bayesian optimization for aircraft eco-design.</p>
           </div>
-          <!-- Award 2026 Fermat -->
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <span class="text-muted small font-weight-bold">2026</span> 
-            <p class="small mb-0"><i class="fas fa-award text-warning mr-1"></i> <strong>Grand Prix de Science « Pierre de Fermat »</strong>, Grand Prix de l'Académie du Languedoc.</p>
+
+          <div class="news-item pl-4 mb-0 border-left" style="position: relative;">
+            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 8px; width: 10px; height: 10px; border-radius: 50%;"></div>
+            <span class="text-muted small font-weight-bold">2019 (3 months) · Russian Academy of Sciences, Novosibirsk (Russia)</span>
+            <p class="small text-secondary mb-0"><strong class="text-dark">Visiting Research Intern</strong> — <em>Institute of Informatics Systems (Akademgorodok)</em>. Orthogonal transformations for signal and image restoration.</p>
           </div>
-          <!-- Award 2026 -->
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <span class="text-muted small font-weight-bold">2026</span> 
-            <p class="small mb-0"><i class="fas fa-award text-warning mr-1"></i> <strong>Sustainable Mobility Best Thesis Award</strong> (2nd Place), by the Abertis Chair, École nationale des Ponts et Chaussées.</p>
-          </div>
-          <!-- Award 2026 -->
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <span class="text-muted small font-weight-bold">2026</span> 
-            <p class="small mb-0"><i class="fas fa-award text-warning mr-1"></i> <strong>JFSMA Best Paper Award</strong>, JFSMA and AFIA, Francophone AI Research Committee.</p>
-          </div>
-          <!-- Award 2026 -->
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <span class="text-muted small font-weight-bold">2026</span> 
-            <p class="small mb-0"><i class="fas fa-award text-warning mr-1"></i> <strong>Artificial Intelligence Best Thesis Award</strong>, by the Francophone Research Network on Artificial Intelligence (RéFIA) – Agence Universitaire de la Francophonie (AUF).</p>
-          </div>
-          <!-- Award 2026 -->
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <span class="text-muted small font-weight-bold">2026</span> 
-            <p class="small mb-0"><i class="fas fa-award text-warning mr-1"></i> <strong>Intelligent Data Analysis Frontier Prize</strong>, Conference Rank B, Springer Lecture Notes on Computer Science.</p>
-          </div>
-          <!-- Award 2025 -->
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <span class="text-muted small font-weight-bold">2025</span> 
-            <p class="small mb-0"><i class="fas fa-award text-warning mr-1"></i> Recipient of the <strong>Prix du Ministère de la Recherche</strong> – Best PhD in Open Science.</p>
-          </div>
-          <!-- Role 2025-2026 -->
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <span class="text-muted small font-weight-bold">Feb 2025 - Oct 2026</span> 
-            <p class="small mb-0"><strong>Postdoctoral Researcher</strong> for <strong>ANR MIMICO</strong> at <strong>Université Toulouse Capitole</strong> and <strong>IRIT/CNRS</strong>.</p>
-          </div>
-          <!-- Award 2024 -->
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <span class="text-muted small font-weight-bold">2024</span> 
-            <p class="small mb-0"><i class="fas fa-award text-warning mr-1"></i> Awarded <strong>ISAE-SUPAERO Foundation</strong> Best PhD Thesis Prize.</p>
-            <div class="d-flex flex-wrap small">
-              <a href="https://www.youtube.com/watch?v=bWrtZ0eiwNY" target="_blank" class="text-primary mr-3"><i class="fab fa-youtube mr-1"></i> Watch PhD Defense / Presentation</a>
-              <a href="https://fondation-isae-supaero.org/docteur-raconte-moi-ta-these-en-3-minutes/" target="_blank" class="text-primary">Fondation ISAE-SUPAERO <i class="fas fa-external-link-alt ml-1"></i></a>
-            </div>
-          </div>
-          <!-- Award 2024 -->
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <span class="text-muted small font-weight-bold">2024</span> 
-            <p class="small mb-0"><i class="fas fa-award text-warning mr-1"></i> <strong>AIAA Best Student Paper Award</strong> in Optimal Eco-Design.</p>
-          </div>
-          <!-- Role 2020-2025 -->
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <span class="text-muted small font-weight-bold">2020 - 2025</span> 
-            <p class="small mb-0"><strong>Eco-Design Optimizer</strong> at ONERA / ISAE-SUPAERO / ENAC.</p>
-          </div>
-          <!-- Award 2022 -->
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <span class="text-muted small font-weight-bold">2022</span> 
-            <p class="small mb-0"><i class="fas fa-award text-warning mr-1"></i> <strong>AIAA World Best Paper Award</strong>, NASA/Boeing Technical Committee.</p>
-          </div>
-          <!-- Role 2022 -->
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <span class="text-muted small font-weight-bold">2022</span> 
-            <p class="small mb-0"><strong>International Research Secondment</strong> at Polytechnique Montréal, Canada.</p>
-          </div>
-          <!-- Award 2020 -->
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <span class="text-muted small font-weight-bold">2020</span> 
-            <p class="small mb-0"><i class="fas fa-award text-warning mr-1"></i> <strong>Airbus &amp; INSA Toulouse National AI Contest (Défi IA)</strong> – Finalist (6th / 89 teams) — <a href="https://defi-ia.insa-toulouse.fr/" target="_blank" rel="noopener noreferrer" class="text-primary">Défi IA <i class="fas fa-external-link-alt ml-1"></i></a>.</p>
-          </div>
-          <!-- Role 2019 -->
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">	
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <span class="text-muted small font-weight-bold">2019</span> 
-            <p class="small mb-0"><strong>Research Assistant</strong> at Novosibirsk State University, Akademgorodok, Institute of Informatics Systems, Siberian Branch of the Academy of Science, Russia.</p>
-          </div>
-          <!-- Role 2016 -->
-          <div class="news-item pl-4 mb-3 border-left" style="position: relative;">
-            <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 10px; width: 10px; height: 10px; border-radius: 50%;"></div>
-            <span class="text-muted small font-weight-bold">2016</span> 
-            <p class="small mb-0"><strong>Intern</strong> at <strong>DGA Techniques Aéronautiques</strong>.</p>
-          </div>
+        </div>
+
+        <div class="pt-3 border-top small text-secondary">
+          <strong class="text-dark">Working languages:</strong> French (native) &middot; English (fluent) &middot; Spanish (proficient)
         </div>
       </div>
 
-      <div class="col-md-4">
+      <div class="col-md-5">
         <!-- Education Section -->
         <div class="card border-0 shadow-sm bg-light mb-4">
           <div class="card-body py-3">
-            <h2 class="h6 font-weight-bold text-uppercase mb-3">Education</h2>
+            <h2 class="h6 font-weight-bold text-uppercase mb-3 text-dark"><i class="fas fa-graduation-cap text-primary mr-2"></i> Education</h2>
             <ul class="list-unstyled small mb-0">
               <li class="mb-3">
-                <div class="font-weight-bold">PhD, Frugal AI for Eco-Design</div>
-                <div class="text-muted">ISAE-SUPAERO / ONERA / Polytechnique Montréal</div>
-                <div class="x-small text-secondary">2020 - 2024</div>
+                <div class="font-weight-bold text-dark">Ph.D. in Mathematics and Applications</div>
+                <div class="text-muted">ISAE-SUPAERO / ONERA · Secondment at Polytechnique Montréal</div>
+                <div class="x-small text-secondary">2020 – 2024 &middot; <a href="https://hal.science/tel-04439128" target="_blank" rel="noopener noreferrer" class="text-primary">HAL Thesis</a> &middot; <a href="https://www.youtube.com/watch?v=bWrtZ0eiwNY" target="_blank" rel="noopener noreferrer" class="text-primary">3-min Video</a> &middot; <a href="https://fondation-isae-supaero.org/docteur-raconte-moi-ta-these-en-3-minutes/" target="_blank" rel="noopener noreferrer" class="text-primary">Fondation</a></div>
               </li>
               <li class="mb-3">
-                <div class="font-weight-bold">MSc, Operations Research</div>
-                <div class="text-muted">ENAC - Civil Aviation School</div>
-                <div class="x-small text-secondary">2019 - 2020</div>
-              </li>
-              <li class="mb-3">
-                <div class="font-weight-bold">MEng, Numerical Models</div>
-                <div class="text-muted">INSA Toulouse</div>
-                <div class="x-small text-secondary">2015 - 2020</div>
+                <div class="font-weight-bold text-dark">M.Sc. in Operations Research</div>
+                <div class="text-muted">ENAC &amp; Université Toulouse III (UPS)</div>
+                <div class="x-small text-secondary">2019 – 2020</div>
               </li>
               <li class="mb-0">
-                <div class="font-weight-bold">BEng, Mechanical Engineering</div>
-                <div class="text-muted">Univ. du Québec à Trois-Rivières</div>
-                <div class="x-small text-secondary">2018</div>
+                <div class="font-weight-bold text-dark">M.Eng. in Mathematical &amp; Modeling Engineering</div>
+                <div class="text-muted">INSA Toulouse</div>
+                <div class="x-small text-secondary">2015 – 2020 · Exchange semester in Mechanical Engineering, Univ. du Québec à Trois-Rivières (2018)</div>
               </li>
             </ul>
           </div>
         </div>
 
-        <!-- Formal Sidebar Data -->
-        <div class="card border-0 shadow-sm bg-dark text-white mb-4">
+        <!-- Selected Distinctions -->
+        <div class="card border-0 shadow-sm bg-light mb-0" style="border-left: 3px solid var(--ieee-blue) !important;">
           <div class="card-body py-3">
-            <h2 class="h6 font-weight-bold text-uppercase mb-3" style="color: #aaa;">Research Areas</h2>
-            <ul class="list-unstyled small mb-0">
-              {% for interest in site.interests %}
-              <li class="mb-2"><i class="fas fa-minus text-primary mr-2 small"></i> {{ interest }}</li>
-              {% endfor %}
+            <div class="d-flex justify-content-between align-items-baseline mb-2">
+              <h2 class="h6 font-weight-bold text-uppercase mb-0 text-dark"><i class="fas fa-trophy text-primary mr-2"></i> Selected Distinctions</h2>
+              <a href="{{ '/research/' | relative_url }}#awards" class="x-small text-primary font-weight-bold text-underline-hover">All 10 awards &rarr;</a>
+            </div>
+            <ul class="list-unstyled small text-secondary mb-0">
+              <li class="mb-2"><strong class="text-dark">2026:</strong> Grand Prix de Science « Pierre de Fermat » (Académie du Languedoc)</li>
+              <li class="mb-2"><strong class="text-dark">2026:</strong> RéFIA / AUF AI PhD Award &amp; Abertis Sustainable Mobility PhD Award (2nd)</li>
+              <li class="mb-2"><strong class="text-dark">2026:</strong> IDA Frontier Prize (Springer) &amp; JFSMA / AFIA Best Paper Award</li>
+              <li class="mb-2"><strong class="text-dark">2025:</strong> French Ministry of Research Open Science PhD Award</li>
+              <li class="mb-0"><strong class="text-dark">2022–24:</strong> Fondation ISAE-SUPAERO PhD Prize &amp; 2&times; AIAA MDO Best Paper Awards</li>
             </ul>
           </div>
-        </div>
-
-        <div class="p-2">
-          <h2 class="h6 font-weight-bold text-uppercase mb-3">Languages</h2>
-          <table class="table table-borderless table-sm small mb-0">
-            <tr><td class="pl-0 py-1 font-weight-bold">French</td><td class="py-1 text-right">Native</td></tr>
-            <tr><td class="pl-0 py-1 font-weight-bold">English</td><td class="py-1 text-right">C1 (955)</td></tr>
-            <tr><td class="pl-0 py-1 font-weight-bold">Spanish</td><td class="py-1 text-right">B2</td></tr>
-            <tr><td class="pl-0 py-1 font-weight-bold">Russian</td><td class="py-1 text-right">A1</td></tr>
-          </table>
         </div>
       </div>
     </div>

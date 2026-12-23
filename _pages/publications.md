@@ -10,7 +10,7 @@ description: "Journal articles, international conference proceedings, preprints,
   <a href="#journals" class="btn btn-outline-secondary">Journals</a>
   <a href="#conferences" class="btn btn-outline-secondary">Conferences</a>
   <a href="#preprints" class="btn btn-outline-secondary">Preprints</a>
-  <a href="#theses" class="btn btn-outline-secondary">Theses</a>
+  <a href="#theses" class="btn btn-outline-secondary">Thesis</a>
   <a href="#talks" class="btn btn-outline-secondary">Talks</a>
 </div>
 
@@ -338,9 +338,9 @@ description: "Journal articles, international conference proceedings, preprints,
 
 </section>
 
-<!-- Theses Section -->
+<!-- Ph.D. Thesis Section -->
 <section id="theses" class="mb-5">
-  <h2 class="h5 font-weight-bold mb-4 text-primary text-uppercase border-bottom pb-2"><i class="fas fa-graduation-cap mr-2"></i> Theses</h2>
+  <h2 class="h5 font-weight-bold mb-4 text-primary text-uppercase border-bottom pb-2"><i class="fas fa-graduation-cap mr-2"></i> Ph.D. Thesis</h2>
   <div class="ieee-citation mb-4">
     <span class="font-weight-bold">[T1]</span> P. Saves, "High-dimensional multidisciplinary design optimization for aircraft eco-design," Ph.D. dissertation, ISAE-SUPAERO / ONERA, 2024. <a href="https://hal.science/tel-04439128" target="_blank" class="badge badge-light border ml-2">HAL (Thesis)</a> <a href="https://github.com/SMTorg/smt" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a>
   </div>
@@ -351,28 +351,28 @@ description: "Journal articles, international conference proceedings, preprints,
   <h2 class="h5 font-weight-bold mb-4 text-primary text-uppercase border-bottom pb-2"><i class="fas fa-microphone-alt mr-2"></i> Oral Communications & Selected Talks</h2>
   <ul class="list-unstyled small">
     <li class="mb-3">
-      <span class="text-muted font-weight-bold mr-2">2026:</span> <strong>5ème Symposium de la Recherche Scientifique Francophone en Europe centrale et orientale (AUF)</strong>, Académie d'études économiques de Bucarest, Romania. "Multidisciplinarity, Pluridisciplinarity, or Interdisciplinarity? A Practitioner's View for Complex Systems" (Remise du prix de thèse IA RéFIA / AUF). <a href="https://hal.science/hal-05867699" target="_blank" class="badge badge-light border ml-2">HAL</a>
+      <span class="text-muted font-weight-bold mr-2">2026:</span> <strong>5ème Symposium de la Recherche Scientifique Francophone en Europe centrale et orientale (AUF)</strong>, Académie d'études économiques de Bucarest, Romania. "Multidisciplinarity, Pluridisciplinarity, or Interdisciplinarity? A Practitioner's View for Complex Systems" (RéFIA / AUF AI PhD Award). <a href="https://hal.science/hal-05867699" target="_blank" class="badge badge-light border ml-2">HAL</a>
     </li>
     <li class="mb-3">
-      <span class="text-muted font-weight-bold mr-2">2026:</span> <strong>Chaire Abertis – École nationale des Ponts et Chaussées</strong>, Paris, France. (Remise du prix Abertis de la recherche pour la Mobilité Durable).
+      <span class="text-muted font-weight-bold mr-2">2026:</span> <strong>Chaire Abertis – École nationale des Ponts et Chaussées</strong>, Paris, France. Award ceremony &amp; invited presentation (2nd Place, Sustainable Mobility PhD Award).
     </li>
     <li class="mb-3">
       <span class="text-muted font-weight-bold mr-2">2026:</span> <strong>Third Derivative-Free Optimization Symposium (DFOS 2026)</strong>, Montréal, Canada. "Black-box Active Learning for Discovering New Explanations in Complex System Exploration." <a href="https://hal.science/hal-05709862" target="_blank" class="badge badge-light border ml-2">HAL</a>
     </li>
     <li class="mb-3">
-      <span class="text-muted font-weight-bold mr-2">2025:</span> <strong>Assises nationales des données de la recherche (ANDOR 2025)</strong>, ENS Paris-Saclay, France. (Remise du prix Science Ouverte de la thèse).
+      <span class="text-muted font-weight-bold mr-2">2025:</span> <strong>Assises nationales des données de la recherche (ANDOR 2025)</strong>, ENS Paris-Saclay, France. Award ceremony &amp; invited presentation (French Ministry of Research Open Science PhD Award).
     </li>
     <li class="mb-3">
       <span class="text-muted font-weight-bold mr-2">2025:</span> <strong>Towards Sustainable Aviation Summit</strong>, Toulouse, France. "Sustainable Eco-design of Hybrid-electric Aircraft."
     </li>
     <li class="mb-3">
-      <span class="text-muted font-weight-bold mr-2">2025:</span> <strong>Docteur, raconte-moi ta thèse en 3 minutes !</strong>, Toulouse, France. (Prix de thèse de la Fondation ISAE-SUPAERO). <a href="https://www.youtube.com/watch?v=bWrtZ0eiwNY" target="_blank" class="badge badge-light border ml-2"><i class="fab fa-youtube text-danger mr-1"></i>Video</a>
+      <span class="text-muted font-weight-bold mr-2">2025:</span> <strong>Docteur, raconte-moi ta thèse en 3 minutes !</strong>, Toulouse, France. Invited presentation (Fondation ISAE-SUPAERO PhD Prize). <a href="https://www.youtube.com/watch?v=bWrtZ0eiwNY" target="_blank" class="badge badge-light border ml-2"><i class="fab fa-youtube text-danger mr-1"></i>Video</a>
     </li>
     <li class="mb-3">
       <span class="text-muted font-weight-bold mr-2">2025:</span> <strong>ANR MIMICO 1st Workshop</strong>, Toulouse, France. "Explainability with mixed variables applied to MAS."
     </li>
     <li class="mb-3">
-      <span class="text-muted font-weight-bold mr-2">2024:</span> <strong>A graph-structured distance for heterogeneous datasets with meta variables</strong>, Toulouse, France, AISSAI (AI for Science). <a href="https://indico.in2p3.fr/event/33412/" target="_blank" class="badge badge-light border ml-2">Program</a>
+      <span class="text-muted font-weight-bold mr-2">2024:</span> <strong>AISSAI (AI for Science)</strong>, Toulouse, France. "A graph-structured distance for heterogeneous datasets with meta variables." <a href="https://indico.in2p3.fr/event/33412/" target="_blank" class="badge badge-light border ml-2">Program</a>
     </li>
     <li class="mb-3">
       <span class="text-muted font-weight-bold mr-2">2024:</span> <strong>Workshop on Bayesian optimization &amp; related topics</strong>, RT-UQ CNRS, Paris, France. "Gaussian process for Bayesian optimization with mixed hierarchical variables." <a href="https://uq.math.cnrs.fr/media/rtuq-bayesopt2024-04-saves.pdf" target="_blank" class="badge badge-light border ml-2"><i class="fas fa-file-pdf text-danger mr-1"></i>Slides</a>
@@ -387,7 +387,7 @@ description: "Journal articles, international conference proceedings, preprints,
       <span class="text-muted font-weight-bold mr-2">2021:</span> <strong>MASCOT-NUM 2021 PhD Day</strong>, France. "High dimensional multidisciplinary design optimization with Gaussian process for eco-design aircraft." <a href="https://www.gdr-mascotnum.fr/media/mascot21_poster-saves.pdf" target="_blank" class="badge badge-light border ml-2"><i class="fas fa-file-pdf text-danger mr-1"></i>Poster</a>
     </li>
     <li class="mb-3">
-      <span class="text-muted font-weight-bold mr-2">2021:</span> <strong>Enhanced kriging models within a Bayesian optimization framework, to handle both continuous and categorical inputs</strong>, Fort Worth, USA, SIAM Conference on Computational Science and Engineering (CSE21). <a href="https://meetings.siam.org/sess/dsp_talk.cfm?p=109302" target="_blank" class="badge badge-light border ml-2">Abstract</a>
+      <span class="text-muted font-weight-bold mr-2">2021:</span> <strong>SIAM Conference on Computational Science and Engineering (CSE21)</strong>, Fort Worth, USA. "Enhanced kriging models within a Bayesian optimization framework, to handle both continuous and categorical inputs." <a href="https://meetings.siam.org/sess/dsp_talk.cfm?p=109302" target="_blank" class="badge badge-light border ml-2">Abstract</a>
     </li>
   </ul>
 </section>

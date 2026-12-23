@@ -82,12 +82,11 @@ h1, h2, h3, h4 {
 .card {
     border: 1px solid #eef0f2;
     border-radius: 4px;
-    transition: transform 0.2s, box-shadow 0.2s;
+    transition: box-shadow 0.2s;
 }
 
 .card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
 }
 
 .badge-light {

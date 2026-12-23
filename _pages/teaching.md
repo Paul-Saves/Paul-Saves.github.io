@@ -43,25 +43,6 @@ description: "Teaching philosophy and core courses in machine learning, artifici
     </table>
   </div>
 
-  <h3 class="h6 font-weight-bold mb-3 text-muted text-uppercase small">Toulouse School of Economics</h3>
-  <div class="table-responsive mb-5">
-    <table class="table table-hover table-sm small shadow-sm border">
-      <thead class="bg-light">
-        <tr>
-          <th class="py-2 pl-3">Subject</th>
-          <th class="py-2 text-center">Level</th>
-          <th class="py-2">Type</th>
-          <th class="py-2 text-right pr-3">Volume</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td class="pl-3 font-weight-bold">Introduction to Research in AI for Climate</td><td class="text-center">Bachelor</td><td>Lecture</td><td class="text-right pr-3">1h</td></tr>
-      </tbody>
-    </table>
-  </div>
-
-
-
   <h3 class="h6 font-weight-bold mb-3 text-muted text-uppercase small">ISAE-SUPAERO (Engineering)</h3>
   <div class="table-responsive mb-4">
     <table class="table table-hover table-sm small shadow-sm border">
@@ -83,6 +64,10 @@ description: "Teaching philosophy and core courses in machine learning, artifici
         <tr><td class="pl-3 font-weight-bold">Finite Element Methods</td><td class="text-center">M1</td><td>Lab</td><td class="text-right pr-3">4h</td></tr>
       </tbody>
     </table>
+  </div>
+
+  <div class="pt-3 border-top small text-secondary">
+    <strong class="text-dark">Guest Lecture:</strong> <em>Introduction to Research in AI for Climate</em> — <strong>Toulouse School of Economics (TSE)</strong> (Bachelor, 1h).
   </div>
 </section>
 

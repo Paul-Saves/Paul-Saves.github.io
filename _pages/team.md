@@ -155,81 +155,31 @@ description: "Ph.D. supervision, doctoral and postdoctoral mentoring, alumni, an
       </p>
       
 
-	<div class="card border-0 bg-light shadow-sm mb-4">
-        <div class="card-body">
-          <h3 class="h6 font-weight-bold mb-3 small text-uppercase text-muted">Scientific Collaborators</h3>
-          <div class="d-flex flex-wrap" style="gap: 8px;">
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Julien Aligon</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Charles Audet</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Nathalie Bartoli</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Arthur Baudet</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Clément Blanco-Volle</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Jasper H. Bussemaker</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Anne Cambon-Thomsen</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Raul Carreira Rufato</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Rodrigo Cervantes-Salas</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Nicola Coley</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Christophe David</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Sébastien Defoort</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Pierluigi Della Vecchia</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Youssef Diouane</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Giuseppa Donelli</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Sylvain Dubreuil</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Laurence El Khouri</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Moncef Garouani</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Benoit Gaudou</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Victor Gay</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Joao Marcos Gomes de Mello</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Nicolas Gonel</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Robin Grapin</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Edward Hallé-Hannan</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">John T. Hwang</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Nikolaos Kalliatakis</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Rémi Lafage</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Sébastien Le Digabel</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Thierry Lefebvre</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Emilie Lerigoleur</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Baptiste Lesquoy</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Jordan Levy</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Rhea P. Liem</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Matthieu Mambrini</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Massimo Mandorino</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Joaquim R. R. A. Martins</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Matthieu Mastio</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Hossein Mohammadi</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Joseph Morlier</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Feodor Murzin</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Nabih Naeem</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Björn Nagel</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Eric Nguyen Van</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Shigeru Obayashi</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Claire Pagetti</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Pramudita Satria Palar</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Benjamin Pianet</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Gaston Plat</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Flora Poupinot</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Prajwal S. Prakasha</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Manon Prédhumeau</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Lisa Pretsch</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Rémy Priem</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Restu Ananda Putra</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Rommel G. Regis</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Hugo Reimeringer</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Muhammad Daffa Robani</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Aude Sauer-Avargues</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">James M. Shihua</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Koji Shimoyama</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Michelle Sibilla</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Julien Soulé</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Vincent Talon</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Olivier Therond</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Maël Tremouille</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Nicolas Verstaevel</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Jean Villerd</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Aigerim Yerimbetova</span>
-            <span class="badge badge-white border text-secondary px-2 py-1 shadow-sm">Lavi Rizki Zuhal</span>
-          </div>
+      <!-- Institutional Partner Hubs + Collapsible Co-Authors -->
+      <div class="small border-top mb-4">
+        <div class="d-flex flex-column flex-md-row py-2 border-bottom">
+          <div class="font-weight-bold text-primary mr-md-4 mb-1 mb-md-0 flex-shrink-0" style="width: 140px;">France</div>
+          <div class="text-secondary">IRD (UMI UMMISCO) &middot; Sorbonne Université &middot; CNRS / IRIT (Université Toulouse Capitole) &middot; ONERA &middot; ISAE-SUPAERO &middot; ENAC &middot; INSA Toulouse &middot; INRAE</div>
         </div>
+        <div class="d-flex flex-column flex-md-row py-2 border-bottom">
+          <div class="font-weight-bold text-primary mr-md-4 mb-1 mb-md-0 flex-shrink-0" style="width: 140px;">Europe</div>
+          <div class="text-secondary">University of Exeter (UK) &middot; TU Delft (Netherlands) &middot; DLR – German Aerospace Center (Germany)</div>
+        </div>
+        <div class="d-flex flex-column flex-md-row py-2 border-bottom">
+          <div class="font-weight-bold text-primary mr-md-4 mb-1 mb-md-0 flex-shrink-0" style="width: 140px;">North America</div>
+          <div class="text-secondary">Polytechnique Montréal &amp; GERAD (Canada) &middot; University of Michigan &amp; UC San Diego (USA)</div>
+        </div>
+        <div class="d-flex flex-column flex-md-row py-2 border-bottom">
+          <div class="font-weight-bold text-primary mr-md-4 mb-1 mb-md-0 flex-shrink-0" style="width: 140px;">Asia-Pacific</div>
+          <div class="text-secondary">Thuy Loi University / LMI ACROSS (Vietnam) &middot; Institut Teknologi Bandung (Indonesia) &middot; HKUST (Hong Kong) &middot; Tohoku University (Japan)</div>
+        </div>
+
+        <details class="pt-3">
+          <summary class="x-small font-weight-bold text-primary text-uppercase" style="cursor: pointer; letter-spacing: 0.5px;">All Co-Authors &amp; Scientific Collaborators (69)</summary>
+          <p class="x-small text-secondary mt-2 mb-0" style="line-height: 1.8;">
+            Julien Aligon &middot; Charles Audet &middot; Nathalie Bartoli &middot; Arthur Baudet &middot; Clément Blanco-Volle &middot; Jasper H. Bussemaker &middot; Anne Cambon-Thomsen &middot; Raul Carreira Rufato &middot; Rodrigo Cervantes-Salas &middot; Nicola Coley &middot; Christophe David &middot; Sébastien Defoort &middot; Pierluigi Della Vecchia &middot; Youssef Diouane &middot; Giuseppa Donelli &middot; Sylvain Dubreuil &middot; Laurence El Khouri &middot; Moncef Garouani &middot; Benoit Gaudou &middot; Victor Gay &middot; Joao Marcos Gomes de Mello &middot; Nicolas Gonel &middot; Robin Grapin &middot; Edward Hallé-Hannan &middot; John T. Hwang &middot; Nikolaos Kalliatakis &middot; Rémi Lafage &middot; Sébastien Le Digabel &middot; Thierry Lefebvre &middot; Emilie Lerigoleur &middot; Baptiste Lesquoy &middot; Jordan Levy &middot; Rhea P. Liem &middot; Matthieu Mambrini &middot; Massimo Mandorino &middot; Joaquim R. R. A. Martins &middot; Matthieu Mastio &middot; Hossein Mohammadi &middot; Joseph Morlier &middot; Feodor Murzin &middot; Nabih Naeem &middot; Björn Nagel &middot; Eric Nguyen Van &middot; Shigeru Obayashi &middot; Claire Pagetti &middot; Pramudita Satria Palar &middot; Benjamin Pianet &middot; Gaston Plat &middot; Flora Poupinot &middot; Prajwal S. Prakasha &middot; Manon Prédhumeau &middot; Lisa Pretsch &middot; Rémy Priem &middot; Restu Ananda Putra &middot; Rommel G. Regis &middot; Hugo Reimeringer &middot; Muhammad Daffa Robani &middot; Aude Sauer-Avargues &middot; James M. Shihua &middot; Koji Shimoyama &middot; Michelle Sibilla &middot; Julien Soulé &middot; Vincent Talon &middot; Olivier Therond &middot; Maël Tremouille &middot; Nicolas Verstaevel &middot; Jean Villerd &middot; Aigerim Yerimbetova &middot; Lavi Rizki Zuhal
+          </p>
+        </details>
       </div>
 
 
