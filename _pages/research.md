@@ -134,15 +134,13 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
       
       <div class="row small">
         <div class="col-md-6 mb-3 mb-md-0">
-          <h3 class="h6 font-weight-bold mb-3 text-uppercase text-muted">PI Grants &amp; Fellowships</h3>
+          <h3 class="h6 font-weight-bold mb-3 text-uppercase text-muted">PI &amp; Mobility Grants</h3>
           <ul class="list-unstyled text-secondary mb-0">
             <li class="mb-2"><i class="fas fa-user-tie text-primary mr-2"></i> <strong>DYN-UQ 2027 Workshop Grant (Co-PI, 2026–2027)</strong> — Funded by Institut DataIA (Univ. Paris-Saclay / Inria) &amp; ONERA (RT-UQ CNRS, Sorbonne Université &amp; SCAI).</li>
             <li class="mb-2"><i class="fas fa-user-tie text-primary mr-2"></i> <strong>British Council Springboard (PI, 2026)</strong> — Co-PI with H. Mohammadi, Univ. of Exeter.</li>
             <li class="mb-2"><i class="fas fa-user-tie text-primary mr-2"></i> <strong>French Embassy Science &amp; Impact (PI, 2026)</strong> — 1-month mobility at ITB Bandung, Indonesia.</li>
             <li class="mb-2"><i class="fas fa-globe text-primary mr-2"></i> <strong>LabEx CIMI &amp; BQR Mobility (PI, 2026)</strong> — 1-month mobility at GERAD / Univ. of Montréal.</li>
-            <li class="mb-2"><i class="fas fa-globe text-muted mr-2"></i> <strong>ISAE-SUPAERO &amp; ONERA Mobility (2022)</strong> — 4-month secondment at GERAD / Polytechnique Montréal.</li>
-            <li class="mb-2"><i class="fas fa-check text-primary mr-2"></i> <strong>Postdoctoral Fellowships (2024–2026)</strong> — ANR MIMICO (ANR-24-CE23-0380) &amp; Horizon Europe COLOSSUS (101097120).</li>
-            <li class="mb-0"><i class="fas fa-check text-primary mr-2"></i> <strong>Doctoral &amp; Master's Fellowships (2020–2024)</strong> — ENAC/ISAE/ONERA Federation &amp; Horizon 2020 AGILE 4.0 (815122).</li>
+            <li class="mb-0"><i class="fas fa-globe text-muted mr-2"></i> <strong>ISAE-SUPAERO &amp; ONERA Mobility (2022)</strong> — 4-month secondment at GERAD / Polytechnique Montréal.</li>
           </ul>
         </div>
         <div class="col-md-6">
