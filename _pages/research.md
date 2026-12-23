@@ -136,6 +136,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
         <div class="col-md-6 mb-3 mb-md-0">
           <h3 class="h6 font-weight-bold mb-3 text-uppercase text-muted">PI Grants &amp; Fellowships</h3>
           <ul class="list-unstyled text-secondary mb-0">
+            <li class="mb-2"><i class="fas fa-user-tie text-primary mr-2"></i> <strong>DYN-UQ 2027 Workshop Grant (Co-PI, 2026–2027)</strong> — Funded by Institut DataIA (Univ. Paris-Saclay / Inria) &amp; ONERA (RT-UQ CNRS, Sorbonne Université &amp; SCAI).</li>
             <li class="mb-2"><i class="fas fa-user-tie text-primary mr-2"></i> <strong>British Council Springboard (PI, 2026)</strong> — Co-PI with H. Mohammadi, Univ. of Exeter.</li>
             <li class="mb-2"><i class="fas fa-user-tie text-primary mr-2"></i> <strong>French Embassy Science &amp; Impact (PI, 2026)</strong> — 1-month mobility at ITB Bandung, Indonesia.</li>
             <li class="mb-2"><i class="fas fa-globe text-primary mr-2"></i> <strong>LabEx CIMI &amp; BQR Mobility (PI, 2026)</strong> — 1-month mobility at GERAD / Univ. of Montréal.</li>
@@ -166,6 +167,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
         <div class="col-md-6 mb-4">
           <h3 class="h6 font-weight-bold mb-2 small text-muted text-uppercase">Scientific Event Organization</h3>
           <ul class="list-unstyled text-secondary">
+            <li class="mb-2"><strong>DYN-UQ 2027 — Workshop « Incertitudes et systèmes dynamiques » (May 12–13, 2027)</strong>: Co-organizer (with A. Gautier, ONERA) within <strong>RT-UQ CNRS</strong>, hosted at <strong>Sorbonne Université (Campus Jussieu &amp; SCAI), Paris</strong>. Two-day scientific workshop and training event on uncertainty quantification for dynamical systems, funded by <strong>Institut DataIA (Univ. Paris-Saclay / Inria)</strong> and <strong>ONERA</strong>.</li>
             <li class="mb-2"><strong>SubstiMobili — British Council Springboard Workshop (2026)</strong>: Co-organizer &amp; PI (with H. Mohammadi, University of Exeter &amp; Université Toulouse Capitole). Franco-British workshop on multi-scale agent-based simulations, frugal surrogates, and explainable digital twins for sustainable urban mobility.</li>
             <li class="mb-2"><strong>MIMICO Launch Seminar (2025)</strong>: Organizer at IRIT. Focus on Interpretable AI for agent-based models, bridging mathematics and computer science communities.</li>
             <li class="mb-2"><strong>Surrogate Modeling Seminar (2021)</strong>: Organizer at ISAE-SUPAERO. Exchange on software tools for researchers and industrial stakeholders.</li>
