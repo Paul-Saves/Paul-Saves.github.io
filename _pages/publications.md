@@ -125,7 +125,7 @@ description: "Journal articles, international conference proceedings, preprints,
 </h3>
 
   <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C9]</span> M. Mastio, P. Saves, N. Verstaevel, B. Gaudou, and M. Prédhumeau, "Sampling at the Right Scale: Efficient Population Downscaling in Agent-Based On-Demand Transport Simulations," in <em>Future Cities in the Era of AI</em> (CUPUM 2027 Edited Volume), The Urban Book Series, Sydney, Australia, Springer, 2027. <a href="https://hal.science/hal-05842358" target="_blank" class="badge badge-light border ml-2">HAL</a>
+    <span class="font-weight-bold">[C9]</span> M. Mastio, P. Saves, N. Verstaevel, B. Gaudou, and M. Prédhumeau, "Sampling at the Right Scale: Efficient Population Downscaling in Agent-Based On-Demand Transport Simulations," in <em>Future Cities in the Era of AI</em> (CUPUM 2027 Edited Volume), The Urban Book Series, Sydney, Australia, Springer, 2027. <a href="https://hal.science/hal-05842358" target="_blank" class="badge badge-light border ml-2">HAL</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">ERA A (Urban Planning)</span>
   </div>
 
   <div class="ieee-citation mb-4 pb-2">
