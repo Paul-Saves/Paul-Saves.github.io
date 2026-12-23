@@ -169,7 +169,7 @@ description: "Journal articles, international conference proceedings, preprints,
   </div>
 
   <div class="ieee-citation mb-4 pb-3 border-bottom">
-    <span class="font-weight-bold">[J6]</span> P. S. Palar, P. Saves, R. G. Regis, K. Shimoyama, S. Obayashi, N. Verstaevel, and J. Morlier, "Global Sensitivity Analysis for Engineering Design Based on Individual Conditional Expectations," <em>Aerospace Science and Technology</em>, vol. 176, art. 112091, 2026. <a href="https://doi.org/10.1016/j.ast.2026.112091" target="_blank" class="badge badge-light border ml-2">DOI</a>  <span class="badge ml-2 text-white" style="background-color: #d63384;">Engineering Q1</span> 
+    <span class="font-weight-bold">[J6]</span> P. S. Palar, P. Saves, R. G. Regis, K. Shimoyama, S. Obayashi, N. Verstaevel, and J. Morlier, "Global Sensitivity Analysis for Engineering Design Based on Individual Conditional Expectations," <em>Aerospace Science and Technology</em>, vol. 176, art. 112091, 2026. <a href="https://doi.org/10.1016/j.ast.2026.112091" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/SMTorg/smt-explainability" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">Engineering Q1</span> 
   </div>
 
 <div class="ieee-citation mb-4 pb-3 border-bottom">
@@ -189,7 +189,7 @@ description: "Journal articles, international conference proceedings, preprints,
   </div>
 
 <div class="ieee-citation mb-4 pb-3 border-bottom">
-    <span class="font-weight-bold">[J10]</span> R. Priem, Y. Diouane, N. Bartoli, S. Dubreuil, and P. Saves, "High-dimensional Bayesian optimization using both random and supervised embeddings," <em>AIAA Journal</em>, vol. 63, no. 1, pp. 162–173, 2025. <a href="https://doi.org/10.2514/1.J063488" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">Engineering Q1</span> 
+    <span class="font-weight-bold">[J10]</span> R. Priem, Y. Diouane, N. Bartoli, S. Dubreuil, and P. Saves, "High-dimensional Bayesian optimization using both random and supervised embeddings," <em>AIAA Journal</em>, vol. 63, no. 1, pp. 162–173, 2025. <a href="https://doi.org/10.2514/1.J063488" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/SMTorg/smt" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">Engineering Q1</span> 
   </div>
 
 </section>
@@ -220,19 +220,19 @@ description: "Journal articles, international conference proceedings, preprints,
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C5]</span> P. Saves, J. Bussemaker, R. Lafage, T. Lefebvre, N. Bartoli, Y. Diouane, and J. Morlier, "System-of-systems modeling and optimization: an integrated framework for intermodal mobility," in <em>Proc. ODAS 2024 (24th ONERA-DLR Symposium)</em>, Braunschweig, Germany, 2024. <a href="https://hal.science/hal-04590323" target="_blank" class="badge badge-light border ml-2">HAL</a>
+    <span class="font-weight-bold">[C5]</span> P. Saves, J. Bussemaker, R. Lafage, T. Lefebvre, N. Bartoli, Y. Diouane, and J. Morlier, "System-of-systems modeling and optimization: an integrated framework for intermodal mobility," in <em>Proc. ODAS 2024 (24th ONERA-DLR Symposium)</em>, Braunschweig, Germany, 2024. <a href="https://hal.science/hal-04590323" target="_blank" class="badge badge-light border ml-2">HAL</a> <a href="https://github.com/SMTorg/smt-design-space-ext" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a>
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C6]</span> P. Saves, Y. Diouane, N. Bartoli, T. Lefebvre, and J. Morlier, "A General Square Exponential Kernel to Handle Mixed-Categorical Variables for Gaussian Process," in <em>Proc. AIAA AVIATION 2022 Forum</em>, Chicago, USA, 2022. <a href="https://doi.org/10.2514/6.2022-3870" target="_blank" class="badge badge-light border ml-2">DOI</a>
+    <span class="font-weight-bold">[C6]</span> P. Saves, Y. Diouane, N. Bartoli, T. Lefebvre, and J. Morlier, "A General Square Exponential Kernel to Handle Mixed-Categorical Variables for Gaussian Process," in <em>Proc. AIAA AVIATION 2022 Forum</em>, Chicago, USA, 2022. <a href="https://doi.org/10.2514/6.2022-3870" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/SMTorg/smt" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a>
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C7]</span> P. Saves, E. Nguyen Van, N. Bartoli, T. Lefebvre, C. David, S. Defoort, Y. Diouane, and J. Morlier, "Multidisciplinary Design Optimization with Mixed Categorical Variables for Aircraft Design," in <em>Proc. AIAA SciTech 2022 Forum</em>, San Diego, USA, 2022. <strong>- AIAA Best Paper Award (all conferences) -</strong> <a href="https://doi.org/10.2514/6.2022-0082" target="_blank" class="badge badge-light border ml-2">DOI</a>
+    <span class="font-weight-bold">[C7]</span> P. Saves, E. Nguyen Van, N. Bartoli, T. Lefebvre, C. David, S. Defoort, Y. Diouane, and J. Morlier, "Multidisciplinary Design Optimization with Mixed Categorical Variables for Aircraft Design," in <em>Proc. AIAA SciTech 2022 Forum</em>, San Diego, USA, 2022. <strong>- AIAA Best Paper Award (all conferences) -</strong> <a href="https://doi.org/10.2514/6.2022-0082" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/SMTorg/smt" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a>
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C8]</span> P. Saves, N. Bartoli, Y. Diouane, T. Lefebvre, J. Morlier, C. David, E. Nguyen Van, and S. Defoort, "Constrained Bayesian optimization over mixed categorical variables, with application to aircraft design," in <em>Proc. ECCOMAS AeroBest 2021</em>, Lisboa, Portugal, 2021. <a href="https://hal.science/hal-03346341" target="_blank" class="badge badge-light border ml-2">HAL</a>
+    <span class="font-weight-bold">[C8]</span> P. Saves, N. Bartoli, Y. Diouane, T. Lefebvre, J. Morlier, C. David, E. Nguyen Van, and S. Defoort, "Constrained Bayesian optimization over mixed categorical variables, with application to aircraft design," in <em>Proc. ECCOMAS AeroBest 2021</em>, Lisboa, Portugal, 2021. <a href="https://hal.science/hal-03346341" target="_blank" class="badge badge-light border ml-2">HAL</a> <a href="https://github.com/SMTorg/smt" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a>
   </div>
 
 <h3 class="h6 text-muted mt-4 mb-2 font-weight-bold border-left pl-2">
@@ -259,11 +259,11 @@ description: "Journal articles, international conference proceedings, preprints,
  </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C14]</span> G. Plat, P. Saves, N. Bartoli, T. Lefebvre, and J. Morlier, "Energy-aware frugal Bayesian optimization," in <em>7th International Conference on Engineering Optimization (EngOpt 2026)</em>, MATEC Web of Conferences, vol. 422, art. 02009, Lisboa, Portugal, 2026. <a href="https://doi.org/10.1051/matecconf/202642202009" target="_blank" class="badge badge-light border ml-2">DOI</a>
+    <span class="font-weight-bold">[C14]</span> G. Plat, P. Saves, N. Bartoli, T. Lefebvre, and J. Morlier, "Energy-aware frugal Bayesian optimization," in <em>7th International Conference on Engineering Optimization (EngOpt 2026)</em>, MATEC Web of Conferences, vol. 422, art. 02009, Lisboa, Portugal, 2026. <a href="https://doi.org/10.1051/matecconf/202642202009" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/SMTorg/smt-optim" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a>
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C15]</span> J. M. Shihua, P. Saves, R. P. Liem, and J. Morlier, "Bayesian Optimization of a Lightweight and Accurate Neural Network for Aerodynamic Performance Prediction," in <em>7th International Conference on Engineering Optimization (EngOpt 2026)</em>, MATEC Web of Conferences, vol. 422, art. 03015, Lisboa, Portugal, 2026. <a href="https://doi.org/10.1051/matecconf/202642203015" target="_blank" class="badge badge-light border ml-2">DOI</a>
+    <span class="font-weight-bold">[C15]</span> J. M. Shihua, P. Saves, R. P. Liem, and J. Morlier, "Bayesian Optimization of a Lightweight and Accurate Neural Network for Aerodynamic Performance Prediction," in <em>7th International Conference on Engineering Optimization (EngOpt 2026)</em>, MATEC Web of Conferences, vol. 422, art. 03015, Lisboa, Portugal, 2026. <a href="https://doi.org/10.1051/matecconf/202642203015" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/SMTorg/smt" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a>
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
@@ -287,7 +287,7 @@ description: "Journal articles, international conference proceedings, preprints,
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C20]</span> R. Priem, N. Bartoli, Y. Diouane, S. Dubreuil, and P. Saves, "High-Dimensional Efficient Global Optimization Using Both Random and Supervised Embeddings," in <em>Proc. AIAA AVIATION 2023 Forum</em>, San Diego, USA, 2023. <a href="https://doi.org/10.2514/6.2023-4448" target="_blank" class="badge badge-light border ml-2">DOI</a>
+    <span class="font-weight-bold">[C20]</span> R. Priem, N. Bartoli, Y. Diouane, S. Dubreuil, and P. Saves, "High-Dimensional Efficient Global Optimization Using Both Random and Supervised Embeddings," in <em>Proc. AIAA AVIATION 2023 Forum</em>, San Diego, USA, 2023. <a href="https://doi.org/10.2514/6.2023-4448" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/SMTorg/smt" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a>
   </div>
 
 <h3 class="h6 text-muted mt-4 mb-2 font-weight-bold border-left pl-2">
@@ -309,7 +309,7 @@ description: "Journal articles, international conference proceedings, preprints,
     <span class="font-weight-bold">[C24]</span> N. Bartoli, T. Lefebvre, R. Lafage, P. Saves, Y. Diouane, J. Morlier, L. Pretsch, "Bayesian optimization applied to constrained black-box problems for different aeronautical applications," in <em>Proc. MOPTA 2025</em>, Ponta Delgada, Portugal, 2025. <a href="https://hal.science/hal-05616536" target="_blank" class="badge badge-light border ml-2">HAL</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE National</span>  </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C25]</span> N. Bartoli, T. Lefebvre, R. Lafage, P. Saves, Y. Diouane, J. Morlier, J. Bussemaker, G. Donelli, J. M. Gomes de Mello, M. Mandorino, P. Della Vecchia, "Multi-objective Bayesian optimization with mixed-categorical design variables for expensive-to-evaluate aeronautical applications," in <em>Proc. ECCOMAS AeroBest 2023</em>, Lisboa, Portugal, 2023. <a href="https://hal.science/hal-04170287" target="_blank" class="badge badge-light border ml-2">HAL</a>
+    <span class="font-weight-bold">[C25]</span> N. Bartoli, T. Lefebvre, R. Lafage, P. Saves, Y. Diouane, J. Morlier, J. Bussemaker, G. Donelli, J. M. Gomes de Mello, M. Mandorino, P. Della Vecchia, "Multi-objective Bayesian optimization with mixed-categorical design variables for expensive-to-evaluate aeronautical applications," in <em>Proc. ECCOMAS AeroBest 2023</em>, Lisboa, Portugal, 2023. <a href="https://hal.science/hal-04170287" target="_blank" class="badge badge-light border ml-2">HAL</a> <a href="https://github.com/SMTorg/smt" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a>
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
@@ -326,7 +326,7 @@ description: "Journal articles, international conference proceedings, preprints,
     <span class="font-weight-bold">[P1]</span> P. Saves, M. Garouani, N. Verstaevel, and B. Gaudou, "All Models Are Wrong, but Some Are Interchangeably Right," 2026. <a href="https://openreview.net/forum?id=DnkmVcH2vT" target="_blank" class="badge badge-light border ml-2">OpenReview</a> <a href="https://github.com/sub920NeurIPS2026/RecoSHAP" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a>
   </div>
   <div class="ieee-citation mb-4">
-    <span class="font-weight-bold">[P2]</span> P. Saves, T. Lefebvre, N. Bartoli, J. Bussemaker, N. Kalliatakis, N. Naeem, P. Prakasha, "Hierarchical Bayesian optimization of an aircraft-based multi-agent system-of-systems," 2026. <a href="https://doi.org/10.21203/rs.3.rs-10496293/v1" target="_blank" class="badge badge-light border ml-2">DOI</a>
+    <span class="font-weight-bold">[P2]</span> P. Saves, T. Lefebvre, N. Bartoli, J. Bussemaker, N. Kalliatakis, N. Naeem, P. Prakasha, "Hierarchical Bayesian optimization of an aircraft-based multi-agent system-of-systems," 2026. <a href="https://doi.org/10.21203/rs.3.rs-10496293/v1" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/SMTorg/smt-design-space-ext" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a>
   </div>
   <div class="ieee-citation mb-4">
     <span class="font-weight-bold">[P3]</span> P. Saves, "Development of Partial Least Squares Regression for Correlation Matrices: Theory and Applications," 2026. <a href="https://hal.science/hal-05835102" target="_blank" class="badge badge-light border ml-2">HAL</a> <a href="https://github.com/Paul-Saves/pls-categorical-formalization" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a>
@@ -341,7 +341,7 @@ description: "Journal articles, international conference proceedings, preprints,
 <section id="theses" class="mb-5">
   <h2 class="h5 font-weight-bold mb-4 text-primary text-uppercase border-bottom pb-2"><i class="fas fa-graduation-cap mr-2"></i> Theses</h2>
   <div class="ieee-citation mb-4">
-    <span class="font-weight-bold">[T1]</span> P. Saves, "High-dimensional multidisciplinary design optimization for aircraft eco-design," Ph.D. dissertation, ISAE-SUPAERO / ONERA, 2024. <a href="https://hal.science/tel-04439128" target="_blank" class="badge badge-light border ml-2">HAL (Thesis)</a> 
+    <span class="font-weight-bold">[T1]</span> P. Saves, "High-dimensional multidisciplinary design optimization for aircraft eco-design," Ph.D. dissertation, ISAE-SUPAERO / ONERA, 2024. <a href="https://hal.science/tel-04439128" target="_blank" class="badge badge-light border ml-2">HAL (Thesis)</a> <a href="https://github.com/SMTorg/smt" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a>
   </div>
 </section>
 
