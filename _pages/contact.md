@@ -118,6 +118,41 @@ description: "Office locations (IRD Aubervilliers, Sorbonne Université Paris, C
   </div>
 </section>
 
+<!-- Press & Official Photos -->
+<section id="press-photos" class="mb-5">
+  <h2 class="h5 font-weight-bold mb-3 text-primary text-uppercase"><i class="fas fa-camera mr-2"></i> Press &amp; Official Photos</h2>
+  <p class="small text-secondary mb-3">High-resolution portraits and ceremony photos available for seminar announcements, conference programs, and press articles.</p>
+  <div class="row">
+    <div class="col-md-4 mb-3">
+      <div class="card border-0 bg-light shadow-sm h-100">
+        <img src="{{ '/assets/img/press-2026-ambassade.jpg' | relative_url }}" class="card-img-top" alt="Dr. Paul Saves — Formal portrait (2026)" style="height: 220px; width: 100%; object-fit: cover; object-position: center 20%;">
+        <div class="card-body py-2 px-3 d-flex flex-column justify-content-between">
+          <p class="small font-weight-bold text-dark mb-2">Formal Portrait (2026)</p>
+          <a href="{{ '/assets/img/saves_2026_ambassade.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" download class="btn btn-sm btn-outline-primary"><i class="fas fa-download mr-1"></i> Download HD</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-3">
+      <div class="card border-0 bg-light shadow-sm h-100">
+        <img src="{{ '/assets/img/press-2025-andor.jpg' | relative_url }}" class="card-img-top" alt="Dr. Paul Saves — ANDOR 2025 stage portrait" style="height: 220px; width: 100%; object-fit: cover; object-position: center 15%;">
+        <div class="card-body py-2 px-3 d-flex flex-column justify-content-between">
+          <p class="small font-weight-bold text-dark mb-2">Stage Portrait — ANDOR (2025)</p>
+          <a href="{{ '/assets/img/saves_2025_andor.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" download class="btn btn-sm btn-outline-primary"><i class="fas fa-download mr-1"></i> Download HD</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-3">
+      <div class="card border-0 bg-light shadow-sm h-100">
+        <img src="{{ '/assets/img/press-2024-isae-award.jpg' | relative_url }}" class="card-img-top" alt="Dr. Paul Saves — Fondation ISAE-SUPAERO PhD Thesis Award (2024)" style="height: 220px; width: 100%; object-fit: cover; object-position: center 20%;">
+        <div class="card-body py-2 px-3 d-flex flex-column justify-content-between">
+          <p class="small font-weight-bold text-dark mb-2">ISAE-SUPAERO Thesis Award (2024)</p>
+          <a href="{{ '/assets/img/54255444082_4f15c4ba64_o.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" download class="btn btn-sm btn-outline-primary"><i class="fas fa-download mr-1"></i> Download HD</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <div class="text-center">
   <p class="small text-muted font-italic">Inquiries regarding frugal AI, surrogate modeling (SMT 2.0, SEGOMOE), complex systems, or research collaborations are welcome.</p>
 </div>
