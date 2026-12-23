@@ -89,31 +89,35 @@ description: "Journal articles, international conference proceedings, preprints,
 </h3>
 
   <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C1]</span> P. Saves, "Multidisciplinarity, Pluridisciplinarity, or Interdisciplinarity? A Practitioner's View for Complex Systems," in <em>5ème Symposium de la Recherche Scientifique Francophone en Europe centrale et orientale</em>, Académie d'études économiques de Bucarest, Bucharest, Romania, 2026. <a href="https://hal.science/hal-05867699" target="_blank" class="badge badge-light border ml-2">HAL</a>
+    <span class="font-weight-bold">[C1]</span> P. Saves, M. Mastio, J. Soulé, B. Gaudou, and N. Verstaevel, "Black-box Active Learning for Discovering New Explanations in Complex System Exploration," in <em>Findings of AAMAS 2027</em>, Hanoi, Vietnam, 2027. <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE A* (Findings)</span>
   </div>
 
   <div class="ieee-citation mb-4 pb-2">
-        <span class="font-weight-bold">[C2]</span> P. Saves, M. Mastio, N. Verstaevel, and B. Gaudou, "From Model-Based Screening to Data-Driven Surrogates: A Multi-Stage Workflow for Exploring Stochastic Agent-Based Models," in <em>MABS 2026 - The 27th International Workshop on Multi-Agent-Based Simulation</em>, Springer, Lecture Notes in Artificial Intelligence, 16939, 2026. <a href="https://doi.org/10.1007/978-3-032-39354-8_11" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE C</span>  </div>
+    <span class="font-weight-bold">[C2]</span> P. Saves, "Multidisciplinarity, Pluridisciplinarity, or Interdisciplinarity? A Practitioner's View for Complex Systems," in <em>5ème Symposium de la Recherche Scientifique Francophone en Europe centrale et orientale</em>, Académie d'études économiques de Bucarest, Bucharest, Romania, 2026. <a href="https://hal.science/hal-05867699" target="_blank" class="badge badge-light border ml-2">HAL</a>
+  </div>
+
+  <div class="ieee-citation mb-4 pb-2">
+        <span class="font-weight-bold">[C3]</span> P. Saves, M. Mastio, N. Verstaevel, and B. Gaudou, "From Model-Based Screening to Data-Driven Surrogates: A Multi-Stage Workflow for Exploring Stochastic Agent-Based Models," in <em>MABS 2026 - The 27th International Workshop on Multi-Agent-Based Simulation</em>, Springer, Lecture Notes in Artificial Intelligence, 16939, 2026. <a href="https://doi.org/10.1007/978-3-032-39354-8_11" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE C</span>  </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C3]</span> P. Saves, N. Verstaevel, and B. Gaudou, "Modèles de substitution pour les modèles basés agents : enjeux, méthodes et applications," in <em>Proc. JFSMA 2025</em>, Dijon, France, 2025. <a href="https://hal.science/hal-05035806" target="_blank" class="badge badge-light border ml-2">HAL</a>  <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE National</span>
+    <span class="font-weight-bold">[C4]</span> P. Saves, N. Verstaevel, and B. Gaudou, "Modèles de substitution pour les modèles basés agents : enjeux, méthodes et applications," in <em>Proc. JFSMA 2025</em>, Dijon, France, 2025. <a href="https://hal.science/hal-05035806" target="_blank" class="badge badge-light border ml-2">HAL</a>  <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE National</span>
 
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C4]</span> P. Saves, J. Bussemaker, R. Lafage, T. Lefebvre, N. Bartoli, Y. Diouane, and J. Morlier, "System-of-systems modeling and optimization: an integrated framework for intermodal mobility," in <em>Proc. ODAS 2024 (24th ONERA-DLR Symposium)</em>, Braunschweig, Germany, 2024. <a href="https://hal.science/hal-04590323" target="_blank" class="badge badge-light border ml-2">HAL</a>
+    <span class="font-weight-bold">[C5]</span> P. Saves, J. Bussemaker, R. Lafage, T. Lefebvre, N. Bartoli, Y. Diouane, and J. Morlier, "System-of-systems modeling and optimization: an integrated framework for intermodal mobility," in <em>Proc. ODAS 2024 (24th ONERA-DLR Symposium)</em>, Braunschweig, Germany, 2024. <a href="https://hal.science/hal-04590323" target="_blank" class="badge badge-light border ml-2">HAL</a>
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C5]</span> P. Saves, Y. Diouane, N. Bartoli, T. Lefebvre, and J. Morlier, "A General Square Exponential Kernel to Handle Mixed-Categorical Variables for Gaussian Process," in <em>Proc. AIAA AVIATION 2022 Forum</em>, Chicago, USA, 2022. <a href="https://doi.org/10.2514/6.2022-3870" target="_blank" class="badge badge-light border ml-2">DOI</a>
+    <span class="font-weight-bold">[C6]</span> P. Saves, Y. Diouane, N. Bartoli, T. Lefebvre, and J. Morlier, "A General Square Exponential Kernel to Handle Mixed-Categorical Variables for Gaussian Process," in <em>Proc. AIAA AVIATION 2022 Forum</em>, Chicago, USA, 2022. <a href="https://doi.org/10.2514/6.2022-3870" target="_blank" class="badge badge-light border ml-2">DOI</a>
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C6]</span> P. Saves, E. Nguyen Van, N. Bartoli, T. Lefebvre, C. David, S. Defoort, Y. Diouane, and J. Morlier, "Multidisciplinary Design Optimization with Mixed Categorical Variables for Aircraft Design," in <em>Proc. AIAA SciTech 2022 Forum</em>, San Diego, USA, 2022. <strong>- AIAA Best Paper Award (all conferences) -</strong> <a href="https://doi.org/10.2514/6.2022-0082" target="_blank" class="badge badge-light border ml-2">DOI</a>
+    <span class="font-weight-bold">[C7]</span> P. Saves, E. Nguyen Van, N. Bartoli, T. Lefebvre, C. David, S. Defoort, Y. Diouane, and J. Morlier, "Multidisciplinary Design Optimization with Mixed Categorical Variables for Aircraft Design," in <em>Proc. AIAA SciTech 2022 Forum</em>, San Diego, USA, 2022. <strong>- AIAA Best Paper Award (all conferences) -</strong> <a href="https://doi.org/10.2514/6.2022-0082" target="_blank" class="badge badge-light border ml-2">DOI</a>
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C7]</span> P. Saves, N. Bartoli, Y. Diouane, T. Lefebvre, J. Morlier, C. David, E. Nguyen Van, and S. Defoort, "Constrained Bayesian optimization over mixed categorical variables, with application to aircraft design," in <em>Proc. ECCOMAS AeroBest 2021</em>, Lisboa, Portugal, 2021. <a href="https://hal.science/hal-03346341" target="_blank" class="badge badge-light border ml-2">HAL</a>
+    <span class="font-weight-bold">[C8]</span> P. Saves, N. Bartoli, Y. Diouane, T. Lefebvre, J. Morlier, C. David, E. Nguyen Van, and S. Defoort, "Constrained Bayesian optimization over mixed categorical variables, with application to aircraft design," in <em>Proc. ECCOMAS AeroBest 2021</em>, Lisboa, Portugal, 2021. <a href="https://hal.science/hal-03346341" target="_blank" class="badge badge-light border ml-2">HAL</a>
   </div>
 
 <h3 class="h6 text-muted mt-4 mb-2 font-weight-bold border-left pl-2">
@@ -121,38 +125,38 @@ description: "Journal articles, international conference proceedings, preprints,
 </h3>
 
   <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C8]</span> J. Levy, P. Saves, M. Garouani, N. Verstaevel, and B. Gaudou, "Analyzing Shapley additive explanations to understand anomaly detection algorithm behaviors and their complementarity," in <em>Advances in Intelligent Data Analysis XXIV</em>, Lecture Notes in Computer Science, vol. 16513, pp. 126–140, Leiden, Netherlands, Springer, 2026. <strong>- Springer IDA Frontier Prize -</strong> <a href="https://doi.org/10.1007/978-3-032-23833-7_10" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE B</span>  </div>
+    <span class="font-weight-bold">[C9]</span> J. Levy, P. Saves, M. Garouani, N. Verstaevel, and B. Gaudou, "Analyzing Shapley additive explanations to understand anomaly detection algorithm behaviors and their complementarity," in <em>Advances in Intelligent Data Analysis XXIV</em>, Lecture Notes in Computer Science, vol. 16513, pp. 126–140, Leiden, Netherlands, Springer, 2026. <strong>- Springer IDA Frontier Prize -</strong> <a href="https://doi.org/10.1007/978-3-032-23833-7_10" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE B</span>  </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C9]</span> J. Levy, P. Saves, M. Garouani, N. Verstaevel, and B. Gaudou, "Caractérisation de la complémentarité des détecteurs d'anomalies par l'analyse des contributions SHAP," in <em>Proc. CNIA & Proc. RJCIA 2026</em>, Arras, France, 2026. <a href="https://hal.science/hal-05686526" target="_blank" class="badge badge-light border ml-2">HAL</a>  <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE National</span>
+    <span class="font-weight-bold">[C10]</span> J. Levy, P. Saves, M. Garouani, N. Verstaevel, and B. Gaudou, "Caractérisation de la complémentarité des détecteurs d'anomalies par l'analyse des contributions SHAP," in <em>Proc. CNIA & Proc. RJCIA 2026</em>, Arras, France, 2026. <a href="https://hal.science/hal-05686526" target="_blank" class="badge badge-light border ml-2">HAL</a>  <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE National</span>
  </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C10]</span> M. Mastio, P. Saves, B. Gaudou, and N. Verstaevel, "Adaptive Agents in Spatial Double-Auction Markets: Modeling the Emergence of Industrial Symbiosis," in <em>Proc. AAMAS 2026</em>, Paphos, Cyprus, 2026. <a href="https://doi.org/10.65109/EXII2056" target="_blank" class="badge badge-light border ml-2">DOI</a>  <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE A*</span>
+    <span class="font-weight-bold">[C11]</span> M. Mastio, P. Saves, B. Gaudou, and N. Verstaevel, "Adaptive Agents in Spatial Double-Auction Markets: Modeling the Emergence of Industrial Symbiosis," in <em>Proc. AAMAS 2026</em>, Paphos, Cyprus, 2026. <a href="https://doi.org/10.65109/EXII2056" target="_blank" class="badge badge-light border ml-2">DOI</a>  <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE A*</span>
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C11]</span> M. Mastio, P. Saves, B. Gaudou, and N. Verstaevel, "Agents adaptatifs dans des marchés spatialisés à double enchère pour la modélisation de l'émergence de symbioses industrielles," in <em>Proc. JFSMA 2026</em>, Arras, France, 2026. <strong> - Best Paper Award -</strong> <a href="https://hal.science/hal-05678237" target="_blank" class="badge badge-light border ml-2">HAL</a>  <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE National</span>
+    <span class="font-weight-bold">[C12]</span> M. Mastio, P. Saves, B. Gaudou, and N. Verstaevel, "Agents adaptatifs dans des marchés spatialisés à double enchère pour la modélisation de l'émergence de symbioses industrielles," in <em>Proc. JFSMA 2026</em>, Arras, France, 2026. <strong> - Best Paper Award -</strong> <a href="https://hal.science/hal-05678237" target="_blank" class="badge badge-light border ml-2">HAL</a>  <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE National</span>
  </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C12]</span> G. Plat, P. Saves, N. Bartoli, T. Lefebvre, and J. Morlier, "Energy-aware frugal Bayesian optimization," in <em>7th International Conference on Engineering Optimization (EngOpt 2026)</em>, MATEC Web of Conferences, vol. 422, art. 02009, Lisboa, Portugal, 2026. <a href="https://doi.org/10.1051/matecconf/202642202009" target="_blank" class="badge badge-light border ml-2">DOI</a>
+    <span class="font-weight-bold">[C13]</span> G. Plat, P. Saves, N. Bartoli, T. Lefebvre, and J. Morlier, "Energy-aware frugal Bayesian optimization," in <em>7th International Conference on Engineering Optimization (EngOpt 2026)</em>, MATEC Web of Conferences, vol. 422, art. 02009, Lisboa, Portugal, 2026. <a href="https://doi.org/10.1051/matecconf/202642202009" target="_blank" class="badge badge-light border ml-2">DOI</a>
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C13]</span> J. M. Shihua, P. Saves, R. P. Liem, and J. Morlier, "Bayesian Optimization of a Lightweight and Accurate Neural Network for Aerodynamic Performance Prediction," in <em>7th International Conference on Engineering Optimization (EngOpt 2026)</em>, MATEC Web of Conferences, vol. 422, art. 03015, Lisboa, Portugal, 2026. <a href="https://doi.org/10.1051/matecconf/202642203015" target="_blank" class="badge badge-light border ml-2">DOI</a>
+    <span class="font-weight-bold">[C14]</span> J. M. Shihua, P. Saves, R. P. Liem, and J. Morlier, "Bayesian Optimization of a Lightweight and Accurate Neural Network for Aerodynamic Performance Prediction," in <em>7th International Conference on Engineering Optimization (EngOpt 2026)</em>, MATEC Web of Conferences, vol. 422, art. 03015, Lisboa, Portugal, 2026. <a href="https://doi.org/10.1051/matecconf/202642203015" target="_blank" class="badge badge-light border ml-2">DOI</a>
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C14]</span> N. Gonel, P. Saves, and J. Morlier, "Frequency-aware Surrogate Modeling With SMT Kernels For Advanced Data Forecasting," in <em>Proc. ECCOMAS AeroBest 2025</em>, Lisboa, Portugal, 2025. <a href="https://hal.science/hal-05014823" target="_blank" class="badge badge-light border ml-2">HAL</a>
+    <span class="font-weight-bold">[C15]</span> N. Gonel, P. Saves, and J. Morlier, "Frequency-aware Surrogate Modeling With SMT Kernels For Advanced Data Forecasting," in <em>Proc. ECCOMAS AeroBest 2025</em>, Lisboa, Portugal, 2025. <a href="https://hal.science/hal-05014823" target="_blank" class="badge badge-light border ml-2">HAL</a>
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C15]</span> M. D. Robani, P. Saves, L. R. Zuhal, P. S. Palar, and J. Morlier, "SMT-EX: An Explainable Surrogate Modeling Toolbox for Mixed-Variables Design Exploration," in <em>Proc. AIAA SciTech 2025 Forum</em>, Orlando, USA, 2025. <a href="https://doi.org/10.2514/6.2025-0777" target="_blank" class="badge badge-light border ml-2">DOI</a>
+    <span class="font-weight-bold">[C16]</span> M. D. Robani, P. Saves, L. R. Zuhal, P. S. Palar, and J. Morlier, "SMT-EX: An Explainable Surrogate Modeling Toolbox for Mixed-Variables Design Exploration," in <em>Proc. AIAA SciTech 2025 Forum</em>, Orlando, USA, 2025. <a href="https://doi.org/10.2514/6.2025-0777" target="_blank" class="badge badge-light border ml-2">DOI</a>
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C16]</span> J. H. Bussemaker, P. Saves, N. Bartoli, T. Lefebvre, and B. Nagel, "Surrogate-Based Optimization of System Architectures Subject to Hidden Constraints," in <em>Proc. AIAA Aviation 2024 Forum</em>, Las Vegas, USA, 2024. <strong> - Best Student Paper Award -</strong> <a href="https://doi.org/10.2514/6.2024-4401" target="_blank" class="badge badge-light border ml-2">DOI</a>
+    <span class="font-weight-bold">[C17]</span> J. H. Bussemaker, P. Saves, N. Bartoli, T. Lefebvre, and B. Nagel, "Surrogate-Based Optimization of System Architectures Subject to Hidden Constraints," in <em>Proc. AIAA Aviation 2024 Forum</em>, Las Vegas, USA, 2024. <strong> - Best Student Paper Award -</strong> <a href="https://doi.org/10.2514/6.2024-4401" target="_blank" class="badge badge-light border ml-2">DOI</a>
   </div>
 
 <h3 class="h6 text-muted mt-4 mb-2 font-weight-bold border-left pl-2">
@@ -160,11 +164,11 @@ description: "Journal articles, international conference proceedings, preprints,
 </h3>
 
   <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C17]</span> F. Poupinot, A. Sauer-Avargues, M. Sibilla, L. El Khouri, A. Cambon-Thomsen, N. Coley, V. Gay, E. Lerigoleur, M. Mambrini, C. Pagetti, P. Saves, "Synthèse de la table ronde sur l’évolution des pratiques disciplinaires autour du partage et de l'ouverture des publications, des données et des codes de la recherche," in <em>Ouvrez-la ! Données et publications ouvertes : pour une science partagée</em>, Toulouse, France, 2026. <a href="https://hal.science/hal-05707209" target="_blank" class="badge badge-light border ml-2">HAL</a>
+    <span class="font-weight-bold">[C18]</span> F. Poupinot, A. Sauer-Avargues, M. Sibilla, L. El Khouri, A. Cambon-Thomsen, N. Coley, V. Gay, E. Lerigoleur, M. Mambrini, C. Pagetti, P. Saves, "Synthèse de la table ronde sur l’évolution des pratiques disciplinaires autour du partage et de l'ouverture des publications, des données et des codes de la recherche," in <em>Ouvrez-la ! Données et publications ouvertes : pour une science partagée</em>, Toulouse, France, 2026. <a href="https://hal.science/hal-05707209" target="_blank" class="badge badge-light border ml-2">HAL</a>
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C18]</span> R. Priem, N. Bartoli, Y. Diouane, S. Dubreuil, and P. Saves, "High-Dimensional Efficient Global Optimization Using Both Random and Supervised Embeddings," in <em>Proc. AIAA AVIATION 2023 Forum</em>, San Diego, USA, 2023. <a href="https://doi.org/10.2514/6.2023-4448" target="_blank" class="badge badge-light border ml-2">DOI</a>
+    <span class="font-weight-bold">[C19]</span> R. Priem, N. Bartoli, Y. Diouane, S. Dubreuil, and P. Saves, "High-Dimensional Efficient Global Optimization Using Both Random and Supervised Embeddings," in <em>Proc. AIAA AVIATION 2023 Forum</em>, San Diego, USA, 2023. <a href="https://doi.org/10.2514/6.2023-4448" target="_blank" class="badge badge-light border ml-2">DOI</a>
   </div>
 
 <h3 class="h6 text-muted mt-4 mb-2 font-weight-bold border-left pl-2">
@@ -172,25 +176,25 @@ description: "Journal articles, international conference proceedings, preprints,
 </h3>
 
   <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C19]</span> J. Soulé, A. Baudet, P. Saves, N. Verstaevel, and B. Gaudou, "Do Learning Agents Follow the Rules We Write? Rules-in-Form versus Rules-in-Use in a Collapsing Commons," in <em>Proc. ICAART 2027</em>, Valletta, Malta, 2027. <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE B</span>
+    <span class="font-weight-bold">[C20]</span> J. Soulé, A. Baudet, P. Saves, N. Verstaevel, and B. Gaudou, "Do Learning Agents Follow the Rules We Write? Rules-in-Form versus Rules-in-Use in a Collapsing Commons," in <em>Proc. ICAART 2027</em>, Valletta, Malta, 2027. <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE B</span>
   </div>
 
   <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C20]</span>  N. Bartoli, T. Lefebvre, R. Lafage, P. Saves, Y. Diouane, J. Morlier, “Efficient multidisciplinary design via Bayesian optimization”  in <em>Proc. CSMA 2026</em>, Hyères, France, 2026. <a href="https://hal.science/hal-05636767" target="_blank" class="badge badge-light border ml-2">HAL</a> </div>
+    <span class="font-weight-bold">[C21]</span>  N. Bartoli, T. Lefebvre, R. Lafage, P. Saves, Y. Diouane, J. Morlier, “Efficient multidisciplinary design via Bayesian optimization”  in <em>Proc. CSMA 2026</em>, Hyères, France, 2026. <a href="https://hal.science/hal-05636767" target="_blank" class="badge badge-light border ml-2">HAL</a> </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C21]</span> B. Pianet, B. Lesquoy, P. Saves, B. Gaudou, J. Villerd, N. Verstaevel, and O. Therond, "Sensitivity Analysis of an Agro-Ecological Agent-Based Model within a Hierarchical Parameter Space," in <em>Principles and Practice of Multi-Agent Systems (PRIMA)</em>, Lecture Notes in Artificial Intelligence, vol. 17237, Kumamoto, Japan, Springer, 2026. <a href="https://doi.org/10.1007/978-3-032-46902-1_8" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE B</span>
+    <span class="font-weight-bold">[C22]</span> B. Pianet, B. Lesquoy, P. Saves, B. Gaudou, J. Villerd, N. Verstaevel, and O. Therond, "Sensitivity Analysis of an Agro-Ecological Agent-Based Model within a Hierarchical Parameter Space," in <em>Principles and Practice of Multi-Agent Systems (PRIMA)</em>, Lecture Notes in Artificial Intelligence, vol. 17237, Kumamoto, Japan, Springer, 2026. <a href="https://doi.org/10.1007/978-3-032-46902-1_8" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE B</span>
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C22]</span> N. Bartoli, T. Lefebvre, R. Lafage, P. Saves, Y. Diouane, J. Morlier, L. Pretsch, "Bayesian optimization applied to constrained black-box problems for different aeronautical applications," in <em>Proc. MOPTA 2025</em>, Ponta Delgada, Portugal, 2025. <a href="https://hal.science/hal-05616536" target="_blank" class="badge badge-light border ml-2">HAL</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE National</span>  </div>
+    <span class="font-weight-bold">[C23]</span> N. Bartoli, T. Lefebvre, R. Lafage, P. Saves, Y. Diouane, J. Morlier, L. Pretsch, "Bayesian optimization applied to constrained black-box problems for different aeronautical applications," in <em>Proc. MOPTA 2025</em>, Ponta Delgada, Portugal, 2025. <a href="https://hal.science/hal-05616536" target="_blank" class="badge badge-light border ml-2">HAL</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE National</span>  </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C23]</span> N. Bartoli, T. Lefebvre, R. Lafage, P. Saves, Y. Diouane, J. Morlier, J. Bussemaker, G. Donelli, J. M. Gomes de Mello, M. Mandorino, P. Della Vecchia, "Multi-objective Bayesian optimization with mixed-categorical design variables for expensive-to-evaluate aeronautical applications," in <em>Proc. ECCOMAS AeroBest 2023</em>, Lisboa, Portugal, 2023. <a href="https://hal.science/hal-04170287" target="_blank" class="badge badge-light border ml-2">HAL</a>
+    <span class="font-weight-bold">[C24]</span> N. Bartoli, T. Lefebvre, R. Lafage, P. Saves, Y. Diouane, J. Morlier, J. Bussemaker, G. Donelli, J. M. Gomes de Mello, M. Mandorino, P. Della Vecchia, "Multi-objective Bayesian optimization with mixed-categorical design variables for expensive-to-evaluate aeronautical applications," in <em>Proc. ECCOMAS AeroBest 2023</em>, Lisboa, Portugal, 2023. <a href="https://hal.science/hal-04170287" target="_blank" class="badge badge-light border ml-2">HAL</a>
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C24]</span> R. Grapin, Y. Diouane, J. Morlier, N. Bartoli, T. Lefebvre, P. Saves, and J. H. Bussemaker, "Regularized Infill Criteria for Multi-Objective Bayesian Optimization with Application to Aircraft Design," in <em>Proc. AIAA AVIATION 2022</em>, Chicago, USA, 2022. <a href="https://doi.org/10.2514/6.2022-4053" target="_blank" class="badge badge-light border ml-2">DOI</a>
+    <span class="font-weight-bold">[C25]</span> R. Grapin, Y. Diouane, J. Morlier, N. Bartoli, T. Lefebvre, P. Saves, and J. H. Bussemaker, "Regularized Infill Criteria for Multi-Objective Bayesian Optimization with Application to Aircraft Design," in <em>Proc. AIAA AVIATION 2022</em>, Chicago, USA, 2022. <a href="https://doi.org/10.2514/6.2022-4053" target="_blank" class="badge badge-light border ml-2">DOI</a>
   </div>
 
 </section>
