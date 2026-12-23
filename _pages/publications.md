@@ -215,7 +215,7 @@ description: "Journal articles, international conference proceedings, preprints,
         <span class="font-weight-bold">[C3]</span> P. Saves, M. Mastio, N. Verstaevel, and B. Gaudou, "From Model-Based Screening to Data-Driven Surrogates: A Multi-Stage Workflow for Exploring Stochastic Agent-Based Models," in <em>MABS 2026 - The 27th International Workshop on Multi-Agent-Based Simulation</em>, Springer, Lecture Notes in Artificial Intelligence, 16939, 2026. <a href="https://doi.org/10.1007/978-3-032-39354-8_11" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE C</span>  </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C4]</span> P. Saves, N. Verstaevel, and B. Gaudou, "Modèles de substitution pour les modèles basés agents : enjeux, méthodes et applications," in <em>Proc. JFSMA 2025</em>, Dijon, France, 2025. <a href="https://hal.science/hal-05035806" target="_blank" class="badge badge-light border ml-2">HAL</a>  <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE National</span>
+    <span class="font-weight-bold">[C4]</span> P. Saves, N. Verstaevel, and B. Gaudou, "Modèles de substitution pour les modèles basés agents : enjeux, méthodes et applications," in <em>Proc. JFSMA 2025</em>, Dijon, France, 2025. <a href="https://hal.science/hal-05035806" target="_blank" class="badge badge-light border ml-2">HAL</a> <a href="https://github.com/ANR-MIMICO/SMPT_XAI" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CORE National</span>
 
   </div>
 
@@ -332,7 +332,7 @@ description: "Journal articles, international conference proceedings, preprints,
     <span class="font-weight-bold">[P3]</span> P. Saves, "Development of Partial Least Squares Regression for Correlation Matrices: Theory and Applications," 2026. <a href="https://hal.science/hal-05835102" target="_blank" class="badge badge-light border ml-2">HAL</a>
   </div>
   <div class="ieee-citation mb-4">
-    <span class="font-weight-bold">[P4]</span> P. Saves, P. S. Palar, M. D. Robani, N. Verstaevel, M. Garouani, J. Levy, J. Aligon, B. Gaudou, K. Shimoyama, and J. Morlier, "Surrogate Modeling and Explainable Artificial Intelligence for Complex Systems: A Workflow for Automated Simulation Exploration," <em>arXiv:2510.16742</em>, 2025. <a href="https://arxiv.org/abs/2510.16742" target="_blank" class="badge badge-light border ml-2">arXiv</a>
+    <span class="font-weight-bold">[P4]</span> P. Saves, P. S. Palar, M. D. Robani, N. Verstaevel, M. Garouani, J. Levy, J. Aligon, B. Gaudou, K. Shimoyama, and J. Morlier, "Surrogate Modeling and Explainable Artificial Intelligence for Complex Systems: A Workflow for Automated Simulation Exploration," <em>arXiv:2510.16742</em>, 2025. <a href="https://arxiv.org/abs/2510.16742" target="_blank" class="badge badge-light border ml-2">arXiv</a> <a href="https://github.com/ANR-MIMICO/SMPT_XAI" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a>
   </div>
 
 </section>
