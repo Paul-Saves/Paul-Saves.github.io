@@ -147,7 +147,7 @@ description: "Journal articles, international conference proceedings, preprints,
     <span class="font-weight-bold">[J1]</span> P. Saves, E. Hallé-Hannan, J. Bussemaker, Y. Diouane, and N. Bartoli, "Modeling hierarchical spaces: a review and unified framework for surrogate-based architecture design," <em>Structural and Multidisciplinary Optimization</em>, vol. 69, no. 3, art. 65, 2026. <a href="https://doi.org/10.1007/s00158-026-04249-2" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/SMTorg/smt-design-space-ext" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1</span>  </div>
 
 <div class="ieee-citation mb-4 pb-3 border-bottom">
-    <span class="font-weight-bold">[J2]</span> P. Saves, Y. Diouane, N. Bartoli, T. Lefebvre, and J. Morlier, "High-dimensional mixed-categorical Gaussian processes with application to multidisciplinary design optimization for a green aircraft," <em>Structural and Multidisciplinary Optimization</em>, vol. 67, no. 5, art. 81, 2024. <a href="https://doi.org/10.1007/s00158-024-03785-z" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1</span> 
+    <span class="font-weight-bold">[J2]</span> P. Saves, Y. Diouane, N. Bartoli, T. Lefebvre, and J. Morlier, "High-dimensional mixed-categorical Gaussian processes with application to multidisciplinary design optimization for a green aircraft," <em>Structural and Multidisciplinary Optimization</em>, vol. 67, no. 5, art. 81, 2024. <a href="https://doi.org/10.1007/s00158-024-03785-z" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/SMTorg/smt" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1</span> 
 
   </div>
 
@@ -156,7 +156,7 @@ description: "Journal articles, international conference proceedings, preprints,
   </div>
 
 <div class="ieee-citation mb-4 pb-3 border-bottom">
-    <span class="font-weight-bold">[J4]</span> P. Saves, Y. Diouane, N. Bartoli, T. Lefebvre, and J. Morlier, "A mixed-categorical correlation kernel for Gaussian process," <em>Neurocomputing</em>, vol. 550, art. 126472, 2023. <a href="https://doi.org/10.1016/j.neucom.2023.126472" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1</span> 
+    <span class="font-weight-bold">[J4]</span> P. Saves, Y. Diouane, N. Bartoli, T. Lefebvre, and J. Morlier, "A mixed-categorical correlation kernel for Gaussian process," <em>Neurocomputing</em>, vol. 550, art. 126472, 2023. <a href="https://doi.org/10.1016/j.neucom.2023.126472" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/SMTorg/smt" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1</span> 
 
   </div>
 
@@ -173,7 +173,7 @@ description: "Journal articles, international conference proceedings, preprints,
   </div>
 
 <div class="ieee-citation mb-4 pb-3 border-bottom">
-    <span class="font-weight-bold">[J7]</span> P. S. Palar, P. Saves, M. D. Robani, N. Verstaevel, M. Garouani, J. Aligon, K. Shimoyama, J. Morlier, and B. Gaudou, "Interpretable and Explainable Surrogate Modeling for Simulations: A State-of-the-Art Survey and Perspectives on Explainable AI for Decision-Making," <em>Archives of Computational Methods in Engineering</em>, vol. 33, no. 9, pp. 12511–12565, 2026. <a href="https://doi.org/10.1007/s11831-026-10600-z" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1 and Maths Q1</span> 
+    <span class="font-weight-bold">[J7]</span> P. S. Palar, P. Saves, M. D. Robani, N. Verstaevel, M. Garouani, J. Aligon, K. Shimoyama, J. Morlier, and B. Gaudou, "Interpretable and Explainable Surrogate Modeling for Simulations: A State-of-the-Art Survey and Perspectives on Explainable AI for Decision-Making," <em>Archives of Computational Methods in Engineering</em>, vol. 33, no. 9, pp. 12511–12565, 2026. <a href="https://doi.org/10.1007/s11831-026-10600-z" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/SMTorg/smt-explainability" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1 and Maths Q1</span> 
   </div>
 
 <div class="ieee-citation mb-4 pb-3 border-bottom">
@@ -267,7 +267,7 @@ description: "Journal articles, international conference proceedings, preprints,
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C16]</span> N. Gonel, P. Saves, and J. Morlier, "Frequency-aware Surrogate Modeling With SMT Kernels For Advanced Data Forecasting," in <em>Proc. ECCOMAS AeroBest 2025</em>, Lisboa, Portugal, 2025. <a href="https://hal.science/hal-05014823" target="_blank" class="badge badge-light border ml-2">HAL</a>
+    <span class="font-weight-bold">[C16]</span> N. Gonel, P. Saves, and J. Morlier, "Frequency-aware Surrogate Modeling With SMT Kernels For Advanced Data Forecasting," in <em>Proc. ECCOMAS AeroBest 2025</em>, Lisboa, Portugal, 2025. <a href="https://hal.science/hal-05014823" target="_blank" class="badge badge-light border ml-2">HAL</a> <a href="https://github.com/SMTorg/smt" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a>
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
