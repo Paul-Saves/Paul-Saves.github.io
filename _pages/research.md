@@ -160,27 +160,34 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
 
     <!-- Expertise, Technology Transfer & Impact -->
     <section id="expertise-impact" class="mb-5">
-      <h2 class="h5 font-weight-bold mb-4 text-primary text-uppercase"><i class="fas fa-chart-line mr-2"></i> Expertise, Valorization & Technology Transfer</h2>
+      <h2 class="h5 font-weight-bold mb-4 text-primary text-uppercase"><i class="fas fa-chart-line mr-2"></i> Expertise, Valorization &amp; Technology Transfer</h2>
       
-      <div class="row small">
-        <!-- Event Organization -->
-        <div class="col-md-6 mb-4">
-          <h3 class="h6 font-weight-bold mb-2 small text-muted text-uppercase">Scientific Event Organization</h3>
-          <ul class="list-unstyled text-secondary">
-            <li class="mb-2"><strong>DYN-UQ 2027 — Workshop « Incertitudes et systèmes dynamiques » (May 12–13, 2027)</strong>: Co-organizer (with A. Gautier, ONERA) within <strong>RT-UQ CNRS</strong>, hosted at <strong>Sorbonne Université (Campus Jussieu &amp; SCAI), Paris</strong>. Two-day scientific workshop and training event on uncertainty quantification for dynamical systems, funded by <strong>Institut DataIA (Univ. Paris-Saclay / Inria)</strong> and <strong>ONERA</strong>.</li>
-            <li class="mb-2"><strong>SubstiMobili — British Council Springboard Workshop (Oct.–Nov. 2026)</strong>: Co-organizer &amp; PI (with H. Mohammadi), hosted at the <strong>University of Exeter, UK</strong> (in partnership with Université Toulouse Capitole). Franco-British workshop on multi-scale agent-based simulations, frugal surrogates, and explainable digital twins for sustainable urban mobility.</li>
-            <li class="mb-2"><strong>MIMICO Launch Seminar (2025)</strong>: Organizer at IRIT. Focus on Interpretable AI for agent-based models, bridging mathematics and computer science communities.</li>
-            <li class="mb-2"><strong>Surrogate Modeling Seminar (2021)</strong>: Organizer at ISAE-SUPAERO. Exchange on software tools for researchers and industrial stakeholders.</li>
-          </ul>
+      <!-- Scientific Event Organization (2-Column Grid) -->
+      <h3 class="h6 font-weight-bold mb-3 small text-muted text-uppercase">Scientific Event Organization</h3>
+      <div class="row small text-secondary mb-3">
+        <div class="col-md-6 mb-3">
+          <div class="pl-3 border-left border-primary h-100">
+            <strong class="text-dark">DYN-UQ 2027 — Workshop « Incertitudes et systèmes dynamiques » (May 12–13, 2027)</strong><br>
+            Co-organizer (with A. Gautier, ONERA) within <strong>RT-UQ CNRS</strong>, hosted at <strong>Sorbonne Université (Campus Jussieu &amp; SCAI), Paris</strong>. Two-day scientific workshop and training event on uncertainty quantification for dynamical systems, funded by <strong>Institut DataIA (Univ. Paris-Saclay / Inria)</strong> and <strong>ONERA</strong>.
+          </div>
         </div>
-
-        <!-- Software & Platforms -->
-        <div class="col-md-6 mb-4">
-          <h3 class="h6 font-weight-bold mb-2 small text-muted text-uppercase">Software & Open Source</h3>
-          <ul class="list-unstyled text-secondary">
-            <li class="mb-2"><strong>GAMA Platform</strong>: Regular Developer. Developed Python interfaces for surrogate models and multi-agent reinforcement learning (Thuy Loi University and Ninh Binh coding camp, Vietnam, 2025 and 2026).</li>
-            <li class="mb-2"><strong>SMTOrg</strong>: Lead developer of <strong>SMT 2.0</strong>, <strong>smt-design-space-ext</strong>, <strong>smt-explainability</strong>, and <strong>smt-optim</strong>. High-impact tools for hierarchical design, surrogate-based optimization, and explainable modeling.</li>
-          </ul>
+        <div class="col-md-6 mb-3">
+          <div class="pl-3 border-left border-primary h-100">
+            <strong class="text-dark">SubstiMobili — British Council Springboard Workshop (Oct.–Nov. 2026)</strong><br>
+            Co-organizer &amp; PI (with H. Mohammadi), hosted at the <strong>University of Exeter, UK</strong> (in partnership with Université Toulouse Capitole). Franco-British workshop on multi-scale agent-based simulations, frugal surrogates, and explainable digital twins for sustainable urban mobility.
+          </div>
+        </div>
+        <div class="col-md-6 mb-3">
+          <div class="pl-3 border-left h-100">
+            <strong class="text-dark">MIMICO Launch Seminar (2025)</strong><br>
+            Organizer at IRIT (Toulouse). Focus on Interpretable AI for agent-based models, bridging mathematics and computer science communities.
+          </div>
+        </div>
+        <div class="col-md-6 mb-3">
+          <div class="pl-3 border-left h-100">
+            <strong class="text-dark">Surrogate Modeling Seminar (2021)</strong><br>
+            Organizer at ISAE-SUPAERO (Toulouse). Exchange on open-source and industrial surrogate modeling tools for researchers and practitioners.
+          </div>
         </div>
       </div>
 
