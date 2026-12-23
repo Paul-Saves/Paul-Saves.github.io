@@ -166,6 +166,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
         <div class="col-md-6 mb-4">
           <h3 class="h6 font-weight-bold mb-2 small text-muted text-uppercase">Scientific Event Organization</h3>
           <ul class="list-unstyled text-secondary">
+            <li class="mb-2"><strong>SubstiMobili — British Council Springboard Workshop (2026)</strong>: Co-organizer &amp; PI (with H. Mohammadi, University of Exeter &amp; Université Toulouse Capitole). Franco-British workshop on multi-scale agent-based simulations, frugal surrogates, and explainable digital twins for sustainable urban mobility.</li>
             <li class="mb-2"><strong>MIMICO Launch Seminar (2025)</strong>: Organizer at IRIT. Focus on Interpretable AI for agent-based models, bridging mathematics and computer science communities.</li>
             <li class="mb-2"><strong>Surrogate Modeling Seminar (2021)</strong>: Organizer at ISAE-SUPAERO. Exchange on software tools for researchers and industrial stakeholders.</li>
           </ul>
