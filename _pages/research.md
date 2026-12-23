@@ -313,27 +313,24 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
     <section id="service" class="mb-5">
       <h2 class="h5 font-weight-bold mb-4 text-primary text-uppercase"><i class="fas fa-bullseye mr-2"></i> Professional Service</h2>
       <div class="row small">
-        <div class="col-md-6 mb-4">
-          <h3 class="h6 font-weight-bold mb-3 text-uppercase text-muted">Committees &amp; Memberships</h3>
-          <ul class="list-unstyled text-secondary">
-            <li class="mb-2"><strong>PhD Monitoring Committee (CSI)</strong> – Member, IMT Mines Albi (CGI / ED EDSYS), <em>Decision-making under multidimensional uncertainty</em> (2026–Present).</li>
-            <li class="mb-2"><strong>AAMAS 2027</strong> – Program Committee Member.</li>
-            <li class="mb-2"><strong>ECAI 2027</strong> – Program Committee Member.</li>
-            <li class="mb-2"><strong>RCIS 2026</strong> – Program Committee Member.</li>
-            <li class="mb-2"><strong>RJCIA 2026</strong> – Program Committee Member &amp; Best Paper Award Jury.</li>
-            <li class="mb-2"><strong>WISE 2026</strong> – Program Committee Member.</li>
-            <li class="mb-2"><strong>GDR I-GAIA</strong> – Active Member.</li>
-            <li class="mb-2"><strong>RT-UQ CNRS</strong> – Active Member.</li>
+        <div class="col-md-5 mb-4">
+          <h3 class="h6 font-weight-bold mb-3 text-uppercase text-muted">Academic Committees &amp; Networks</h3>
+          <ul class="list-unstyled text-secondary mb-0">
+            <li class="mb-2"><strong>Ph.D. Monitoring Committee (CSI)</strong> — Member, IMT Mines Albi (CGI / ED EDSYS), <em>Decision-making under multidimensional uncertainty</em> (2026–Present).</li>
+            <li class="mb-2"><strong>RT-UQ CNRS</strong> — Active Member.</li>
+            <li class="mb-0"><strong>GDR I-GAIA</strong> — Active Member.</li>
           </ul>
         </div>
-        <div class="col-md-6 mb-4">
-          <h3 class="h6 font-weight-bold mb-3 text-uppercase text-muted">Peer Reviewing</h3>
-          <p class="small text-secondary mb-2"><strong>60+ verified reviews</strong> across 14 international journals and 10 conferences/workshops:</p>
+        <div class="col-md-7 mb-4">
+          <h3 class="h6 font-weight-bold mb-3 text-uppercase text-muted">Program Committees &amp; Peer Reviewing</h3>
           <p class="small text-secondary mb-2">
-            <strong class="text-dark">Journals:</strong> <em>Structural and Multidisciplinary Optimization</em> &middot; <em>Journal of Global Optimization</em> &middot; <em>INFORMS Journal on Computing</em> &middot; <em>Computational Optimization and Applications</em> &middot; <em>Neurocomputing</em> &middot; <em>Nature Scientific Reports</em> &middot; <em>Journal of Computational Science</em> &middot; <em>The Journal of Supercomputing</em> &middot; <em>Optimization and Engineering</em> &middot; <em>Optics Letters</em> &middot; <em>Machine Learning and Knowledge Extraction</em> &middot; <em>Discover Applied Sciences</em> &middot; <em>Sensors</em> &middot; <em>Complexities</em>.
+            <strong class="text-dark">Program Committees:</strong> AAMAS 2027 &middot; ECAI 2027 &middot; RCIS 2026 &middot; RJCIA 2026 (PC &amp; Best Paper Award Jury) &middot; WISE 2026.
+          </p>
+          <p class="small text-secondary mb-2">
+            <strong class="text-dark">Journals (14 venues · 60+ verified reviews total):</strong> <em>Structural and Multidisciplinary Optimization</em> &middot; <em>Journal of Global Optimization</em> &middot; <em>INFORMS Journal on Computing</em> &middot; <em>Computational Optimization and Applications</em> &middot; <em>Neurocomputing</em> &middot; <em>Nature Scientific Reports</em> &middot; <em>Journal of Computational Science</em> &middot; <em>The Journal of Supercomputing</em> &middot; <em>Optimization and Engineering</em> &middot; <em>Optics Letters</em> &middot; <em>Machine Learning and Knowledge Extraction</em> &middot; <em>Discover Applied Sciences</em> &middot; <em>Sensors</em> &middot; <em>Complexities</em>.
           </p>
           <p class="small text-secondary mb-0">
-            <strong class="text-dark">Conferences &amp; Workshops:</strong> AAMAS &middot; ECAI &middot; RCIS &middot; PRIMA &middot; PAAMS &middot; WISE &middot; MABS &middot; GAMA Days &middot; RJCIA &middot; JFSMA.
+            <strong class="text-dark">Conferences &amp; Workshops (10 venues):</strong> AAMAS &middot; ECAI &middot; RCIS &middot; PRIMA &middot; PAAMS &middot; WISE &middot; MABS &middot; GAMA Days &middot; RJCIA &middot; JFSMA.
           </p>
         </div>
       </div>
