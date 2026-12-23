@@ -151,7 +151,7 @@ description: "Ph.D. supervision, doctoral and postdoctoral mentoring, alumni, an
       </div>
 
       <p class="small text-justify text-secondary mb-4">
-        My research is built on a diverse international network of collaborators across <strong>Europe, North/South America, and Asia</strong>. This interdisciplinary network connects academic research with industrial applications.
+        My research is built on a diverse international network of collaborators across <strong>Europe, Africa, North/South America, and Asia-Pacific</strong>. This interdisciplinary network connects academic research with industrial and socio-environmental applications.
       </p>
       
 
@@ -164,6 +164,10 @@ description: "Ph.D. supervision, doctoral and postdoctoral mentoring, alumni, an
         <div class="d-flex flex-column flex-md-row py-2 border-bottom">
           <div class="font-weight-bold text-primary mr-md-4 mb-1 mb-md-0 flex-shrink-0" style="width: 140px;">Europe</div>
           <div class="text-secondary">University of Exeter (UK) &middot; TU Delft (Netherlands) &middot; DLR – German Aerospace Center (Germany)</div>
+        </div>
+        <div class="d-flex flex-column flex-md-row py-2 border-bottom">
+          <div class="font-weight-bold text-primary mr-md-4 mb-1 mb-md-0 flex-shrink-0" style="width: 140px;">Africa</div>
+          <div class="text-secondary">Université Cheikh Anta Diop – UCAD (Senegal) &middot; Université de Yaoundé I (Cameroon) &middot; Université Cadi Ayyad (Morocco)</div>
         </div>
         <div class="d-flex flex-column flex-md-row py-2 border-bottom">
           <div class="font-weight-bold text-primary mr-md-4 mb-1 mb-md-0 flex-shrink-0" style="width: 140px;">North America</div>
