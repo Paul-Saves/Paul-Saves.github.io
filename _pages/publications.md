@@ -165,7 +165,7 @@ description: "Journal articles, international conference proceedings, preprints,
 </h3>
 
   <div class="ieee-citation mb-4 pb-3 border-bottom">
-    <span class="font-weight-bold">[J5]</span> J. Levy, P. Saves, M. Garouani, N. Verstaevel, B. Gaudou, and V. Talon, "Explainability-Guided Diversity for Unsupervised Anomaly Detection Ensembles," <em>Array</em>, art. 101592, 2026.  <a href="https://doi.org/10.1016/j.array.2026.101592" target="_blank" class="badge badge-light border ml-2">DOI</a>  <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1</span>
+    <span class="font-weight-bold">[J5]</span> J. Levy, P. Saves, M. Garouani, N. Verstaevel, B. Gaudou, and V. Talon, "Explainability-Guided Diversity for Unsupervised Anomaly Detection Ensembles," <em>Array</em>, art. 101592, 2026. <a href="https://doi.org/10.1016/j.array.2026.101592" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/jordanlv/XAI-Diversity-for-UAD" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1</span>
   </div>
 
   <div class="ieee-citation mb-4 pb-3 border-bottom">
