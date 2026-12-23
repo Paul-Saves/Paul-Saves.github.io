@@ -229,7 +229,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
         </div>
         <div class="col-md-6 mb-4">
           <h3 class="h6 font-weight-bold mb-3 text-uppercase text-muted">Peer Reviewing</h3>
-          <p class="small text-secondary mb-2">Active reviewing activity (50+ verified reviews) for international journals and conferences, including:</p>
+          <p class="small text-secondary mb-2">Active reviewing activity (60+ verified reviews) for international journals and conferences, including:</p>
           <div class="d-flex flex-wrap small">
             <span class="badge badge-light border mr-1 mb-1 shadow-sm">Nature Scientific Reports (5)</span>
             <span class="badge badge-light border mr-1 mb-1 shadow-sm">Comp. Opt. and Applications (4)</span>
