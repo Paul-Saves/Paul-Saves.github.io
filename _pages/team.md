@@ -175,7 +175,7 @@ description: "Ph.D. supervision, doctoral and postdoctoral mentoring, alumni, an
         </div>
         <div class="d-flex flex-column flex-md-row py-2 border-bottom">
           <div class="font-weight-bold text-primary mr-md-4 mb-1 mb-md-0 flex-shrink-0" style="width: 140px;">Asia-Pacific</div>
-          <div class="text-secondary">VinUni / LMI ACROSS (Vietnam) &middot; Institut Teknologi Bandung (Indonesia) &middot; HKUST (Hong Kong) &middot; Tohoku University (Japan)</div>
+          <div class="text-secondary">VinUni &amp; LMI ACROSS (Vietnam) &middot; Institut Teknologi Bandung (Indonesia) &middot; HKUST (Hong Kong) &middot; Tohoku University (Japan)</div>
         </div>
 
         <details class="pt-3">

@@ -166,7 +166,7 @@ description: "Open-source scientific software developed by Dr. Paul Saves: SMT 2
         </p>
         
         <p class="small text-justify text-secondary mb-4">
-          My work primarily focuses on the development of exploration and optimization tools integrated into the platform, as well as contributing as a regular developer to specific GAML models applied to agro-ecology.
+          My work primarily focuses on developing Python interfaces for surrogate modeling, sensitivity analysis, and multi-agent reinforcement learning, alongside exploration tools and agro-ecological GAML models — including annual <strong>GAMA coding camps in Vietnam</strong> (Hanoi &amp; Ninh Bình, 2025, 2026, and 2027).
         </p>
 
         <div class="mt-3 border-top pt-3">

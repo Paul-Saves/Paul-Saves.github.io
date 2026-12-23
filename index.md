@@ -98,6 +98,12 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
         <div class="news-timeline mb-4">
           <div class="news-item pl-4 mb-3 border-left border-primary" style="position: relative;">
             <div class="news-dot bg-primary" style="position: absolute; left: -5px; top: 8px; width: 10px; height: 10px; border-radius: 50%;"></div>
+            <span class="text-primary small font-weight-bold">2025–2027 (Annual, 1–2 mo./yr) · Vietnam &amp; ASEAN</span>
+            <p class="small text-secondary mb-0"><strong class="text-dark">Visiting Researcher &amp; GAMA Developer</strong> — Annual research missions and <em>GAMA coding camps</em> with <strong>LMI ACROSS</strong> &amp; <strong>VinUni</strong> (Hanoi / Ninh Bình) on Python–GAMA surrogate modeling, sensitivity analysis, and multi-agent reinforcement learning.</p>
+          </div>
+
+          <div class="news-item pl-4 mb-3 border-left border-primary" style="position: relative;">
+            <div class="news-dot bg-primary" style="position: absolute; left: -5px; top: 8px; width: 10px; height: 10px; border-radius: 50%;"></div>
             <span class="text-primary small font-weight-bold">Oct.–Nov. 2026 · University of Exeter (UK)</span>
             <p class="small text-secondary mb-0"><strong class="text-dark">Visiting Principal Investigator</strong> — <em>British Council Springboard</em> (<a href="{{ '/research/' | relative_url }}#projects" class="text-primary">SubstiMobili</a>). Ecosystem modeling and frugal statistical emulators for climate risk quantification.</p>
           </div>
