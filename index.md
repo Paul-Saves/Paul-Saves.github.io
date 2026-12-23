@@ -123,7 +123,7 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
           <div class="news-item pl-4 mb-0 border-left" style="position: relative;">
             <div class="news-dot bg-light border" style="position: absolute; left: -5px; top: 8px; width: 10px; height: 10px; border-radius: 50%;"></div>
             <span class="text-muted small font-weight-bold">2019 (3 months) · Russian Academy of Sciences, Novosibirsk (Russia)</span>
-            <p class="small text-secondary mb-0"><strong class="text-dark">Visiting Research Intern</strong> — <em>Institute of Informatics Systems (Akademgorodok)</em>. Orthogonal transformations for signal and image restoration.</p>
+            <p class="small text-secondary mb-0"><strong class="text-dark">Research Intern</strong> — <em>Institute of Informatics Systems (Akademgorodok)</em>. Orthogonal transformations for signal and image restoration.</p>
           </div>
         </div>
 
