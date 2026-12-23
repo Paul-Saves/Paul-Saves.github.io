@@ -241,6 +241,9 @@ description: "Journal articles, international conference proceedings, preprints,
       <span class="text-muted font-weight-bold mr-2">2026:</span> <strong>Chaire Abertis – École nationale des Ponts et Chaussées</strong>, Paris, France. (Remise du prix Abertis de la recherche pour la Mobilité Durable).
     </li>
     <li class="mb-3">
+      <span class="text-muted font-weight-bold mr-2">2026:</span> <strong>Third Derivative-Free Optimization Symposium (DFOS 2026)</strong>, Montréal, Canada. "Black-box Active Learning for Discovering New Explanations in Complex System Exploration." <a href="https://hal.science/hal-05709862" target="_blank" class="badge badge-light border ml-2">HAL</a>
+    </li>
+    <li class="mb-3">
       <span class="text-muted font-weight-bold mr-2">2025:</span> <strong>Assises nationales des données de la recherche (ANDOR 2025)</strong>, ENS Paris-Saclay, France. (Remise du prix Science Ouverte de la thèse).
     </li>
     <li class="mb-3">
