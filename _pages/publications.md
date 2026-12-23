@@ -177,7 +177,7 @@ description: "Journal articles, international conference proceedings, preprints,
   </div>
 
 <div class="ieee-citation mb-4 pb-3 border-bottom">
-    <span class="font-weight-bold">[J8]</span> J. H. Bussemaker, P. Saves, N. Bartoli, T. Lefebvre, and R. Lafage, "System Architecture Optimization Strategies: Dealing with Expensive Hierarchical Problems," <em>Journal of Global Optimization</em>, vol. 91, no. 4, pp. 851–895, 2025. <a href="https://doi.org/10.1007/s10898-024-01443-8" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">Maths Q1</span> 
+    <span class="font-weight-bold">[J8]</span> J. H. Bussemaker, P. Saves, N. Bartoli, T. Lefebvre, and R. Lafage, "System Architecture Optimization Strategies: Dealing with Expensive Hierarchical Problems," <em>Journal of Global Optimization</em>, vol. 91, no. 4, pp. 851–895, 2025. <a href="https://doi.org/10.1007/s10898-024-01443-8" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/jbussemaker/ArchitectureOptimizationExperiments" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">Maths Q1</span> 
   </div>
 
 <h3 class="h6 text-muted mt-4 mb-2 font-weight-bold border-left pl-2">
@@ -185,7 +185,7 @@ description: "Journal articles, international conference proceedings, preprints,
 </h3>
 
   <div class="ieee-citation mb-4 pb-3 border-bottom">
-    <span class="font-weight-bold">[J9]</span> E. Hallé-Hannan, C. Audet, Y. Diouane, S. Le Digabel, and P. Saves, "A distance for mixed-variable and hierarchical domains with meta variables," <em>Neurocomputing</em>, vol. 653, art. 131208, 2025. <a href="https://doi.org/10.1016/j.neucom.2025.131208" target="_blank" class="badge badge-light border ml-2">DOI</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1</span> 
+    <span class="font-weight-bold">[J9]</span> E. Hallé-Hannan, C. Audet, Y. Diouane, S. Le Digabel, and P. Saves, "A distance for mixed-variable and hierarchical domains with meta variables," <em>Neurocomputing</em>, vol. 653, art. 131208, 2025. <a href="https://doi.org/10.1016/j.neucom.2025.131208" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/bbopt/graph_distance" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a> <span class="badge ml-2 text-white" style="background-color: #d63384;">CS Q1</span> 
   </div>
 
 <div class="ieee-citation mb-4 pb-3 border-bottom">
@@ -275,7 +275,7 @@ description: "Journal articles, international conference proceedings, preprints,
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C18]</span> J. H. Bussemaker, P. Saves, N. Bartoli, T. Lefebvre, and B. Nagel, "Surrogate-Based Optimization of System Architectures Subject to Hidden Constraints," in <em>Proc. AIAA Aviation 2024 Forum</em>, Las Vegas, USA, 2024. <strong> - Best Student Paper Award -</strong> <a href="https://doi.org/10.2514/6.2024-4401" target="_blank" class="badge badge-light border ml-2">DOI</a>
+    <span class="font-weight-bold">[C18]</span> J. H. Bussemaker, P. Saves, N. Bartoli, T. Lefebvre, and B. Nagel, "Surrogate-Based Optimization of System Architectures Subject to Hidden Constraints," in <em>Proc. AIAA Aviation 2024 Forum</em>, Las Vegas, USA, 2024. <strong> - Best Student Paper Award -</strong> <a href="https://doi.org/10.2514/6.2024-4401" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/jbussemaker/ArchitectureOptimizationExperiments/tree/hidden-constraints" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a>
   </div>
 
 <h3 class="h6 text-muted mt-4 mb-2 font-weight-bold border-left pl-2">
