@@ -5,7 +5,7 @@ title: Blog
 description: "Short, accessible articles by Dr. Paul Saves on mathematics, epistemology, open science, and complex systems."
 ---
 
-{% assign sections = "Mathematics|Epistemology and Open Science" | split: "|" %}
+{% assign sections = "Mathematics|Complex Systems|Epistemology and Open Science" | split: "|" %}
 <p class="mb-4">
 {% for section in sections %}  <a href="#{{ section | slugify }}" class="btn btn-sm btn-outline-secondary mr-2 mb-2">{{ section }}</a>
 {% endfor %}</p>
