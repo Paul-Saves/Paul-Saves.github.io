@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Do Learning Agents Follow the Rules We Write?"
+title: "Simulated Fisheries: Do Learning Agents Follow the Rules We Write?"
 author: Paul Saves
 section: Complex Systems
 date: 2026-12-24 15:00:00 +0100
