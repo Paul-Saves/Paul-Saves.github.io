@@ -34,7 +34,7 @@ description: "Open-source scientific software developed by Dr. Paul Saves: SMT 2
           SMT is a Python toolbox for surrogate modeling, Bayesian optimization, and design-space exploration, developed for researchers and engineers. The framework has been applied to diverse high-stakes engineering problems including rocket engine injectors, aircraft fuel consumption modeling, high-order finite element methods, solar energy planning, and wind turbine design.
         </p>
         <p class="small text-secondary mb-3">
-          <strong>Interoperability:</strong> Includes a <code>Scikit-learn</code> interface bridging SMT surrogate models with the broader Python <code>sklearn</code> machine learning ecosystem.
+          <strong>Interoperability:</strong> Includes a <code>scikit-learn</code> interface bridging SMT surrogate models with the broader Python <code>sklearn</code> machine learning ecosystem.
         </p>
 
         <div class="mt-2 border-top pt-3">
