@@ -31,9 +31,28 @@ At its four corners, the variables are perfectly correlated or anti-correlated. 
 
 For three variables, the elliptope fills about 62% of the cube. For four, about 18%. For five, about 2%, and for six, less than 0.1%. Pick correlations at random for a larger problem and you will almost certainly get an invalid matrix.
 
+## Walking on a sphere
+
+How can you move around inside such a shape without ever stepping out? By using angles. This is the **hypersphere decomposition**.
+
+Represent each variable by a point on a sphere of radius 1, and let the correlation between two variables be the cosine of the angle between their points. Any choice of points gives a valid correlation matrix, and every valid matrix can be obtained this way.
+
+<figure class="text-center my-4">
+  <img src="{{ '/assets/img/correlation-hypersphere.webp' | relative_url }}" width="1200" height="770" class="img-fluid rounded border bg-white p-2" style="max-width: min(100%, 620px); height: auto;" alt="Three points t1, t2 and t3 on a unit sphere, joined to its center. Angles phi 21 and phi 31 separate t1 from t2 and t3, and phi 32 is the angle between the two planes they define. A straight chord joins t2 and t3.">
+  <figcaption class="small text-secondary mt-2">Three variables as three points on a sphere, described by three angles. Figure from the paper cited below.</figcaption>
+</figure>
+
+With three variables, two angles give two of the correlations directly: ρ₁₂ = cos φ₂₁ and ρ₁₃ = cos φ₃₁. The third angle, φ₃₂, sets the last one:
+
+<p class="text-center"><strong>ρ₂₃ = cos φ₂₁ · cos φ₃₁ + sin φ₂₁ · sin φ₃₁ · cos φ₃₂</strong></p>
+
+This is where the 0.62 at the start comes from. If two correlations equal 0.9, the third is 0.81 + 0.19 cos φ₃₂, which always lies between 0.62 and 1.
+
+So the rounded shape becomes a simple box: let each angle vary between 0 and π, and you stay inside the elliptope. An angle that reaches 0 or π takes you to its surface.
+
 ## Why I care about it
 
-Many engineering models mix numbers with choices: a length and a load, but also a material. To handle such choices, a Gaussian process can learn a correlation matrix between the options. With 12 materials, that is already 66 correlations to estimate.
+Many engineering models mix numbers with choices: a length and a load, but also a material. To handle such choices, a Gaussian process can learn a correlation matrix between the options. With 12 materials, that is already 66 correlations, or 66 angles, to estimate.
 
 One solution is to compress this matrix with Partial Least Squares (PLS), estimate a few parameters, then rebuild the full matrix. The catch is that the rebuilt matrix **can land outside the elliptope**, and the computation breaks down.
 
@@ -41,7 +60,7 @@ The repair I study is geometrically simple: move the matrix in a straight line t
 
 ## From correlation to distance
 
-Every valid correlation matrix can also be drawn as a set of points on a sphere, one per variable. The straight-line distance between two of them is √(2(1 − ρ)): zero for perfect correlation, and larger as the correlation decreases. This *chordal distance* turns a table of correlations into geometry. Another chordal metric is the subject of [a companion post]({% post_url 2026-12-24-a-triangle-inequality-in-one-line %}).
+Back to the sphere. The straight-line distance between two of its points, the orange chord in the figure, is √(2(1 − ρ)): zero for perfect correlation, and larger as the correlation decreases. This *chordal distance* turns a table of correlations into geometry. Another chordal metric is the subject of [a companion post]({% post_url 2026-12-24-a-triangle-inequality-in-one-line %}).
 
 ---
 
