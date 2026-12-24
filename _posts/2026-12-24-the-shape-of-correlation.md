@@ -38,8 +38,8 @@ How can you move around inside such a shape without ever stepping out? By using 
 Represent each variable by a point on a sphere of radius 1, and let the correlation between two variables be the cosine of the angle between their points. Any choice of points gives a valid correlation matrix, and every valid matrix can be obtained this way.
 
 <figure class="text-center my-4">
-  <img src="{{ '/assets/img/correlation-hypersphere.webp' | relative_url }}" width="1200" height="770" class="img-fluid rounded border bg-white p-2" style="max-width: min(100%, 620px); height: auto;" alt="Three points t1, t2 and t3 on a unit sphere, joined to its center. Angles phi 21 and phi 31 separate t1 from t2 and t3, and phi 32 is the angle between the two planes they define. A straight chord joins t2 and t3.">
-  <figcaption class="small text-secondary mt-2">Three variables as three points on a sphere, described by three angles. Figure from the paper cited below.</figcaption>
+  <img src="{{ '/assets/img/correlation-hypersphere.webp' | relative_url }}" width="1182" height="875" class="img-fluid rounded border bg-white p-2" style="max-width: min(100%, 620px); height: auto;" alt="Three points t1, t2 and t3 on a unit sphere, joined to its center. Angles phi 21 and phi 31 separate t1 from t2 and t3, and phi 32 is the angle between the two planes they define. A straight chord joins t2 and t3.">
+  <figcaption class="small text-secondary mt-2">Three variables as three points on a sphere, described by three angles. Figure adapted from the paper cited below.</figcaption>
 </figure>
 
 With three variables, two angles give two of the correlations directly: ρ₁₂ = cos φ₂₁ and ρ₁₃ = cos φ₃₁. The third angle, φ₃₂, sets the last one:
