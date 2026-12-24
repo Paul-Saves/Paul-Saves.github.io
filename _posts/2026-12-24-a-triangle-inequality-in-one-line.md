@@ -5,6 +5,8 @@ author: Paul Saves
 section: Mathematics
 date: 2026-12-24 11:00:00 +0100
 description: "The triangle inequality for the chordal metric looks painful to prove, until you see the right angle. A short proof, formalized in Lean 4."
+next_post: the-shape-of-correlation
+next_why: "From one distance between two numbers to the geometry of all correlation matrices."
 ---
 
 Here is a way to measure the distance between two real numbers:

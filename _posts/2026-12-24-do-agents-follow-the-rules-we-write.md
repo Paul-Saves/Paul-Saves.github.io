@@ -5,6 +5,8 @@ author: Paul Saves
 section: Complex Systems
 date: 2026-12-24 15:00:00 +0100
 description: "Six simulated fishing boats learn to respect their quotas almost perfectly, and the fishery can still collapse. What this says about writing rules for learning agents."
+next_post: when-waste-finds-a-buyer
+next_why: "Learning agents again, this time trading waste on a market."
 ---
 
 Six fishing boats share one fishery. Each is a software agent that learns, by trial and error, when and where to fish. Left alone, they empty the sea. So we write rules. Do they work?

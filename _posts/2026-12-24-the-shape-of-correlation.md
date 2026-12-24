@@ -5,6 +5,8 @@ author: Paul Saves
 section: Mathematics
 date: 2026-12-24 10:00:00 +0100
 description: "You cannot choose correlations freely. The valid ones form a beautiful rounded tetrahedron called the elliptope, and staying inside it matters for machine learning."
+next_post: a-triangle-inequality-in-one-line
+next_why: "Another distance that hides an angle, with a short proof."
 ---
 
 Suppose A and B have a correlation of 0.9, and B and C also have a correlation of 0.9. What can the correlation between A and C be?

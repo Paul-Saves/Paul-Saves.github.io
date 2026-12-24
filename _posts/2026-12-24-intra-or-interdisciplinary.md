@@ -5,6 +5,8 @@ author: Paul Saves
 section: Epistemology and Open Science
 date: 2026-12-24 13:00:00 +0100
 description: "A short state of the art: how intradisciplinary and interdisciplinary research are defined, where scholars agree, and what remains open."
+next_post: multi-pluri-or-interdisciplinarity
+next_why: "After the literature, my own proposal for complex systems."
 ---
 
 **Intradisciplinary** research stays within one discipline. **Interdisciplinary** research integrates several. Here is what the literature agrees on, and what it does not.

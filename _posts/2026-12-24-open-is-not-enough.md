@@ -5,6 +5,8 @@ author: Paul Saves
 section: Epistemology and Open Science
 date: 2026-12-24 12:00:00 +0100
 description: "What epidemiology, economics, physics, ecology, computer science and applied mathematics have in common when they share data and code, and why open does not mean reusable."
+next_post: intra-or-interdisciplinary
+next_why: "Six disciplines around a table: what does working across disciplines mean?"
 ---
 
 Put a dataset online, add a link to the paper, and the job is done. Or is it?

@@ -5,6 +5,8 @@ author: Paul Saves
 section: Complex Systems
 date: 2026-12-24 15:30:00 +0100
 description: "One firm's waste can be another firm's raw material, but such exchanges rarely appear on their own. A simulated market with learning sellers shows what helps them emerge."
+next_post: do-agents-follow-the-rules-we-write
+next_why: "Learning agents again, this time sharing a fishery under rules."
 ---
 
 One factory's waste can be another factory's raw material. This is *industrial symbiosis*, a building block of the circular economy. Yet it rarely emerges on its own. Why?
