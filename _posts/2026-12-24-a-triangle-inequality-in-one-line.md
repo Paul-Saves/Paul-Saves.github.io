@@ -63,6 +63,14 @@ The first `rw` moves to angles, `h` splits the angle in two, and the last line a
 
 The inequality is small, but a kernel rests on it. When a method relies on a mathematical property, it is worth having that property checked rather than assumed.
 
+## Distances for more complicated objects
+
+Real numbers are the easy case. How far apart are two designs that do not even have the same variables, such as two neural networks with different numbers of layers?
+
+This is the question we study in a paper led by Edward Hallé-Hannan, with Charles Audet, Youssef Diouane, Sébastien Le Digabel and me. It introduces a distance for domains that mix continuous, integer and categorical variables, where some variables decide whether others exist at all. There too, the triangle inequality is a key step of the proof.
+
+E. Hallé-Hannan, C. Audet, Y. Diouane, S. Le Digabel, and P. Saves, "A distance for mixed-variable and hierarchical domains with meta variables," *Neurocomputing*, vol. 653, art. 131208, 2025. [DOI](https://doi.org/10.1016/j.neucom.2025.131208) · [arXiv](https://arxiv.org/abs/2405.13073) · [Code](https://github.com/bbopt/graph_distance)
+
 ---
 
 **Going further:** the self-contained [note on ResearchGate (in French)](https://www.researchgate.net/publication/417946636_Inegalite_Triangulaire_pour_la_Metrique_Cordale) and my [Ph.D. thesis](https://hal.science/tel-04439128) (Appendix C). For distances built from correlations, see [The Shape of Correlation]({% post_url 2026-12-24-the-shape-of-correlation %}).
