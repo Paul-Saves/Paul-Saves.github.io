@@ -146,10 +146,10 @@ description: "Office locations (IRD Aubervilliers, Sorbonne Université Paris, C
     </div>
     <div class="col-md-4 mb-3">
       <div class="card border-0 bg-light shadow-sm h-100">
-        <img src="{{ '/assets/img/press-2024-isae-award.jpg' | relative_url }}" class="card-img-top" alt="Dr. Paul Saves — Fondation ISAE-SUPAERO PhD Thesis Award (2024)" style="height: 220px; width: 100%; object-fit: cover; object-position: center 20%;">
+        <img src="{{ '/assets/img/press-2019-portrait.jpg' | relative_url }}" class="card-img-top" alt="Dr. Paul Saves — Portrait (2019)" style="height: 220px; width: 100%; object-fit: cover; object-position: center 20%;">
         <div class="card-body py-2 px-3 d-flex flex-column justify-content-between">
-          <p class="small font-weight-bold text-dark mb-2">ISAE-SUPAERO Thesis Award (2024)</p>
-          <a href="{{ '/assets/img/54255444082_4f15c4ba64_o.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" download class="btn btn-sm btn-outline-primary"><i class="fas fa-download mr-1"></i> Download HD</a>
+          <p class="small font-weight-bold text-dark mb-2">Portrait (2019)</p>
+          <a href="{{ '/assets/img/saves_2019_qc.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" download class="btn btn-sm btn-outline-primary"><i class="fas fa-download mr-1"></i> Download HD</a>
         </div>
       </div>
     </div>
