@@ -110,7 +110,7 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
           <span class="badge badge-light border font-weight-normal">Feb. 2025 - Oct. 2026</span>
         </div>
         <div class="small text-muted mb-2">IRIT (CNRS) / Univ. Toulouse Capitole, France</div>
-        <p class="small text-justify text-secondary">Postdoctoral research on <strong>agent-based simulations surrogate modeling</strong> (ANR MIMICO).</p>
+        <p class="small text-justify text-secondary">Postdoctoral research on <strong>agent-based simulation and surrogate modeling</strong> within the ANR MIMICO project.</p>
       </div>
 
       <div class="exp-item mb-0">
