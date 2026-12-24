@@ -128,7 +128,7 @@ description: "Office locations (IRD Aubervilliers, Sorbonne Université Paris, C
   <div class="row">
     <div class="col-md-4 mb-3">
       <div class="card border-0 bg-light shadow-sm h-100">
-        <img src="{{ '/assets/img/press-2026-ambassade.jpg' | relative_url }}" class="card-img-top" alt="Dr. Paul Saves — Formal portrait (2026)" style="height: 220px; width: 100%; object-fit: cover; object-position: center 20%;">
+        <img src="{{ '/assets/img/press-2026-ambassade.jpg' | relative_url }}" class="card-img-top" alt="Dr. Paul Saves — Formal portrait (2026)" style="aspect-ratio: 9 / 8; width: 100%; object-fit: cover; object-position: center 20%;">
         <div class="card-body py-2 px-3 d-flex flex-column justify-content-between">
           <p class="small font-weight-bold text-dark mb-2">Formal Portrait (2026)</p>
           <a href="{{ '/assets/img/saves_2026_ambassade.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" download class="btn btn-sm btn-outline-primary"><i class="fas fa-download mr-1"></i> Download HD</a>
@@ -137,7 +137,7 @@ description: "Office locations (IRD Aubervilliers, Sorbonne Université Paris, C
     </div>
     <div class="col-md-4 mb-3">
       <div class="card border-0 bg-light shadow-sm h-100">
-        <img src="{{ '/assets/img/press-2025-andor.jpg' | relative_url }}" class="card-img-top" alt="Dr. Paul Saves — ANDOR 2025 stage portrait" style="height: 220px; width: 100%; object-fit: cover; object-position: center 15%;">
+        <img src="{{ '/assets/img/press-2025-andor.jpg' | relative_url }}" class="card-img-top" alt="Dr. Paul Saves — ANDOR 2025 stage portrait" style="aspect-ratio: 9 / 8; width: 100%; object-fit: cover; object-position: center 15%;">
         <div class="card-body py-2 px-3 d-flex flex-column justify-content-between">
           <p class="small font-weight-bold text-dark mb-2">Stage Portrait — ANDOR (2025)</p>
           <a href="{{ '/assets/img/saves_2025_andor.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" download class="btn btn-sm btn-outline-primary"><i class="fas fa-download mr-1"></i> Download HD</a>
@@ -146,7 +146,7 @@ description: "Office locations (IRD Aubervilliers, Sorbonne Université Paris, C
     </div>
     <div class="col-md-4 mb-3">
       <div class="card border-0 bg-light shadow-sm h-100">
-        <img src="{{ '/assets/img/press-2020-portrait.jpg' | relative_url }}" class="card-img-top" alt="Dr. Paul Saves — Official ID photo (2020)" style="height: 220px; width: 100%; object-fit: cover; object-position: center 20%;">
+        <img src="{{ '/assets/img/press-2020-portrait.jpg' | relative_url }}" class="card-img-top" alt="Dr. Paul Saves — Official ID photo (2020)" style="aspect-ratio: 9 / 8; width: 100%; object-fit: cover; object-position: center 20%;">
         <div class="card-body py-2 px-3 d-flex flex-column justify-content-between">
           <p class="small font-weight-bold text-dark mb-2">Official ID Photo (2020)</p>
           <a href="{{ '/assets/img/saves_2020_portrait.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" download class="btn btn-sm btn-outline-primary"><i class="fas fa-download mr-1"></i> Download HD</a>
