@@ -23,7 +23,7 @@ description: "Teaching philosophy and core courses in machine learning, artifici
 <section id="courses" class="mb-5">
   <h2 class="h5 font-weight-bold mb-4 text-primary text-uppercase"><i class="fas fa-book mr-2"></i> Core Curriculum</h2>
   
-  <h3 class="h6 font-weight-bold mb-3 text-muted text-uppercase small">Université Toulouse Capitole (MIAGE & CS)</h3>
+  <h3 class="h6 font-weight-bold mb-3 text-muted text-uppercase small">Université Toulouse Capitole (MIAGE & CS) &middot; since 2024</h3>
   <div class="table-responsive mb-5">
     <table class="table table-hover table-sm small shadow-sm border">
       <thead class="bg-light">
@@ -43,7 +43,7 @@ description: "Teaching philosophy and core courses in machine learning, artifici
     </table>
   </div>
 
-  <h3 class="h6 font-weight-bold mb-3 text-muted text-uppercase small">ISAE-SUPAERO (Engineering)</h3>
+  <h3 class="h6 font-weight-bold mb-3 text-muted text-uppercase small">ISAE-SUPAERO (Engineering) &middot; since 2020</h3>
   <div class="table-responsive mb-4">
     <table class="table table-hover table-sm small shadow-sm border">
       <thead class="bg-light">

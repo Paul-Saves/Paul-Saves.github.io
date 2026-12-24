@@ -8,17 +8,46 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
   <div class="col-12">
     <section id="biography" class="mb-5">
       <h1 class="h3 font-weight-bold border-bottom pb-2 mb-4 text-uppercase" style="letter-spacing: 1px;">Professional Biography</h1>
-      <p class="text-justify">
-  I am a <strong>Tenured Research Scientist (Chargé de Recherche)</strong> at the <strong>French National Research Institute for Sustainable Development (IRD)</strong>, affiliated with <strong>UMI 209 UMMISCO</strong> (Sorbonne Université, Paris), and an <strong>Associate Researcher</strong> at <strong>CNRS / IRIT (Université Toulouse Capitole)</strong> and the <strong>International Joint Laboratory ACROSS (Thuy Loi University, Hanoi)</strong>. My research focuses on <strong>frugal and explainable AI for complex systems</strong>, bridging surrogate modeling, active learning, Bayesian optimization, agent-based simulation, and interpretable machine learning to support decision-making under uncertainty in sustainability and engineering applications.
+      <p>
+  I am a <strong>Tenured Research Scientist (Chargé de Recherche)</strong> at the <strong>French National Research Institute for Sustainable Development (IRD)</strong>, in the <strong>UMMISCO</strong> unit (Sorbonne Université, Paris), and an Associate Researcher at <strong>IRIT</strong> (Toulouse) and <strong>LMI ACROSS</strong> (Hanoi).
 </p>
-<p class="text-justify">
-  I serve as Principal Investigator on international collaborations exploring climate resilience in the Global South and am the lead developer of the open-source <strong>Surrogate Modeling Toolbox (SMT 2.0)</strong>, alongside <strong>smt-explainability</strong>, <strong>smt-design-space-ext</strong>, and <strong>smt-optim</strong>. My work has been recognized with ten scientific awards and distinctions, including the <strong>Grand Prix de Science « Pierre de Fermat »</strong> (Académie du Languedoc, 2026) and the <strong>French Ministry of Research Open Science PhD Award</strong> (2025).
+<p>
+  I develop <strong>frugal and explainable AI for complex systems</strong>, to support decisions on climate, territories and engineering. I lead the open-source <strong>Surrogate Modeling Toolbox (SMT 2.0)</strong> and received the <strong>Grand Prix de Science « Pierre de Fermat »</strong> (2026) and the <strong>French Open Science PhD Award</strong> (2025).
 </p>
       
-      <div class="mt-4 mb-5">
+      <div class="mt-4 mb-4">
         <a href="{{ '/assets/docs/CV_Paul_Saves.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm shadow-sm mr-2 mb-2"><i class="fas fa-file-pdf mr-2"></i> Download CV (PDF)</a>
         <a href="https://linkedin.com/in/{{ site.linkedin_username }}" target="_blank" class="btn btn-outline-secondary btn-sm shadow-sm mr-2 mb-2"><i class="fab fa-linkedin mr-2"></i> LinkedIn Profile</a>
         <a href="https://lopinion.com/articles/portraits/36553_portrait-mathematicien-informaticien-paul-saves-plus-jeune-toulousain-decrocher-grand-prix-scientifique-pierre-de-fermat" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm shadow-sm mb-2"><i class="fas fa-newspaper mr-2"></i> Press Portrait (2026)</a>
+      </div>
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <a href="{{ '/2026/12/24/when-waste-finds-a-buyer/' | relative_url }}" class="card h-100 shadow-sm text-decoration-none text-reset">
+            <img src="{{ '/assets/img/home-territories.webp' | relative_url }}" alt="Simulated exchanges between firms on a map of the Toulouse area" class="card-img-top" width="600" height="400" style="height: auto;">
+            <div class="card-body p-3">
+              <h2 class="h6 font-weight-bold text-primary mb-1">Territories</h2>
+              <p class="small text-secondary mb-0">Simulating a circular economy. Image: M. Mastio.</p>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-4 mb-3">
+          <a href="{{ '/research/' | relative_url }}" class="card h-100 shadow-sm text-decoration-none text-reset">
+            <img src="{{ '/assets/img/home-explainable-ai.webp' | relative_url }}" alt="Workflow from a phenomenon to simulation, surrogate model, explanation and insight" class="card-img-top" width="600" height="400" style="height: auto;">
+            <div class="card-body p-3">
+              <h2 class="h6 font-weight-bold text-primary mb-1">Explainable AI</h2>
+              <p class="small text-secondary mb-0">From costly simulations to clear insights.</p>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-4 mb-3">
+          <a href="{{ '/2026/12/24/the-shape-of-correlation/' | relative_url }}" class="card h-100 shadow-sm text-decoration-none text-reset">
+            <img src="{{ '/assets/img/home-geometry.webp' | relative_url }}" alt="The set of valid three-variable correlation matrices, a rounded tetrahedron" class="card-img-top" width="600" height="400" style="height: auto;">
+            <div class="card-body p-3">
+              <h2 class="h6 font-weight-bold text-primary mb-1">Mathematics</h2>
+              <p class="small text-secondary mb-0">The shape of correlation.</p>
+            </div>
+          </a>
+        </div>
       </div>
     </section>
 

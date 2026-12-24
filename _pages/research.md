@@ -84,7 +84,10 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
 
       <div class="card border-0 bg-light shadow-sm mb-4">
         <div class="card-body">
-          <h3 class="h6 font-weight-bold mb-1">ANR MIMICO (2025 - 2026). Grant Number ANR-24-CE23-0380</h3>
+          <div class="d-flex justify-content-between align-items-start mb-1">
+            <h3 class="h6 font-weight-bold mb-0 mr-2">ANR MIMICO (2025 - 2026). Grant Number ANR-24-CE23-0380</h3>
+            <span class="badge badge-secondary">Contributor</span>
+          </div>
           <p class="small text-muted mb-2"><strong>Hybrid Modeling for Agent-Based Systems</strong>. Combining ABM with simplified surrogate representations to evaluate urban mobility policies and dense crowd dynamics. These works were recognized by two Best Paper Awards for contributions to XAI and Surrogate Modeling.</p>
           <a href="https://anr.fr/Projet-ANR-24-CE23-0380" target="_blank" rel="noopener noreferrer" class="small text-primary">Project Page (ANR) <i class="fas fa-external-link-alt ml-1"></i></a>
         </div>
@@ -92,7 +95,10 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
 
       <div class="card border-0 bg-light shadow-sm mb-4">
         <div class="card-body">
-          <h3 class="h6 font-weight-bold mb-1">Sustainable Mobility Optimization. EU Commission, Horizon Europe COLOSSUS (ID 101097120) and Horizon 2020 AGILE 4.0 (ID 815122) projects.</h3>
+          <div class="d-flex justify-content-between align-items-start mb-1">
+            <h3 class="h6 font-weight-bold mb-0 mr-2">Sustainable Mobility Optimization. EU Commission, Horizon Europe COLOSSUS (ID 101097120) and Horizon 2020 AGILE 4.0 (ID 815122) projects.</h3>
+            <span class="badge badge-secondary">Contributor</span>
+          </div>
           <p class="small text-muted mb-2">Applying Bayesian optimization to the eco-design of complex transport systems. These works were recognized by two AIAA Best Paper Awards for methodological contributions to green aviation.</p>
           <div class="d-flex flex-wrap small">
             <a href="https://cordis.europa.eu/project/id/101097120" target="_blank" rel="noopener noreferrer" class="text-primary mr-3">COLOSSUS (CORDIS) <i class="fas fa-external-link-alt ml-1"></i></a>
@@ -148,7 +154,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
           <h3 class="h6 font-weight-bold mb-3 text-uppercase text-muted">PI &amp; Mobility Grants</h3>
           <ul class="list-unstyled text-secondary mb-0">
             <li class="mb-2"><i class="fas fa-user-tie text-primary mr-2"></i> <strong>DYN-UQ 2027 Workshop Grant (Co-PI, 2026–2027)</strong> — Funded by Institut DataIA (Univ. Paris-Saclay / Inria) &amp; ONERA (RT-UQ CNRS, Sorbonne Université &amp; SCAI).</li>
-            <li class="mb-2"><i class="fas fa-user-tie text-primary mr-2"></i> <strong>British Council Springboard (PI, 2026)</strong> — Co-PI with H. Mohammadi, Univ. of Exeter.</li>
+            <li class="mb-2"><i class="fas fa-user-tie text-primary mr-2"></i> <strong>British Council Springboard (PI, 2026)</strong> — with H. Mohammadi, Univ. of Exeter.</li>
             <li class="mb-2"><i class="fas fa-user-tie text-primary mr-2"></i> <strong>French Embassy Science &amp; Impact (PI, 2026)</strong> — 1-month mobility at ITB Bandung, Indonesia.</li>
             <li class="mb-2"><i class="fas fa-globe text-primary mr-2"></i> <strong>LabEx CIMI &amp; BQR Mobility (PI, 2026)</strong> — 1-month mobility at GERAD / Univ. of Montréal.</li>
             <li class="mb-0"><i class="fas fa-globe text-muted mr-2"></i> <strong>ISAE-SUPAERO &amp; ONERA Mobility (2022)</strong> — 4-month secondment at GERAD / Polytechnique Montréal.</li>
