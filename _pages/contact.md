@@ -146,9 +146,9 @@ description: "Office locations (IRD Aubervilliers, Sorbonne Université Paris, C
     </div>
     <div class="col-md-4 mb-3">
       <div class="card border-0 bg-light shadow-sm h-100">
-        <img src="{{ '/assets/img/press-2019-portrait.jpg' | relative_url }}" class="card-img-top" alt="Dr. Paul Saves — Portrait (2019)" style="height: 220px; width: 100%; object-fit: cover; object-position: center 20%;">
+        <img src="{{ '/assets/img/press-2019-portrait.jpg' | relative_url }}" class="card-img-top" alt="Dr. Paul Saves — Official ID photo (2019)" style="height: 220px; width: 100%; object-fit: cover; object-position: center 20%;">
         <div class="card-body py-2 px-3 d-flex flex-column justify-content-between">
-          <p class="small font-weight-bold text-dark mb-2">Portrait (2019)</p>
+          <p class="small font-weight-bold text-dark mb-2">Official ID Photo (2019)</p>
           <a href="{{ '/assets/img/saves_2019_qc.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" download class="btn btn-sm btn-outline-primary"><i class="fas fa-download mr-1"></i> Download HD</a>
         </div>
       </div>
