@@ -2,6 +2,7 @@
 layout: post
 title: "A Triangle Inequality in One Line, Checked by a Computer"
 author: Paul Saves
+section: Mathematics
 date: 2026-12-24 11:00:00 +0100
 description: "The triangle inequality for the chordal metric looks painful to prove, until you see the right angle. A short proof, formalized in Lean 4."
 ---

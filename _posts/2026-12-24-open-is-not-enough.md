@@ -2,6 +2,7 @@
 layout: post
 title: "Open Is Not Enough: Six Disciplines Talk About Sharing Data and Code"
 author: Paul Saves
+section: Epistemology and Open Science
 date: 2026-12-24 12:00:00 +0100
 description: "What epidemiology, economics, physics, ecology, computer science and applied mathematics have in common when they share data and code, and why open does not mean reusable."
 ---

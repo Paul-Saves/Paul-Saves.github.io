@@ -2,6 +2,7 @@
 layout: post
 title: "Multi-, Pluri- or Interdisciplinary? A Practitioner's View"
 author: Paul Saves
+section: Epistemology and Open Science
 date: 2026-12-24 09:00:00 +0100
 description: "Multidisciplinarity, pluridisciplinarity and interdisciplinarity are not degrees of the same thing. A practical way to tell them apart, from aircraft design to agro-ecology."
 ---

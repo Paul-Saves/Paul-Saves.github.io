@@ -2,6 +2,7 @@
 layout: post
 title: "The Shape of Correlation: Meet the Elliptope"
 author: Paul Saves
+section: Mathematics
 date: 2026-12-24 10:00:00 +0100
 description: "You cannot choose correlations freely. The valid ones form a beautiful rounded tetrahedron called the elliptope, and staying inside it matters for machine learning."
 ---
