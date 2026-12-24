@@ -17,6 +17,17 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
       </p>
     </section>
 
+    <!-- Research Workflow (central figure) -->
+    <section id="workflow" class="mb-5">
+      <h2 class="h5 font-weight-bold mb-4 text-primary text-uppercase border-bottom pb-2"><i class="fas fa-sitemap mr-2"></i> Research Workflow</h2>
+      <figure class="mb-0 text-center">
+        <a href="{{ '/assets/img/xai-surrogate-workflow.webp' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="Open the workflow figure in full size">
+          <img src="{{ '/assets/img/xai-surrogate-workflow.webp' | relative_url }}" width="1600" height="726" class="img-fluid rounded border bg-white p-2" style="height: auto;" alt="Cyclic workflow: a physical or scientific phenomenon is modeled, explored through a design of experiments and simulations, approximated by a surrogate model, and analyzed with explainability methods, yielding insights for physical understanding, decision making, trustworthiness, and design optimization.">
+        </a>
+        <figcaption class="small text-secondary mt-2">Workflow for interpretable surrogate modeling in complex system exploration. Figure from P. Saves et al., <a href="https://arxiv.org/abs/2510.16742" target="_blank" rel="noopener noreferrer" class="text-primary"><em>arXiv:2510.16742</em></a>.</figcaption>
+      </figure>
+    </section>
+
     <!-- Research Directions -->
     <section id="directions" class="mb-5">
       <h2 class="h5 font-weight-bold mb-4 text-primary text-uppercase border-bottom pb-2"><i class="fas fa-compass mr-2"></i> Research Directions</h2>
@@ -28,7 +39,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
         </div>
         <div class="col-md-6 mb-4">
           <h3 class="h6 font-weight-bold text-dark"><i class="fas fa-search text-muted mr-2"></i> Explainable Surrogate Modeling</h3>
-          <p class="small text-secondary text-justify">Extracting transparent knowledge from black-box emulators. Applying sensitivity analysis and functional ANOVA to guarantee that AI recommendations are interpretable by human decision-makers.</p>
+          <p class="small text-secondary text-justify">Extracting transparent knowledge from black-box emulators. Applying sensitivity analysis and functional ANOVA to improve the interpretability of AI-based recommendations for human decision-makers.</p>
         </div>
         <div class="col-md-6 mb-4">
           <h3 class="h6 font-weight-bold text-dark"><i class="fas fa-globe-africa text-muted mr-2"></i> AI for Socio-Environmental Systems</h3>
