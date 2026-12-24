@@ -35,7 +35,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
       <div class="row mt-4">
         <div class="col-md-6 mb-4">
           <h3 class="h6 font-weight-bold text-dark"><i class="fas fa-microchip text-muted mr-2"></i> Frugal AI for Expensive Simulations</h3>
-          <p class="small text-secondary text-justify">Designing scalable, data-efficient surrogate models (Gaussian processes, sparse approximations) to emulate computationally prohibitive simulations, reducing carbon footprint and enabling real-time analysis.</p>
+          <p class="small text-secondary text-justify">Designing scalable, data-efficient surrogate models (Gaussian processes, sparse approximations) to emulate computationally prohibitive simulations, reducing computational costs and potentially the environmental footprint of simulation-based research, while enabling real-time analysis.</p>
         </div>
         <div class="col-md-6 mb-4">
           <h3 class="h6 font-weight-bold text-dark"><i class="fas fa-search text-muted mr-2"></i> Explainable Surrogate Modeling</h3>
