@@ -20,8 +20,8 @@ Give each boat a seasonal quota that it cannot exceed. Compliance is perfect by 
 The reason is timing. The quota says *how much* to fish, not *when*. The boats took 74% to 95% of their seasonal catch in the first 10 of 50 time steps, which left a depleted stock to regrow.
 
 <figure class="text-center my-4">
-  <img src="{{ '/assets/img/fishery-race-to-fish.webp' | relative_url }}" alt="Three panels. Left: a six-by-six grid where five of six boats are fishing six steps into a season. Middle: the fish stock declines over six seasons and falls below the collapse threshold. Right: the cumulative share of the seasonal catch rises steeply in the first 10 of 50 steps, far above a uniform catch." class="img-fluid rounded" width="1500" height="614" loading="lazy">
-  <figcaption class="small text-secondary mt-2">One simulated episode under quotas. (a) Six steps into a season, most boats are already fishing. (b) The stock (blue) drops below the collapse threshold (red, dashed). (c) Most of each season's catch is taken in the first 10 steps. Figure adapted from the paper.</figcaption>
+  <img src="{{ '/assets/img/fishery-race-to-fish.webp' | relative_url }}" alt="Three panels. Left: a six-by-six grid where five of six boats are fishing six steps into a season. Middle: the fish stock declines over six seasons and falls below the collapse threshold. Right: the cumulative share of the seasonal catch rises steeply in the first 10 of 50 steps, far above a uniform catch." class="img-fluid rounded" width="1500" height="608" loading="lazy">
+  <figcaption class="small text-secondary mt-2">One simulated episode under quotas. (a) Six steps into a season, most boats are already fishing. (b) The stock (blue) drops below the collapse threshold (red, dashed). (c) Most of each season's catch is taken in the first 10 steps. Figure: Julien Soulé et al., adapted from the paper.</figcaption>
 </figure>
 
 Nobody broke a rule. The rule had simply left something out.
@@ -38,8 +38,8 @@ In this model, being careful was not a sacrifice.
 In another experiment, each pair of boats has its own zone, and boats caught fishing elsewhere may be fined. When does a fine deter?
 
 <figure class="text-center my-4">
-  <img src="{{ '/assets/img/fishery-zones-fine.webp' | relative_url }}" alt="A six-by-six fishing grid divided into three zones. Boat 2 is fishing in the zone of boats 0 and 1, and is fined for this violation." class="img-fluid rounded" style="max-width: 340px; width: 100%;" width="640" height="733" loading="lazy">
-  <figcaption class="small text-secondary mt-2">Boat 2 is caught fishing in the zone of boats 0 and 1. Darker squares hold more fish. Figure adapted from the paper.</figcaption>
+  <img src="{{ '/assets/img/fishery-zones-fine.webp' | relative_url }}" alt="A six-by-six fishing grid divided into three zones. Boat 2 is fishing in the zone of boats 0 and 1, and is fined for this violation." class="img-fluid rounded" style="max-width: 340px; width: 100%;" width="640" height="713" loading="lazy">
+  <figcaption class="small text-secondary mt-2">Boat 2 is caught fishing in the zone of boats 0 and 1. Darker squares hold more fish. Figure: Julien Soulé et al., adapted from the paper.</figcaption>
 </figure>
 
 One could compare the gain from cheating with doing nothing. It is much more accurate to compare it with the best *legal* option. If your own zone is rich, a small fine is enough. In a larger fleet, the same fine worked less well, possibly because each boat had fewer good legal options, although we did not test that explanation.
