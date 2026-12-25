@@ -118,10 +118,10 @@ description: "Office locations (IRD Aubervilliers, Sorbonne Université Paris, C
   </div>
 </section>
 
-<!-- Press & Official Photos -->
+<!-- Official Photos -->
 <section id="press-photos" class="mb-5">
   <div class="d-flex justify-content-between align-items-baseline flex-wrap mb-3">
-    <h2 class="h5 font-weight-bold mb-0 text-primary text-uppercase"><i class="fas fa-camera mr-2"></i> Press &amp; Official Photos</h2>
+    <h2 class="h5 font-weight-bold mb-0 text-primary text-uppercase"><i class="fas fa-camera mr-2"></i> Official Photos</h2>
     <a href="{{ '/research/' | relative_url }}#media-press" class="x-small text-muted text-underline-hover">Media &amp; Press Coverage &rarr;</a>
   </div>
   <p class="small text-secondary mb-3">High-resolution portraits and ceremony photos available for seminar announcements, conference programs, and press articles.</p>
