@@ -136,7 +136,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
                 <li class="mb-2"><i class="fas fa-star text-primary mr-2"></i> <strong>2026:</strong> IDA Frontier Prize (Springer) — <a href="https://www.ut-capitole.fr/accueil/recherche/prix-et-distinctions/distinctions-academiques/une-ia-plus-performante-pour-detecter-les-anomalies-recompensee-a-linternational" target="_blank" class="text-primary">UT Capitole <i class="fas fa-external-link-alt ml-1"></i></a></li>
                 <li class="mb-2"><i class="fas fa-star text-primary mr-2"></i> <strong>2026:</strong> Best Paper Award (JFSMA / AFIA) — <a href="https://www.ut-capitole.fr/home/research/outreach/prizes-and-distinctions/institutional-recognition/the-best-ai-paper-award-presented-to-researchers-from-irit-ut-capitole-at-jfsma-2026" target="_blank" class="text-primary">UT Capitole <i class="fas fa-external-link-alt ml-1"></i></a></li>
                 <li class="mb-2"><i class="fas fa-star text-primary mr-2"></i> <strong>2024:</strong> AIAA Best Student Paper Award (MDO TC) — <a href="https://aerospaceamerica.aiaa.org/bulletin/november-2024-aiaa-bulletin/" target="_blank" class="text-primary">Aerospace America <i class="fas fa-external-link-alt ml-1"></i></a></li>
-                <li class="mb-2"><i class="fas fa-star text-primary mr-2"></i> <strong>2022:</strong> AIAA Best Paper Award (MDO TC) — <a href="https://aerospaceamerica.aiaa.org/bulletin/november-2023-aiaa-bulletin/" target="_blank" class="text-primary">Aerospace America <i class="fas fa-external-link-alt ml-1"></i></a></li>
+                <li class="mb-2"><i class="fas fa-star text-primary mr-2"></i> <strong>2022:</strong> AIAA MDO Best Paper of the Year (all AIAA journals and conferences) — <a href="https://aerospaceamerica.aiaa.org/bulletin/november-2023-aiaa-bulletin/" target="_blank" class="text-primary">Aerospace America <i class="fas fa-external-link-alt ml-1"></i></a></li>
                 <li class="mb-2"><i class="fas fa-star text-primary mr-2"></i> <strong>2020:</strong> Airbus &amp; INSA Toulouse National AI Contest (Finalist, 6th / 89 teams) — <a href="https://defi-ia.insa-toulouse.fr/" target="_blank" rel="noopener noreferrer" class="text-primary">Défi IA <i class="fas fa-external-link-alt ml-1"></i></a></li>
               </ul>
             </div>
@@ -214,7 +214,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
                Industrial collaborations conducted under confidentiality agreements with major aerospace partners:
           </p>
           <ul class="list-unstyled small text-secondary mb-0">
-            <li class="mb-2"><i class="fas fa-industry mr-2 text-primary"></i> <strong>Bombardier (Canada)</strong>: Principal Investigator for a contract utilizing <strong>SEGOMOE</strong> for vehicle design (2021).</li>
+            <li class="mb-2"><i class="fas fa-industry mr-2 text-primary"></i> <strong>Bombardier (Canada)</strong>: Contributor to a contract utilizing <strong>SEGOMOE</strong> for vehicle design (2021).</li>
             <li class="mb-2"><i class="fas fa-industry mr-2 text-primary"></i> <strong>Airbus (France) & Embraer (Brazil)</strong>: Design of hybrid-electric aircraft and production chain planning for Global South logistics.</li>
             <li class="mb-0"><i class="fas fa-industry mr-2 text-primary"></i> <strong>SAAB (Sweden) & Tecnam (Italy)</strong>: Multimodal mobility and firefighting system optimization.</li>
           </ul>

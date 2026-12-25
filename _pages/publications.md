@@ -229,7 +229,7 @@ description: "Journal articles, international conference proceedings, preprints,
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
-    <span class="font-weight-bold">[C7]</span> P. Saves, E. Nguyen Van, N. Bartoli, T. Lefebvre, C. David, S. Defoort, Y. Diouane, and J. Morlier, "Multidisciplinary Design Optimization with Mixed Categorical Variables for Aircraft Design," in <em>Proc. AIAA SciTech 2022 Forum</em>, San Diego, USA, 2022. <strong>- AIAA Best Paper Award (all conferences) -</strong> <a href="https://doi.org/10.2514/6.2022-0082" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/SMTorg/smt" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a>
+    <span class="font-weight-bold">[C7]</span> P. Saves, E. Nguyen Van, N. Bartoli, T. Lefebvre, C. David, S. Defoort, Y. Diouane, and J. Morlier, "Multidisciplinary Design Optimization with Mixed Categorical Variables for Aircraft Design," in <em>Proc. AIAA SciTech 2022 Forum</em>, San Diego, USA, 2022. <strong>- AIAA MDO Best Paper of the Year 2022 (all AIAA journals and conferences) -</strong> <a href="https://doi.org/10.2514/6.2022-0082" target="_blank" class="badge badge-light border ml-2">DOI</a> <a href="https://github.com/SMTorg/smt" target="_blank" class="badge badge-dark ml-1"><i class="fab fa-github mr-1"></i>Code</a>
   </div>
 
 <div class="ieee-citation mb-4 pb-2">
