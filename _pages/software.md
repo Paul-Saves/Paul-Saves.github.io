@@ -8,7 +8,7 @@ description: "Open-source scientific software developed by Dr. Paul Saves: SMT 2
 <div class="row fade-in">
   <div class="col-12">
     <p class="text-justify mb-5">
-      I develop and maintain open-source software tools for surrogate modeling, Bayesian optimization, and explainable machine learning. Developing robust, reproducible software is a core component of my scientific identity. All algorithms and numerical experiments discussed in my publications are implemented across these frameworks, ensuring transparency and reproducibility.
+      I develop and maintain open-source software tools for surrogate modeling, Bayesian optimization, and explainable machine learning. Developing robust, reproducible software is an important part of my work. Many of the algorithms and numerical experiments discussed in my publications are implemented across these frameworks, to support transparency and reproducibility.
     </p>
 
     <!-- SMT 2.0 -->

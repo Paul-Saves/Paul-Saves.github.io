@@ -2,6 +2,7 @@
 layout: post
 title: "Industrial Symbiosis: When Does Waste Find a Buyer? A GIS Circular Economy Simulation"
 author: Paul Saves
+about_work: "Paper: AAMAS, May 2026"
 section: Complex Systems
 date: 2026-12-24 15:30:00 +0100
 description: "One firm's waste can be another firm's raw material, but such exchanges rarely appear on their own. A simulated market with learning sellers shows what helps them emerge."
@@ -24,7 +25,7 @@ Some firms have a byproduct to sell, others need it. Transport and landfill both
 
 ## Neighbours matter most
 
-The strongest factor is **density**: how many firms share the same area. In dense areas, almost everything that can be exchanged is. In sparse areas, exchanges stay limited even when landfill is expensive.
+In the model, the strongest factor is **density**: how many firms share the same area. In dense areas, almost everything that can be exchanged is. In sparse areas, exchanges stay limited even when landfill is expensive.
 
 <figure class="text-center my-4">
   <img src="{{ '/assets/img/symbiosis-disposal-density.webp' | relative_url }}" alt="Three charts, for scarcity 0.5, 1 and 2, of the symbiosis index against the disposal cost. The index stays close to 1 at high density, rises steadily with the disposal cost at medium density, and remains below 0.5 at low density." class="img-fluid rounded" width="1600" height="500" loading="lazy">

@@ -8,7 +8,7 @@ description: "Ph.D. supervision, doctoral and postdoctoral mentoring, alumni, an
 <div class="row fade-in">
   <div class="col-12">
     <p class="text-justify mb-4">
-      My research group focuses on the intersection of <strong>Frugal AI</strong>, <strong>Optimization</strong>, and <strong>Complex Systems</strong>.    </p>
+      With students and colleagues, I work at the intersection of <strong>Frugal AI</strong>, <strong>Optimization</strong>, and <strong>Complex Systems</strong>.    </p>
 
     <!-- Ph.D. Students -->
     <section id="phd-students" class="mb-5">

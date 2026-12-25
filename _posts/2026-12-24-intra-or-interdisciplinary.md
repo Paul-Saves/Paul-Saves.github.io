@@ -2,6 +2,7 @@
 layout: post
 title: "Intradisciplinary or Interdisciplinary? What the Literature Says"
 author: Paul Saves
+about_work: "Short state of the art"
 section: Epistemology and Open Science
 date: 2026-12-24 13:00:00 +0100
 description: "A short state of the art: how intradisciplinary and interdisciplinary research are defined, where scholars agree, and what remains open."

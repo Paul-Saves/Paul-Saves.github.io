@@ -17,7 +17,7 @@ description: "Short, accessible articles by Dr. Paul Saves on mathematics, epist
 {% for post in section_posts %}
 <article class="mb-4 pb-3 border-bottom">
   <h3 class="h5 font-weight-bold mb-1"><a href="{{ post.url | relative_url }}" class="text-primary">{{ post.title }}</a></h3>
-  <p class="small text-secondary mb-2">{{ post.date | date: "%B %-d, %Y" }}</p>
+  <p class="small text-secondary mb-2">{% if post.about_work %}{{ post.about_work }}{% else %}{{ post.date | date: "%B %-d, %Y" }}{% endif %}</p>
   <p class="mb-0">{{ post.description }}</p>
 </article>
 {% endfor %}

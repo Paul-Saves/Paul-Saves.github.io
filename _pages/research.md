@@ -35,7 +35,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
       <div class="row mt-4">
         <div class="col-md-6 mb-4">
           <h3 class="h6 font-weight-bold text-dark"><i class="fas fa-microchip text-muted mr-2"></i> Frugal AI for Expensive Simulations</h3>
-          <p class="small text-secondary text-justify">Designing scalable, data-efficient surrogate models (Gaussian processes, sparse approximations) to emulate computationally prohibitive simulations, reducing computational costs and potentially the environmental footprint of simulation-based research, while enabling real-time analysis.</p>
+          <p class="small text-secondary text-justify">Designing scalable, data-efficient surrogate models (Gaussian processes, sparse approximations) to emulate computationally prohibitive simulations, reducing computational costs and potentially the environmental footprint of simulation-based research, while enabling faster analysis.</p>
         </div>
         <div class="col-md-6 mb-4">
           <h3 class="h6 font-weight-bold text-dark"><i class="fas fa-search text-muted mr-2"></i> Explainable Surrogate Modeling</h3>
@@ -47,7 +47,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
         </div>
         <div class="col-md-6 mb-4">
           <h3 class="h6 font-weight-bold text-dark"><i class="fas fa-project-diagram text-muted mr-2"></i> Decision-Making under Uncertainty</h3>
-          <p class="small text-secondary text-justify">Developing active learning and Bayesian optimization techniques to explore vast design spaces safely, optimizing complex eco-designs while bounding environmental uncertainties.</p>
+          <p class="small text-secondary text-justify">Developing active learning and Bayesian optimization techniques to explore large design spaces efficiently, optimizing complex eco-designs while accounting for environmental uncertainties.</p>
         </div>
       </div>
     </section>
@@ -88,7 +88,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
             <h3 class="h6 font-weight-bold mb-0 mr-2">ANR MIMICO (2025 - 2026). Grant Number ANR-24-CE23-0380</h3>
             <span class="badge badge-secondary">Contributor</span>
           </div>
-          <p class="small text-muted mb-2"><strong>Hybrid Modeling for Agent-Based Systems</strong>. Combining ABM with simplified surrogate representations to evaluate urban mobility policies and dense crowd dynamics. These works were recognized by two Best Paper Awards for contributions to XAI and Surrogate Modeling.</p>
+          <p class="small text-muted mb-2"><strong>Hybrid Modeling for Agent-Based Systems</strong>. Combining ABM with simplified surrogate representations to evaluate urban mobility policies and dense crowd dynamics. These works were recognized by the IDA Frontier Prize and the JFSMA Best Paper Award for contributions to XAI and Surrogate Modeling.</p>
           <a href="https://anr.fr/Projet-ANR-24-CE23-0380" target="_blank" rel="noopener noreferrer" class="small text-primary">Project Page (ANR) <i class="fas fa-external-link-alt ml-1"></i></a>
         </div>
       </div>
@@ -229,7 +229,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
         <a href="{{ '/contact/' | relative_url }}#press-photos" class="x-small text-muted text-underline-hover">Short Bio &amp; Press Photos &rarr;</a>
       </div>
       <p class="small text-justify text-secondary mb-3">
-        Active contributor to public policy, open science dissemination, and industry awareness — including speaker participation at the <strong>Towards Sustainable Aviation Summit</strong> (Airbus / Toulouse City Hall) on aviation decarbonization limits and frugal engineering.
+        I take part in open science dissemination and in discussions with industry and public actors — including speaker participation at the <strong>Towards Sustainable Aviation Summit</strong> (Airbus / Toulouse City Hall) on aviation decarbonization limits and frugal engineering.
       </p>
 
       <div class="small border-top">

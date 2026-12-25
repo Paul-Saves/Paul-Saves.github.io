@@ -2,6 +2,7 @@
 layout: post
 title: "Multi-, Pluri- or Interdisciplinary? A Practitioner's View"
 author: Paul Saves
+about_work: "Paper: Bucharest, November 2026"
 section: Epistemology and Open Science
 date: 2026-12-24 09:00:00 +0100
 description: "Multidisciplinarity, pluridisciplinarity and interdisciplinarity are not degrees of the same thing. A practical way to tell them apart, from aircraft design to agro-ecology."
@@ -36,11 +37,11 @@ Sometimes the phenomenon sits exactly where two disciplines meet and cannot be s
 Two examples from work I have contributed to:
 
 - **Explainable AI for simulations.** Common attribution methods such as SHAP or LIME are often applied as if input features were independent, whereas physical inputs can be strongly correlated. Making explanations consistent with the physics means revisiting both sides.
-- **Agro-ecological simulation.** In the MAELIA platform, farmers' branching decisions interact continuously with soil, water and crop dynamics. Sensitivity analysis cannot treat the two as separate modules.
+- **Agro-ecological simulation.** In the MAELIA platform, farmers' branching decisions interact continuously with soil, water and crop dynamics. Sensitivity analysis can hardly treat the two as separate modules.
 
 ## And transdisciplinary?
 
-Transdisciplinarity is not the top of the ladder. It answers another question: **who is in the loop?** Work becomes transdisciplinary when farmers, water managers, citizens or industrial operators help frame the problem, the validation rules and the decisions. That is also different from the birth of a new academic discipline, such as mechatronics or molecular biology.
+I do not see transdisciplinarity as the top of the ladder. It answers another question: **who is in the loop?** Work becomes transdisciplinary when farmers, water managers, citizens or industrial operators help frame the problem, the validation rules and the decisions. That is also different from the birth of a new academic discipline, such as mechatronics or molecular biology.
 
 ## Choosing the right regime
 
