@@ -44,9 +44,21 @@ Since then, Raphaël Carpintero Perez, Sébastien Da Veiga and Josselin Garnier 
 
 ## What needs correcting
 
-The paper states that, for correlations above a small threshold ε, our kernel and the hypersphere one are equivalent (Remark 3). **They are not.** Take three choices with correlations 0.9, 0.9 and 0.65. This is a valid correlation matrix, but our kernel cannot produce it, whatever ε.
+Our kernel is the entrywise exponential of the hypersphere one. If T is a hypersphere matrix, ours is
 
-The reason is geometric. In our kernel, √(−log R) is always a distance, so it must obey the triangle inequality. Here, two sides of 0.325 cannot span a third of 0.656. With more than three choices, the triangle inequality is still necessary, but no longer sufficient: the lengths must be distances between points on a common sphere.
+<p class="text-center"><strong>R<sub>ij</sub> = exp( |log ε| (T<sub>ij</sub> − 1) )</strong></p>
+
+where ε is a small threshold. This can be undone number by number, with a logarithm. The paper concluded that, for correlations above ε, the two kernels are equivalent (Remark 3). **They are not**, because only one direction is safe:
+
+- **Exponential:** a valid correlation matrix T always gives a valid R. This is Theorem 1.
+- **Logarithm:** a valid R does not always come from a valid T.
+
+Take three choices A, B and C, with correlations A–B = B–C = 0.9 and A–C = 0.65. Each kernel turns a correlation into a gap between points:
+
+- **Hypersphere: the gap is an angle.** A correlation of 0.9 is 25.8°, so A and C can be up to 51.7° apart. A correlation of 0.65 needs 49.5°: possible.
+- **Ours: the gap is a straight length, √(−log R).** A correlation of 0.9 is 0.325, so A and C can be up to 0.649 apart. A correlation of 0.65 needs 0.656: impossible.
+
+Changing ε does not help: it only changes the size of the sphere, not the lengths we need. With more than three choices, closing every triangle is no longer enough: all the points must fit together on a common sphere.
 
 <figure class="text-center my-4">
   <img src="{{ '/assets/img/categorical-kernel-triangle.webp' | relative_url }}" alt="Left: with a correlation of 0.75 between A and C, sides of 0.325, 0.325 and 0.536 form a triangle. Right: with 0.65, the two sides of 0.325 laid end to end are slightly shorter than the third side of 0.656, leaving a gap." class="img-fluid rounded" width="1400" height="325" loading="lazy">
