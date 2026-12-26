@@ -80,9 +80,19 @@ It remains to check that T′ is a correlation matrix. Let e<sub>i</sub> be orth
 
 on the diagonal too, where both sides equal &#124;log ε&#124; + S/2. This is a sum of two positive semidefinite matrices. ∎
 
-## What still holds
+## The main results, corrected
 
-Theorem 1, which guarantees that the kernel is valid, is not affected, and neither are the numerical results. The hypersphere kernel was in fact slightly more accurate on the 13 curves, which fits the corrected picture.
+Every result of the paper holds, under the right conditions:
+
+| Result | Corrected statement | Conditions |
+|---|---|---|
+| **Theorem 1** | Our kernel always gives a valid correlation matrix, with values between 0 and 1. | None: true as published, and also with angles up to π. |
+| **Theorem 2** | One extra parameter per choice adds nothing: L(L − 1)/2 parameters are enough. | ε is free, and angles go up to π. |
+| **Remark 3** | Our kernel can reproduce a matrix R given by the hypersphere kernel. | ε is free, angles go up to π, R has positive entries, and the lengths √(−log R) are distances between points on a common sphere. |
+| **Hierarchy** | Gower ⊂ continuous relaxation ⊂ exponential hypersphere ⊂ hypersphere. | ε is free, and angles go up to π. Strict from three choices on. |
+{: .table .table-sm .small}
+
+The numerical results do not change. The hypersphere kernel was slightly more accurate on the 13 curves, which is consistent with the corrected hierarchy.
 
 ---
 
