@@ -5,14 +5,14 @@ author: Paul Saves
 about_work: "Paper: Neurocomputing, 2023"
 section: Mathematics
 date: 2026-12-26 18:00:00 +0100
-description: "How can a model learn that two materials behave alike? Four ways to do it, what they cost, and a correction to one of our proofs."
+description: "How can a model learn that two materials behave alike? Four ways to do it, what they cost, and a correction to two of our statements."
 next_post: the-shape-of-correlation
 next_why: "What the set of all valid correlation matrices looks like."
 ---
 
 A Gaussian process predicts by similarity: nearby points should give similar results. That works for a length or a load. But how close is steel to wood?
 
-In a [2023 paper](https://doi.org/10.1016/j.neucom.2023.126472) with Youssef Diouane, Nathalie Bartoli, Thierry Lefebvre and Joseph Morlier, we compared several answers and proposed a new one. This post sums it up, and **corrects one of its proofs**.
+In a [2023 paper](https://doi.org/10.1016/j.neucom.2023.126472) with Youssef Diouane, Nathalie Bartoli, Thierry Lefebvre and Joseph Morlier, we compared several answers and proposed a new one. This post sums it up, and **corrects two of its statements**.
 
 ## Four ways to compare categories
 
