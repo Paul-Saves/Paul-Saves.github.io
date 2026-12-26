@@ -40,7 +40,7 @@ The first test is a set of 13 curves. The second is a bending beam with 12 possi
 
 The richer kernel is about ten times more accurate on the beam, and about 350 times slower to train. It is not always worth it: on a larger problem in the paper, the simplest kernel did about as well.
 
-Since then, Raphaël Carpintero Perez, Sébastien Da Veiga and Josselin Garnier have published an [independent and reproducible comparison](https://arxiv.org/abs/2510.01840) of 23 categorical kernels on 42 datasets. Hypersphere kernels, including ours, can predict very well, but only with long training. When the choices form groups, *nested* kernels, which use that structure, do better. The corrections below do not affect their results.
+Since then, Raphaël Carpintero Perez, Sébastien Da Veiga and Josselin Garnier have published an [independent and reproducible comparison](https://arxiv.org/abs/2510.01840) of 23 categorical kernels on 42 datasets. Hypersphere kernels, including ours, can be competitive, but only with long training. *Nested* kernels, which group similar choices, are among the best, even when the groups are not known in advance. The corrections below do not affect their results.
 
 ## What needs correcting
 
@@ -96,7 +96,7 @@ on the diagonal too, where both sides equal &#124;log ε&#124; + S/2. This is a 
 
 ## The main results, corrected
 
-Every result of the paper holds, under the right conditions:
+Here is what holds, and under which conditions:
 
 | Result | Corrected statement | Conditions |
 |---|---|---|
