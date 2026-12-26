@@ -40,6 +40,8 @@ The first test is a set of 13 curves. The second is a bending beam with 12 possi
 
 The richer kernel is about ten times more accurate on the beam, and about 350 times slower to train. It is not always worth it: on a larger problem in the paper, the simplest kernel did about as well.
 
+Since then, Raphaël Carpintero Perez, Sébastien Da Veiga and Josselin Garnier have published an [independent and reproducible comparison](https://arxiv.org/abs/2510.01840) of 23 categorical kernels on 42 datasets. Hypersphere kernels, including ours, can predict very well, but only with long training. When the choices form groups, *nested* kernels, which use that structure, do better. The corrections below do not affect their results.
+
 ## What needs correcting
 
 The paper states that, for correlations above a small threshold ε, our kernel and the hypersphere one are equivalent (Remark 3). **They are not.** Take three choices with correlations 0.9, 0.9 and 0.65. This is a valid correlation matrix, but our kernel cannot produce it, whatever ε.
@@ -97,3 +99,5 @@ The numerical results do not change. The hypersphere kernel was slightly more ac
 ---
 
 **Reference:** P. Saves, Y. Diouane, N. Bartoli, T. Lefebvre, and J. Morlier, "A mixed-categorical correlation kernel for Gaussian process," *Neurocomputing*, vol. 550, art. 126472, 2023. [DOI](https://doi.org/10.1016/j.neucom.2023.126472) · [arXiv](https://arxiv.org/abs/2211.08262) · [Code: SMT](https://github.com/SMTorg/smt). The correction is my own and has not been peer reviewed.
+
+**See also:** R. Carpintero Perez, S. Da Veiga, and J. Garnier, "A reproducible comparative study of categorical kernels for Gaussian process regression, with new clustering-based nested kernels," preprint, 2025. [arXiv](https://arxiv.org/abs/2510.01840)
