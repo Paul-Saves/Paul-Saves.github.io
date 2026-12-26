@@ -28,7 +28,7 @@ Each method builds a table of correlations between the *L* possible choices. The
 
 ## More freedom, better predictions, higher cost
 
-The first test is a set of 13 curves. The second is a bending beam with 12 possible cross-sections. Both models learn from 98 points.
+The first test is a set of 13 curves. The second is a bending beam with 12 possible cross-sections. Both tests use 98 training points.
 
 | Kernel | Curves: error | Beam: error | Beam: training time |
 |---|---|---|---|
@@ -44,14 +44,14 @@ The richer kernel is about ten times more accurate on the beam, and about 350 ti
 
 The paper states that, for correlations above a small threshold ε, our kernel and the hypersphere one are equivalent (Remark 3). **They are not.** Take three choices with correlations 0.9, 0.9 and 0.65. This is a valid correlation matrix, but our kernel cannot produce it, whatever ε.
 
-The reason is geometric. In our kernel, √(−log R) is always a distance, so it must obey the triangle inequality. Here, two sides of 0.325 cannot span a third of 0.656.
+The reason is geometric. In our kernel, √(−log R) is always a distance, so it must obey the triangle inequality. Here, two sides of 0.325 cannot span a third of 0.656. With more than three choices, the triangle inequality is still necessary, but no longer sufficient: the lengths must be distances between points on a common sphere.
 
 <figure class="text-center my-4">
   <img src="{{ '/assets/img/categorical-kernel-triangle.webp' | relative_url }}" alt="Left: with a correlation of 0.75 between A and C, sides of 0.325, 0.325 and 0.536 form a triangle. Right: with 0.65, the two sides of 0.325 laid end to end are slightly shorter than the third side of 0.656, leaving a gap." class="img-fluid rounded" width="1400" height="325" loading="lazy">
   <figcaption class="small text-secondary mt-2">Correlations turned into lengths, with A–B = B–C = 0.9.</figcaption>
 </figure>
 
-So, from three choices on, the four kernels are nested, each strictly larger than the previous one:
+So, for three choices or more, the four kernels are nested, each strictly larger than the previous one. This holds when ε is free and the angles of our kernel may go up to π:
 
 <figure class="text-center my-4">
   <img src="{{ '/assets/img/categorical-kernel-regions.webp' | relative_url }}" alt="Map of the correlations each kernel can reach for three choices. The Gower distance is a single diagonal line, inside the region of continuous relaxation, inside that of the exponential kernel, inside that of the hypersphere kernel. The point 0.9, 0.9, 0.65 lies in the region reached by the hypersphere kernel only." class="img-fluid rounded" style="max-width: 640px; width: 100%;" width="1400" height="711" loading="lazy">
@@ -60,7 +60,9 @@ So, from three choices on, the four kernels are nested, each strictly larger tha
 
 ## The proof, repaired
 
-Theorem 2 says that adding one parameter θ<sub>i</sub> ≥ 0 per choice to our kernel brings nothing new. Its proof relied on the same false equivalence. With ε fixed, the statement fails, for instance with six choices. It becomes true if **ε may change** and the angles may go up to π. The paper stops at π/2, which also makes the result depend on the order in which the choices are listed.
+Theorem 2 says that adding one parameter θ<sub>i</sub> ≥ 0 per choice to our kernel brings nothing new. Its proof relied on the same false equivalence. With ε fixed, the statement fails. Take six choices with T<sub>ij</sub> = 1 everywhere, θ<sub>i</sub> = &#124;log ε&#124;/2 for the first five and 0 for the sixth. Without the extra parameters, T would need correlations of 0 among the first five and ½ between each of them and the sixth. That is impossible, because 5 × (½)² > 1.
+
+The statement becomes true if **ε may change** and the angles may go up to π. The paper stops at π/2, which also makes the result depend on the order in which the choices are listed.
 
 Off the diagonal, the kernel with extra parameters is
 
@@ -76,7 +78,7 @@ It remains to check that T′ is a correlation matrix. Let e<sub>i</sub> be orth
 
 <p class="text-center"><strong>|log ε′| T′ = |log ε| T + 2 [ a<sub>i</sub> · a<sub>j</sub> ]</strong></p>
 
-is a sum of two positive semidefinite matrices. ∎
+on the diagonal too, where both sides equal &#124;log ε&#124; + S/2. This is a sum of two positive semidefinite matrices. ∎
 
 ## What still holds
 
