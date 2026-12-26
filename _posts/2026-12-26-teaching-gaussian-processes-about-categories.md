@@ -1,0 +1,87 @@
+---
+layout: post
+title: "Steel, Wood or Aluminium? Teaching Gaussian Processes About Categories"
+author: Paul Saves
+about_work: "Paper: Neurocomputing, 2023"
+section: Mathematics
+date: 2026-12-26 18:00:00 +0100
+description: "How can a model learn that two materials behave alike? Four ways to do it, what they cost, and a correction to one of our proofs."
+next_post: the-shape-of-correlation
+next_why: "What the set of all valid correlation matrices looks like."
+---
+
+A Gaussian process predicts by similarity: nearby points should give similar results. That works for a length or a load. But how close is steel to wood?
+
+In a [2023 paper](https://doi.org/10.1016/j.neucom.2023.126472) with Youssef Diouane, Nathalie Bartoli, Thierry Lefebvre and Joseph Morlier, we compared several answers and proposed a new one. This post sums it up, and **corrects one of its proofs**.
+
+## Four ways to compare categories
+
+Each method builds a table of correlations between the *L* possible choices. They differ in how much freedom they allow.
+
+| Kernel | What it learns | Parameters | With 13 choices |
+|---|---|---|---|
+| **Gower distance** | one correlation for all pairs | 1 | 1 |
+| **Continuous relaxation** | one value per choice | L | 13 |
+| **Exponential hypersphere** (ours) | one value per pair, positive only | L(L − 1)/2 | 78 |
+| **Hypersphere** | one value per pair, any sign | L(L − 1)/2 | 78 |
+{: .table .table-sm .small}
+
+## More freedom, better predictions, higher cost
+
+The first test is a set of 13 curves. The second is a bending beam with 12 possible cross-sections. Both models learn from 98 points.
+
+| Kernel | Curves: error | Beam: error | Beam: training time |
+|---|---|---|---|
+| **Gower distance** | 30.08 | 1.386 cm | 8 s |
+| **Continuous relaxation** | 22.35 | 1.160 cm | 89 s |
+| **Exponential hypersphere** | 1.88 | **0.125 cm** | 2,769 s |
+| **Hypersphere** | **1.28** | not tested | not tested |
+{: .table .table-sm .small}
+
+The richer kernel is about ten times more accurate on the beam, and about 350 times slower to train. It is not always worth it: on a larger problem in the paper, the simplest kernel did about as well.
+
+## What needs correcting
+
+The paper states that, for correlations above a small threshold ε, our kernel and the hypersphere one are equivalent (Remark 3). **They are not.** Take three choices with correlations 0.9, 0.9 and 0.65. This is a valid correlation matrix, but our kernel cannot produce it, whatever ε.
+
+The reason is geometric. In our kernel, √(−log R) is always a distance, so it must obey the triangle inequality. Here, two sides of 0.325 cannot span a third of 0.656.
+
+<figure class="text-center my-4">
+  <img src="{{ '/assets/img/categorical-kernel-triangle.webp' | relative_url }}" alt="Left: with a correlation of 0.75 between A and C, sides of 0.325, 0.325 and 0.536 form a triangle. Right: with 0.65, the two sides of 0.325 laid end to end are slightly shorter than the third side of 0.656, leaving a gap." class="img-fluid rounded" width="1400" height="325" loading="lazy">
+  <figcaption class="small text-secondary mt-2">Correlations turned into lengths, with A–B = B–C = 0.9.</figcaption>
+</figure>
+
+So, from three choices on, the four kernels are nested, each strictly larger than the previous one:
+
+<figure class="text-center my-4">
+  <img src="{{ '/assets/img/categorical-kernel-regions.webp' | relative_url }}" alt="Map of the correlations each kernel can reach for three choices. The Gower distance is a single diagonal line, inside the region of continuous relaxation, inside that of the exponential kernel, inside that of the hypersphere kernel. The point 0.9, 0.9, 0.65 lies in the region reached by the hypersphere kernel only." class="img-fluid rounded" style="max-width: 640px; width: 100%;" width="1400" height="711" loading="lazy">
+  <figcaption class="small text-secondary mt-2">What each kernel can reach with three choices, when A–B = B–C and all correlations are positive. Darker regions belong to more kernels. The exponential kernel is shown with angles up to π (see below).</figcaption>
+</figure>
+
+## The proof, repaired
+
+Theorem 2 says that adding one parameter θ<sub>i</sub> ≥ 0 per choice to our kernel brings nothing new. Its proof relied on the same false equivalence. With ε fixed, the statement fails, for instance with six choices. It becomes true if **ε may change** and the angles may go up to π. The paper stops at π/2, which also makes the result depend on the order in which the choices are listed.
+
+Off the diagonal, the kernel with extra parameters is
+
+<p class="text-center"><strong>R<sub>ij</sub> = exp( −θ<sub>i</sub> − θ<sub>j</sub> − |log ε| (1 − T<sub>ij</sub>) )</strong></p>
+
+where T is a correlation matrix. Let S be the sum of all θ<sub>i</sub>, and choose
+
+<p class="text-center"><strong>ε′ = ε · exp(−S/2), &nbsp; T′<sub>ij</sub> = ( |log ε| T<sub>ij</sub> + S/2 − θ<sub>i</sub> − θ<sub>j</sub> ) / ( |log ε| + S/2 )</strong></p>
+
+with T′<sub>ii</sub> = 1. Then &#124;log ε′&#124; (1 − T′<sub>ij</sub>) = &#124;log ε&#124; (1 − T<sub>ij</sub>) + θ<sub>i</sub> + θ<sub>j</sub>, so R is unchanged and the extra parameters are gone.
+
+It remains to check that T′ is a correlation matrix. Let e<sub>i</sub> be orthonormal vectors, u = ½ Σ √θ<sub>k</sub> e<sub>k</sub> and a<sub>i</sub> = √θ<sub>i</sub> e<sub>i</sub> − u. Then a<sub>i</sub> · a<sub>i</sub> = S/4, and a<sub>i</sub> · a<sub>j</sub> = S/4 − (θ<sub>i</sub> + θ<sub>j</sub>)/2 for i ≠ j. Therefore
+
+<p class="text-center"><strong>|log ε′| T′ = |log ε| T + 2 [ a<sub>i</sub> · a<sub>j</sub> ]</strong></p>
+
+is a sum of two positive semidefinite matrices. ∎
+
+## What still holds
+
+Theorem 1, which guarantees that the kernel is valid, is not affected, and neither are the numerical results. The hypersphere kernel was in fact slightly more accurate on the 13 curves, which fits the corrected picture.
+
+---
+
+**Reference:** P. Saves, Y. Diouane, N. Bartoli, T. Lefebvre, and J. Morlier, "A mixed-categorical correlation kernel for Gaussian process," *Neurocomputing*, vol. 550, art. 126472, 2023. [DOI](https://doi.org/10.1016/j.neucom.2023.126472) · [arXiv](https://arxiv.org/abs/2211.08262) · [Code: SMT](https://github.com/SMTorg/smt). The correction is my own and has not been peer reviewed.
