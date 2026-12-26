@@ -28,7 +28,7 @@ Each method builds a table of correlations between the *L* possible choices. The
 
 ## More freedom, better predictions, higher cost
 
-The first test is a set of 13 curves. The second is a bending beam with 12 possible cross-sections. Both tests use 98 training points.
+The first test is a set of 13 curves. The second is a bending beam with 12 possible cross-sections. Both tests use 98 training points. The curve errors are quoted as printed in the paper: only compare them with one another.
 
 | Kernel | Curves: error | Beam: error | Beam: training time |
 |---|---|---|---|
