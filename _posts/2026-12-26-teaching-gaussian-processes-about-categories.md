@@ -5,14 +5,14 @@ author: Paul Saves
 about_work: "Paper: Neurocomputing, 2023"
 section: Mathematics
 date: 2026-12-26 18:00:00 +0100
-description: "How can a model learn that two materials behave alike? Four ways to do it, what they cost, and a correction to two of our statements."
+description: "How can a model learn that two materials behave alike? Four ways to do it, what they cost, and a theoretical clarification on Remark 3 and Theorem 2."
 next_post: the-shape-of-correlation
 next_why: "What the set of all valid correlation matrices looks like."
 ---
 
 A Gaussian process predicts by similarity: nearby points should give similar results. That works for a length or a load. But how close is steel to wood?
 
-In a [2023 paper](https://doi.org/10.1016/j.neucom.2023.126472) with Youssef Diouane, Nathalie Bartoli, Thierry Lefebvre and Joseph Morlier, we compared several answers and proposed a new one. This post sums it up, and **corrects two of its statements**.
+In a [2023 paper](https://doi.org/10.1016/j.neucom.2023.126472) with Youssef Diouane, Nathalie Bartoli, Thierry Lefebvre and Joseph Morlier, we compared several answers and proposed a new one. This post sums up the method and clarifies two of its theoretical statements (Remark 3 and Theorem 2); Theorem 1 and all numerical results remain unchanged.
 
 ## Four ways to compare categories
 
@@ -40,9 +40,9 @@ The first test is a set of 13 curves. The second is a bending beam with 12 possi
 
 The richer kernel is about ten times more accurate on the beam, and about 350 times slower to train. It is not always worth it: on a larger problem in the paper, the simplest kernel did about as well.
 
-Since then, Raphaël Carpintero Perez, Sébastien Da Veiga and Josselin Garnier have published an [independent and reproducible comparison](https://arxiv.org/abs/2510.01840) of 23 categorical kernels on 42 datasets. Hypersphere kernels, including ours, can be competitive, but only with long training. *Nested* kernels, which group similar choices, are among the best, even when the groups are not known in advance. The corrections below do not affect their results.
+Since then, Raphaël Carpintero Perez, Sébastien Da Veiga and Josselin Garnier have published an [independent and reproducible comparison](https://arxiv.org/abs/2510.01840) of 23 categorical kernels on 42 datasets. Hypersphere kernels, including ours, can be competitive, but only with long training. *Nested* kernels, which group similar choices, are among the best, even when the groups are not known in advance. The clarifications below do not affect their results.
 
-## What needs correcting
+## Clarifying Remark 3: exponential vs. hypersphere
 
 Our kernel is the entrywise exponential of the hypersphere one. If T is a hypersphere matrix, ours is
 
@@ -72,7 +72,7 @@ So, for three choices or more, the four kernels are nested, each strictly larger
   <figcaption class="small text-secondary mt-2">What each kernel can reach with three choices, when A–B = B–C and all correlations are positive. Darker regions belong to more kernels. The exponential kernel is shown with angles up to π (see below).</figcaption>
 </figure>
 
-## The proof, repaired
+## The proof of Theorem 2, repaired
 
 Theorem 2 says that adding one parameter θ<sub>i</sub> ≥ 0 per choice to our kernel brings nothing new. Its proof relied on the same false equivalence. With ε fixed, the statement fails. Take six choices with T<sub>ij</sub> = 1 everywhere, θ<sub>i</sub> = &#124;log ε&#124;/2 for the first five and 0 for the sixth. Without the extra parameters, T would need correlations of 0 among the first five and ½ between each of them and the sixth. That is impossible, because 5 × (½)² > 1.
 
@@ -94,11 +94,11 @@ It remains to check that T′ is a correlation matrix. Let e<sub>i</sub> be orth
 
 on the diagonal too, where both sides equal &#124;log ε&#124; + S/2. This is a sum of two positive semidefinite matrices. ∎
 
-## The main results, corrected
+## Summary of the clarified results
 
 Here is what holds, and under which conditions:
 
-| Result | Corrected statement | Conditions |
+| Result | Clarified statement | Conditions |
 |---|---|---|
 | **Theorem 1** | Our kernel always gives a valid correlation matrix, with values between 0 and 1. | None: true as published, and also with angles up to π. |
 | **Theorem 2** | One extra parameter per choice adds nothing: L(L − 1)/2 parameters are enough. | ε is free, and angles go up to π. |
@@ -106,10 +106,14 @@ Here is what holds, and under which conditions:
 | **Hierarchy** | Gower ⊂ continuous relaxation ⊂ exponential hypersphere ⊂ hypersphere. | ε is free, and angles go up to π. Strict from three choices on. |
 {: .table .table-sm .small}
 
-The numerical results do not change. The hypersphere kernel was slightly more accurate on the 13 curves, which is consistent with the corrected hierarchy.
+The numerical results do not change. The hypersphere kernel was slightly more accurate on the 13 curves, which is consistent with the clarified hierarchy.
+
+**In SMT 2.0:** In the current implementation of `EXP_HOMO_HSPHERE` in [SMT](https://github.com/SMTorg/smt), the angles are rescaled to `(0, π/2]` and `|log ε|` is fixed to the upper hyperparameter bound `theta_bounds[1]` (default `20`, i.e. `ε = exp(−20)`), following the 2023 formulation. Theorem 1 guarantees that every resulting correlation matrix is valid; when full expressiveness or negative correlations are needed, `HOMO_HSPHERE` lets angles span `(0, 2π]` over the entire correlation elliptope.
 
 ---
 
-**Reference:** P. Saves, Y. Diouane, N. Bartoli, T. Lefebvre, and J. Morlier, "A mixed-categorical correlation kernel for Gaussian process," *Neurocomputing*, vol. 550, art. 126472, 2023. [DOI](https://doi.org/10.1016/j.neucom.2023.126472) · [arXiv](https://arxiv.org/abs/2211.08262) · [Code: SMT](https://github.com/SMTorg/smt). The correction is my own and has not been peer reviewed.
+**Acknowledgments:** I am grateful to my co-authors Youssef Diouane, Nathalie Bartoli, Thierry Lefebvre, and Joseph Morlier for their mentorship, collaboration, and foundational contributions to this work.
+
+**Reference:** P. Saves, Y. Diouane, N. Bartoli, T. Lefebvre, and J. Morlier, "A mixed-categorical correlation kernel for Gaussian process," *Neurocomputing*, vol. 550, art. 126472, 2023. [DOI](https://doi.org/10.1016/j.neucom.2023.126472) · [arXiv](https://arxiv.org/abs/2211.08262) · [Code: SMT](https://github.com/SMTorg/smt). The theoretical clarifications in this post are my own informal note and have not yet been peer reviewed.
 
 **See also:** R. Carpintero Perez, S. Da Veiga, and J. Garnier, "A reproducible comparative study of categorical kernels for Gaussian process regression, with new clustering-based nested kernels," preprint, 2025. [arXiv](https://arxiv.org/abs/2510.01840)
