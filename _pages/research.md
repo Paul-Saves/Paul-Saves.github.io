@@ -341,7 +341,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
         <div class="col-md-7 mb-4">
           <h3 class="h6 font-weight-bold mb-3 text-uppercase text-muted">Program Committees &amp; Peer Reviewing</h3>
           <p class="small text-secondary mb-2">
-            <strong class="text-dark">Program Committees:</strong> AAMAS 2027 &middot; ECAI 2027 &middot; RCIS 2026 &middot; RJCIA 2026 (PC &amp; Best Paper Award Jury) &middot; WISE 2026.
+            <strong class="text-dark">Program Committees:</strong> AAMAS 2027 &middot; ECAI 2027 &middot; RCIS 2026, 2027 &middot; RJCIA 2026 (PC &amp; Best Paper Award Jury) &middot; WISE 2026.
           </p>
           <p class="small text-secondary mb-2">
             <strong class="text-dark">Journals (14 venues · 60+ verified reviews total):</strong> <em>Structural and Multidisciplinary Optimization</em> &middot; <em>Journal of Global Optimization</em> &middot; <em>INFORMS Journal on Computing</em> &middot; <em>Computational Optimization and Applications</em> &middot; <em>Neurocomputing</em> &middot; <em>Nature Scientific Reports</em> &middot; <em>Journal of Computational Science</em> &middot; <em>The Journal of Supercomputing</em> &middot; <em>Optimization and Engineering</em> &middot; <em>Optics Letters</em> &middot; <em>Machine Learning and Knowledge Extraction</em> &middot; <em>Discover Applied Sciences</em> &middot; <em>Sensors</em> &middot; <em>Complexities</em>.
