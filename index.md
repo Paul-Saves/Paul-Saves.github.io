@@ -77,6 +77,7 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
           <span class="badge badge-light border font-weight-normal">Oct. 2026 - Present</span>
         </div>
         <div class="small text-dark mb-2 font-weight-bold">IRD (Campus Condorcet) & Sorbonne Université (Paris) - UMI 209 UMMISCO</div>
+        <div class="small text-muted mb-2">Civil servant of the French Republic. IRD is a public research institute under the joint authority of the Ministry of Higher Education and Research and the Ministry of Foreign Affairs.</div>
         <p class="small text-justify text-secondary mb-0">
           Research program focused on <strong>Frugal AI</strong>, <strong>decision-making under uncertainty</strong>, and <strong>climate resilience</strong> in the Global South.
         </p>
