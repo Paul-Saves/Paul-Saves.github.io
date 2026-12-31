@@ -7,6 +7,12 @@ affiliation: "IRD · UMI 209 UMMISCO · IRIT · LMI ACROSS"
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://paul-saves.github.io" # the base hostname & protocol for your site
 
+# RSS feed of the blog (/feed.xml)
+plugins:
+  - jekyll-feed
+feed:
+  excerpt_only: true
+
 # Social & Academic links
 github_username: Paul-Saves
 linkedin_username: paul-saves

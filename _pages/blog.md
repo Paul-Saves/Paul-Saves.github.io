@@ -8,7 +8,8 @@ description: "Short, accessible articles by Dr. Paul Saves on mathematics, epist
 {% assign sections = "Mathematics|Complex Systems|Epistemology and Open Science" | split: "|" %}
 <p class="mb-4">
 {% for section in sections %}  <a href="#{{ section | slugify }}" class="btn btn-sm btn-outline-secondary mr-2 mb-2">{{ section }}</a>
-{% endfor %}</p>
+{% endfor %}  <a href="{{ '/feed.xml' | relative_url }}" class="btn btn-sm btn-outline-secondary mr-2 mb-2"><i class="fas fa-rss mr-1"></i> RSS</a>
+</p>
 
 {% for section in sections %}
 {% assign section_posts = site.posts | where: "section", section %}

@@ -36,6 +36,9 @@ description: "Open-source scientific software developed by Dr. Paul Saves: SMT 2
         <p class="small text-secondary mb-3">
           <strong>Interoperability:</strong> Includes a <code>scikit-learn</code> interface bridging SMT surrogate models with the broader Python <code>sklearn</code> machine learning ecosystem.
         </p>
+        <p class="small text-secondary mb-3">
+          <strong>Usage (December 2026):</strong> 935 stars and 239 forks on GitHub; about 300 citations of the SMT 2.0 paper on Google Scholar.
+        </p>
 
         <div class="mt-2 border-top pt-3">
           <a href="https://github.com/SMTorg/smt" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-dark mr-2 shadow-sm"><i class="fab fa-github mr-1"></i> Source Code</a>
