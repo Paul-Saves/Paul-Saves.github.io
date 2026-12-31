@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Biography
-description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherche, IRD / UMMISCO / Sorbonne Université), Associate Researcher (CNRS/IRIT, LMI ACROSS). Frugal & Explainable AI, SMT 2.0, Grand Prix Pierre de Fermat 2026."
+description: "Dr. Paul Saves — Research Scientist (Chargé de Recherche, IRD / UMMISCO / Sorbonne Université), Associate Researcher (CNRS/IRIT, LMI ACROSS). Frugal & Explainable AI, SMT 2.0, Grand Prix Pierre de Fermat 2026."
 ---
 
 <div class="row fade-in">
@@ -9,7 +9,7 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
     <section id="biography" class="mb-5">
       <h1 class="h3 font-weight-bold border-bottom pb-2 mb-4 text-uppercase" style="letter-spacing: 1px;">Professional Biography</h1>
       <p>
-  I am a <strong>Tenured Research Scientist (Chargé de Recherche)</strong> at the <strong>French National Research Institute for Sustainable Development (IRD)</strong>, in the <strong>UMMISCO</strong> unit (Sorbonne Université, Paris), and an Associate Researcher at <strong>IRIT</strong> (Toulouse) and <strong>LMI ACROSS</strong> (Hanoi).
+  I am a <strong>Research Scientist (Chargé de Recherche)</strong> at the <strong>French National Research Institute for Sustainable Development (IRD)</strong>, in the <strong>UMMISCO</strong> unit (Sorbonne Université, Paris), and an Associate Researcher at <strong>IRIT</strong> (Toulouse) and <strong>LMI ACROSS</strong> (Hanoi).
 </p>
 <p>
   I develop <strong>frugal and explainable AI for complex systems</strong>, to support decisions on climate, territories and engineering. I lead the open-source <strong>Surrogate Modeling Toolbox (SMT 2.0)</strong> and received the <strong>Grand Prix de Science « Pierre de Fermat »</strong> (2026) and the <strong>French Open Science PhD Award</strong> (2025).
@@ -73,7 +73,7 @@ description: "Dr. Paul Saves — Tenured Research Scientist (Chargé de Recherch
       <h2 class="h5 font-weight-bold mb-4 text-uppercase text-primary" style="letter-spacing: 1px;"><i class="fas fa-briefcase mr-2"></i> Career Summary</h2>
       <div class="exp-item mb-4 pb-2 border-bottom">
         <div class="d-flex justify-content-between align-items-center mb-1">
-          <h3 class="h6 font-weight-bold mb-0 text-dark">Tenured Research Scientist (Chargé de Recherche de Classe Normale)</h3>
+          <h3 class="h6 font-weight-bold mb-0 text-dark">Research Scientist (Chargé de Recherche de Classe Normale)</h3>
           <span class="badge badge-light border font-weight-normal">Oct. 2026 - Present</span>
         </div>
         <div class="small text-dark mb-2 font-weight-bold">IRD (Campus Condorcet) & Sorbonne Université (Paris) - UMI 209 UMMISCO</div>
