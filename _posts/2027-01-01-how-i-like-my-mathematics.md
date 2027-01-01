@@ -4,7 +4,7 @@ title: "Another Roof, Another Proof: How I Like My Mathematics"
 author: Paul Saves
 about_work: "Personal note"
 section: Epistemology and Open Science
-date: 2027-01-01 00:30:00 +0100
+date: 2027-01-01 12:00:00 +0100
 description: "My own views: problems first, proofs that build, and fractions whenever possible: a few personal preferences, with two small examples."
 next_post: a-triangle-inequality-in-one-line
 next_why: "The same distance, this time with angles."
