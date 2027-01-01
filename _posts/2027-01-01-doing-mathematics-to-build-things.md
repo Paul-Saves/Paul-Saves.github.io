@@ -73,7 +73,7 @@ Both of these examples arose while building Gaussian processes for numerical sim
 
 That is exactly how I think about Gaussian processes. Run a deterministic simulator twice, whether an aircraft solver or an agent-based model, and you get the same answer twice; nothing in the underlying system is random. The uncertainty lives in our incomplete knowledge of a slow simulator, and it shrinks as we run more evaluations.
 
-He is also the Ramsey of Ramsey numbers, the subject of Erdős's most famous probabilistic proof, bringing the story back to where it started.
+Ramsey is also the man behind Ramsey numbers, the subject of Erdős's most famous probabilistic proof, bringing the story back to where it started.
 
 ## In practice: mathematics others can check
 
