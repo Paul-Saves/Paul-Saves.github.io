@@ -31,13 +31,15 @@ That is also why Norman Wildberger's work [2] has made me think a great deal. I 
 
 Working with computers makes this more than a matter of taste. A computer does not handle real numbers: it has a finite set of floating-point numbers, all of them fractions, and it rounds after almost every operation. The usual rules of algebra do not survive. In standard double precision, (0.1 + 0.2) + 0.3 and 0.1 + (0.2 + 0.3) give two different results. So a correlation matrix that is valid on paper can stop being valid once it is computed. In Gaussian processes, the usual remedy is to add a tiny number to the diagonal, called a *nugget*. It works well, but it is a repair, and I like to know which parts of an argument do not depend on rounding at all.
 
+The squared exponential kernel is a good example. In 1938, Isaac Schoenberg showed that exp(−t d²) gives a valid correlation for every t > 0 exactly when d is a distance between points of a Euclidean space, possibly of infinite dimension [3]. So on paper, this kernel is always valid. On a computer, it is another story. Take 20 evenly spaced points on [0, 1] and a length scale of 0.5: the condition number of the matrix is about 10³¹, far beyond the 10¹⁶ that double precision can handle, and the Cholesky factorization fails. With a Matérn 5/2 kernel and the same points, it is about 10⁶, and everything works. This is why I avoid the squared exponential in practice, even though it is still the default in our own toolbox, SMT.
+
 Two small proofs from my own work show what happens when you follow that instinct.
 
 ## Three correlations, checked by one multiplication
 
 Take three materials A, B and C with correlations 0.9 between A and B, 0.9 between B and C, and 0.65 between A and C. This is a valid correlation matrix: its determinant is exactly 21/2000, which is positive, and so are its leading minors. In the geometry of [the correlation elliptope]({% post_url 2026-12-24-the-shape-of-correlation %}), the point sits safely inside.
 
-Yet [the exponential kernel we proposed in 2023]({% post_url 2026-12-26-teaching-gaussian-processes-about-categories %}) can never produce these three numbers. In that kernel, √(−log R) must behave as a distance, so the triangle inequality forces the correlation between A and C to be at least 0.9⁴. Unfortunately,
+Yet [the exponential kernel we proposed in 2023]({% post_url 2026-12-26-teaching-gaussian-processes-about-categories %}) can never produce these three numbers. This is Schoenberg's theorem at work: in that kernel, √(−log R) must be a Euclidean distance, so the triangle inequality forces the correlation between A and C to be at least 0.9⁴. Unfortunately,
 
 <p class="text-center"><strong>0.65 &lt; 0.9⁴ = 0.6561</strong></p>
 
@@ -67,7 +69,7 @@ Both of these examples arose while building Gaussian processes — which raises 
 
 ## What probability is for
 
-"Only in default of certainty do we need probability," wrote Ludwig Wittgenstein in the *Tractatus* [3, 5.156]. A few years later, Frank Ramsey, who had helped translate the *Tractatus* into English as a teenager, defined probability as a degree of belief, subject to one demand: our beliefs must be consistent with one another [4].
+"Only in default of certainty do we need probability," wrote Ludwig Wittgenstein in the *Tractatus* [4, 5.156]. A few years later, Frank Ramsey, who had helped translate the *Tractatus* into English as a teenager, defined probability as a degree of belief, subject to one demand: our beliefs must be consistent with one another [5].
 
 That is exactly how I think about Gaussian processes. Run a deterministic simulator twice and you get the same answer twice; nothing in the underlying system is random. The uncertainty lives in our incomplete knowledge of a slow simulator, and it shrinks as we run more evaluations.
 
@@ -87,6 +89,8 @@ What ties all this together is one simple requirement: other people should be ab
 
 [2] N. Wildberger, "A rational approach to trigonometry," *Math Horizons*, vol. 15, no. 2, pp. 16–20, 2007. [DOI](https://doi.org/10.1080/10724117.2007.11974738)
 
-[3] L. Wittgenstein, *Tractatus Logico-Philosophicus*, Kegan Paul, 1922.
+[3] I. J. Schoenberg, "Metric spaces and positive definite functions," *Transactions of the American Mathematical Society*, vol. 44, pp. 522–536, 1938. [DOI](https://doi.org/10.1090/S0002-9947-1938-1501980-0)
 
-[4] F. P. Ramsey, "Truth and Probability" (1926), in *The Foundations of Mathematics and Other Logical Essays*, Kegan Paul, 1931.
+[4] L. Wittgenstein, *Tractatus Logico-Philosophicus*, Kegan Paul, 1922.
+
+[5] F. P. Ramsey, "Truth and Probability" (1926), in *The Foundations of Mathematics and Other Logical Essays*, Kegan Paul, 1931.
