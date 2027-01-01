@@ -26,7 +26,7 @@ The probabilistic method often shows that an object exists without telling you w
 
 For the same reason, I am fond of arguments that only use fractions, because you can check them exactly, by hand or by computer, without rounding anything. Here are two that come from my own work.
 
-### Three correlations
+## Three correlations
 
 Take three materials A, B and C. Suppose the correlation is 0.9 between A and B, 0.9 between B and C, and 0.65 between A and C. This is a valid correlation matrix: its determinant is 21/2000, which is positive, and so are its smaller minors. In the language of [an earlier post]({% post_url 2026-12-24-the-shape-of-correlation %}), we are inside the elliptope.
 
@@ -36,7 +36,7 @@ Yet [the kernel we proposed in 2023]({% post_url 2026-12-26-teaching-gaussian-pr
 
 You need a logarithm to find the rule, but only a multiplication to see that it fails.
 
-### A distance without angles
+## A distance without angles
 
 In [another post]({% post_url 2026-12-24-a-triangle-inequality-in-one-line %}), I proved the triangle inequality for the chordal distance d using angles and sines. They can be avoided. Square the distance, and the roots disappear:
 
