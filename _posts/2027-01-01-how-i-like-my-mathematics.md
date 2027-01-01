@@ -46,4 +46,4 @@ What I build, I want others to be able to check.
 
 ---
 
-**Reference:** N. Wildberger, "A rational approach to trigonometry," *Math Horizons*, vol. 15, pp. 16–20, 2007.
+**Reference:** N. Wildberger, "A rational approach to trigonometry," *Math Horizons*, vol. 15, no. 2, pp. 16–20, 2007. [DOI](https://doi.org/10.1080/10724117.2007.11974738)
