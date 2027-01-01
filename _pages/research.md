@@ -178,7 +178,7 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
       <h2 class="h5 font-weight-bold mb-4 text-primary text-uppercase"><i class="fas fa-chart-line mr-2"></i> Expertise, Valorization &amp; Technology Transfer</h2>
       
       <!-- Scientific Event Organization (2-Column Grid) -->
-      <h3 class="h6 font-weight-bold mb-3 small text-muted text-uppercase">Scientific Event Organization</h3>
+      <h3 id="scientific-events" class="h6 font-weight-bold mb-3 small text-muted text-uppercase">Scientific Event Organization</h3>
       <div class="row small text-secondary mb-3">
         <div class="col-md-6 mb-3">
           <div class="pl-3 border-left border-primary h-100">
