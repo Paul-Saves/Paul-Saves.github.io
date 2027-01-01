@@ -10,15 +10,15 @@ next_post: a-triangle-inequality-in-one-line
 next_why: "The same distance, this time with angles."
 ---
 
-Mathematicians rarely state their tastes. Here are mine, Paul Saves. These are personal views, not results: they commit neither my coauthors nor my institutions. The two small proofs below are another matter, and anyone can check them.
+Mathematicians have tastes, and these are mine. What follows are the personal views of Paul Saves, not results: they commit neither my coauthors nor my institutions. The two small proofs below are another matter, and anyone can check them.
 
 I studied mathematical engineering and modelling at INSA. Above the teachers' whiteboard was a sentence usually attributed to John von Neumann: "In mathematics you don't understand things. You just get used to them." I think that is where it started: you get used to things by using them, computing them and building with them.
 
 **Problems first.** I start from a concrete question, and I want the answer to end up as software that others can use. Timothy Gowers described two cultures in mathematics: solving problems and building theories [1]. Both are needed. I belong to the first. My view of working across disciplines, in [Multi-, Pluri- or Interdisciplinary?]({% post_url 2026-12-24-multi-pluri-or-interdisciplinarity %}), starts from the same place.
 
-**Mathematics is collective.** Paul Erdős travelled from one coauthor to the next. My version: new journeys, new coauthors.
+**Mathematics is collective and international.** Paul Erdős travelled from country to country and wrote with about 500 coauthors. His ideas crossed fields too: the random graphs he studied with Alfréd Rényi are still a reference model for networks, and his probabilistic method is now a standard tool in computer science. My modest version: new journeys, new coauthors.
 
-**I prefer proofs that build.** An existence proof is just as certain as a construction, but it can tell us less. Erdős's probabilistic method is beautiful, and it often shows that an object exists without saying which one. When I can, I want the object itself.
+**I prefer proofs that build.** An existence proof is just as certain as a construction, but it can tell us less. The probabilistic method is beautiful, but it often shows that an object exists without saying which one. When I can, I want the object itself.
 
 **I prefer fractions to real numbers.** An argument that only uses fractions can be checked exactly, by hand or by computer, with no rounding. Here are two examples from this blog.
 
@@ -46,7 +46,7 @@ Since each s is the square of a distance d, the left side factors as in Heron's 
 
 <p class="text-center"><strong>(d₁ + d₂ + d₃)(−d₁ + d₂ + d₃)(d₁ − d₂ + d₃)(d₁ + d₂ − d₃) ≥ 0</strong></p>
 
-The last three factors add up in pairs to 2d₁, 2d₂ or 2d₃, so at most one of them can be negative, and then the product would be negative too. None is: this is the triangle inequality, with no sine in sight.
+The last three factors add up in pairs to 2d₁, 2d₂ or 2d₃, so at most one of them can be negative, and then the product would be negative too. None is: this is the triangle inequality, with no sine in sight. The identity itself only needs fractions; the square roots come back only to name the distances.
 
 ## Not dogmatic
 
