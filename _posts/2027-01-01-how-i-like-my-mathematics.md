@@ -32,7 +32,7 @@ Square the [chordal distance]({% post_url 2026-12-24-a-triangle-inequality-in-on
 
 <p class="text-center"><strong>s(a, b) = (a − b)² / ( (1 + a²)(1 + b²) )</strong></p>
 
-Norman Wildberger calls this the *spread* between two lines, here the lines of slopes a and b. If a and b are fractions, so is s. For three lines, the three spreads satisfy
+Norman Wildberger calls this the *spread* between two lines, here the lines of slopes a and b. I cite his work in my [Ph.D. thesis](https://hal.science/tel-04439128), where this algebraic distance makes a kernel numerically more stable. If a and b are fractions, so is s. For three lines, the three spreads satisfy
 
 <p class="text-center"><strong>(s₁ + s₂ + s₃)² − 2(s₁² + s₂² + s₃²) = 4 s₁s₂s₃ ≥ 0</strong></p>
 
@@ -46,4 +46,4 @@ What I build, I want others to be able to check.
 
 ---
 
-**Reference:** N. J. Wildberger, *Divine Proportions: Rational Trigonometry to Universal Geometry*, Wild Egg, 2005.
+**Reference:** N. Wildberger, "A rational approach to trigonometry," *Math Horizons*, vol. 15, pp. 16–20, 2007.
