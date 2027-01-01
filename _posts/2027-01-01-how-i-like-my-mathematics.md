@@ -5,60 +5,64 @@ author: Paul Saves
 about_work: "Personal note"
 section: Epistemology and Open Science
 date: 2027-01-01 12:00:00 +0100
-description: "My own views: problems first, proofs that build, and fractions whenever possible: a few personal preferences, with two small examples."
+description: "Concrete problems, proofs that build something, and fractions whenever I can get away with them. A personal note, with two small proofs."
 next_post: a-triangle-inequality-in-one-line
 next_why: "The same distance, this time with angles."
 ---
 
-Mathematicians have tastes, and these are mine. What follows are the personal views of Paul Saves, not results: they commit neither my coauthors nor my institutions. The two small proofs below are another matter, and anyone can check them.
+When I was studying mathematical engineering at INSA, there was a sentence written above the teachers' whiteboard: "In mathematics you don't understand things. You just get used to them." It is usually attributed to John von Neumann, and it has stayed with me. I got used to mathematics by computing with it and building things with it, and that has shaped what I like and what I don't.
 
-I studied mathematical engineering and modelling at INSA. Above the teachers' whiteboard was a sentence usually attributed to John von Neumann: "In mathematics you don't understand things. You just get used to them." I think that is where it started: you get used to things by using them, computing them and building with them.
+This post is about those tastes. They are only mine, and plenty of excellent mathematicians, including some of my coauthors, would disagree.
 
-**Problems first.** I start from a concrete question, and I want the answer to end up as software that others can use. Timothy Gowers described two cultures in mathematics: solving problems and building theories [1]. Both are needed. I belong to the first. My view of working across disciplines, in [Multi-, Pluri- or Interdisciplinary?]({% post_url 2026-12-24-multi-pluri-or-interdisciplinarity %}), starts from the same place.
+## Problems, and people
 
-**Mathematics is collective and international.** Paul Erdős travelled from country to country and wrote with about 500 coauthors. His ideas crossed fields too: the random graphs he studied with Alfréd Rényi are still a reference model for networks, and his probabilistic method is now a standard tool in computer science. My modest version: new journeys, new coauthors.
+Timothy Gowers once described two cultures in mathematics: some people solve problems, others build theories [1]. We need both, but I am clearly in the first group. I like to start from a concrete question, often [from another discipline]({% post_url 2026-12-24-multi-pluri-or-interdisciplinarity %}), and to end with software that someone else can use.
 
-**I prefer proofs that build.** An existence proof is just as certain as a construction, but it can tell us less. The probabilistic method is beautiful, but it often shows that an object exists without saying which one. When I can, I want the object itself.
+I also like doing mathematics with other people. Paul Erdős is the great example: he spent his life travelling from country to country and wrote with about 500 coauthors. His ideas travelled as well. The random graphs he studied with Alfréd Rényi are still a reference model for networks, and his probabilistic method is now a standard tool in computer science. On a much smaller scale, I try to follow the same rule: new journeys, new coauthors.
 
-**I prefer fractions to real numbers.** An argument that only uses fractions can be checked exactly, by hand or by computer, with no rounding. Here are two examples from this blog.
+## Proofs that build something
 
-## Three correlations
+The probabilistic method often shows that an object exists without telling you which one. It is a beautiful trick, and the proof is as certain as any other. Still, it leaves me a little hungry: when I can, I want to hold the object itself.
 
-Take three materials A, B and C, with correlations A–B = B–C = 0.9 and A–C = 0.65. They form a valid correlation matrix: its determinant is 21/2000, which is positive, and so are its smaller minors. In the language of [The Shape of Correlation]({% post_url 2026-12-24-the-shape-of-correlation %}), this point lies inside the elliptope.
+For the same reason, I am fond of arguments that only use fractions, because you can check them exactly, by hand or by computer, without rounding anything. Here are two that come from my own work.
 
-Yet [our categorical kernel]({% post_url 2026-12-26-teaching-gaussian-processes-about-categories %}) cannot produce it. In that kernel, √(−log R) is a distance, so the triangle inequality forces the correlation A–C to be at least 0.9⁴. And
+### Three correlations
+
+Take three materials A, B and C. Suppose the correlation is 0.9 between A and B, 0.9 between B and C, and 0.65 between A and C. This is a valid correlation matrix: its determinant is 21/2000, which is positive, and so are its smaller minors. In the language of [an earlier post]({% post_url 2026-12-24-the-shape-of-correlation %}), we are inside the elliptope.
+
+Yet [the kernel we proposed in 2023]({% post_url 2026-12-26-teaching-gaussian-processes-about-categories %}) can never produce these three numbers. In that kernel, √(−log R) is a distance, so the triangle inequality forces the correlation between A and C to be at least 0.9⁴. Unfortunately,
 
 <p class="text-center"><strong>0.65 &lt; 0.9⁴ = 0.6561</strong></p>
 
-The general rule needs a logarithm. The final check only needs fractions.
+You need a logarithm to find the rule, but only a multiplication to see that it fails.
 
-## A distance without angles
+### A distance without angles
 
-Square the [chordal distance]({% post_url 2026-12-24-a-triangle-inequality-in-one-line %}) d between two numbers and the roots disappear:
+In [another post]({% post_url 2026-12-24-a-triangle-inequality-in-one-line %}), I proved the triangle inequality for the chordal distance d using angles and sines. They can be avoided. Square the distance, and the roots disappear:
 
 <p class="text-center"><strong>s(a, b) = d(a, b)² = (a − b)² / ( (1 + a²)(1 + b²) )</strong></p>
 
-Norman Wildberger calls this the *spread* between two lines [2], here the lines of slopes a and b. I cite his work in my [Ph.D. thesis](https://hal.science/tel-04439128), where this algebraic distance makes a kernel numerically more stable. If a and b are fractions, so is s. For three lines, the three spreads satisfy
+Norman Wildberger calls this quantity the *spread* between two lines, here the lines of slopes a and b [2]. I came across his work during [my Ph.D.](https://hal.science/tel-04439128), where this distance made one of our kernels numerically more stable. If a and b are fractions, so is s, and for any three lines the spreads satisfy
 
 <p class="text-center"><strong>(s₁ + s₂ + s₃)² − 2(s₁² + s₂² + s₃²) = 4 s₁s₂s₃ ≥ 0</strong></p>
 
-Since each s is the square of a distance d, the left side factors as in Heron's formula:
+Now write each s as d². The left side factors, exactly as in Heron's formula for the area of a triangle:
 
 <p class="text-center"><strong>(d₁ + d₂ + d₃)(−d₁ + d₂ + d₃)(d₁ − d₂ + d₃)(d₁ + d₂ − d₃) ≥ 0</strong></p>
 
-The last three factors add up in pairs to 2d₁, 2d₂ or 2d₃, so at most one of them can be negative, and then the product would be negative too. None is: this is the triangle inequality, with no sine in sight. The identity itself only needs fractions; the square roots come back only to name the distances.
+Any two of the last three factors add up to 2d₁, 2d₂ or 2d₃, so at most one of them can be negative. If one were, the whole product would be negative, which it is not. So all three are non-negative, and that is the triangle inequality.
 
-## Probability measures what we do not know
+## What probability is for
 
-"Only in default of certainty do we need probability," wrote Ludwig Wittgenstein in the *Tractatus* [3, 5.156]. Frank Ramsey went further: probability is a degree of belief, and beliefs must be coherent [4].
+"Only in default of certainty do we need probability," wrote Ludwig Wittgenstein in the *Tractatus* [3, 5.156]. A few years later, Frank Ramsey described probability as a degree of belief, with one requirement: our beliefs must be consistent with each other [4].
 
-This is how I read a Gaussian process. A deterministic simulator always returns the same answer; the uncertainty is ours, and it shrinks as we learn. The same Ramsey gave his name to the numbers behind Erdős's most famous probabilistic proof.
+I think of Gaussian processes in that way. Run a deterministic simulator twice and you get the same answer twice, so there is nothing random about it. The uncertainty is in our heads, and it shrinks as we run more simulations. Ramsey, by the way, is also the Ramsey of Ramsey numbers, the subject of Erdős's most famous probabilistic proof.
 
-## Not dogmatic
+## In practice
 
-My own models use exponentials, square roots and Gaussian processes, which leave the fractions at once. I also use classical logic without remorse. So I am a constructivist by taste, not by doctrine, and a finitist in practice: real numbers are fine, as long as I can compute them and control the error.
+None of this is a doctrine. I use exponentials, square roots and classical logic every day, and a Gaussian process leaves the world of fractions at the first step. Real numbers are fine with me, as long as I can compute them and keep the error under control.
 
-What I build, I want others to be able to check. For a proof, that can mean a computer verification. For data and code, it means more than putting them online, as I discuss in [Open Is Not Enough]({% post_url 2026-12-24-open-is-not-enough %}).
+What I care about most is that other people can check what I do. Sometimes that means a proof verified by a computer. More often it means sharing data and code that others can really use, which is [harder than it sounds]({% post_url 2026-12-24-open-is-not-enough %}).
 
 ---
 
