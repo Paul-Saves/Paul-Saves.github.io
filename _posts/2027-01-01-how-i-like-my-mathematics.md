@@ -48,6 +48,12 @@ Since each s is the square of a distance d, the left side factors as in Heron's 
 
 The last three factors add up in pairs to 2d₁, 2d₂ or 2d₃, so at most one of them can be negative, and then the product would be negative too. None is: this is the triangle inequality, with no sine in sight. The identity itself only needs fractions; the square roots come back only to name the distances.
 
+## Probability measures what we do not know
+
+"Only in default of certainty do we need probability," wrote Ludwig Wittgenstein in the *Tractatus* [3, 5.156]. Frank Ramsey went further: probability is a degree of belief, and beliefs must be coherent [4].
+
+This is how I read a Gaussian process. A deterministic simulator always returns the same answer; the uncertainty is ours, and it shrinks as we learn. The same Ramsey gave his name to the numbers behind Erdős's most famous probabilistic proof.
+
 ## Not dogmatic
 
 My own models use exponentials, square roots and Gaussian processes, which leave the fractions at once. I also use classical logic without remorse. So I am a constructivist by taste, not by doctrine, and a finitist in practice: real numbers are fine, as long as I can compute them and control the error.
@@ -61,3 +67,7 @@ What I build, I want others to be able to check. For a proof, that can mean a co
 [1] W. T. Gowers, "The two cultures of mathematics," in *Mathematics: Frontiers and Perspectives*, American Mathematical Society, 2000.
 
 [2] N. Wildberger, "A rational approach to trigonometry," *Math Horizons*, vol. 15, no. 2, pp. 16–20, 2007. [DOI](https://doi.org/10.1080/10724117.2007.11974738)
+
+[3] L. Wittgenstein, *Tractatus Logico-Philosophicus*, Kegan Paul, 1922.
+
+[4] F. P. Ramsey, "Truth and Probability" (1926), in *The Foundations of Mathematics and Other Logical Essays*, Kegan Paul, 1931.
