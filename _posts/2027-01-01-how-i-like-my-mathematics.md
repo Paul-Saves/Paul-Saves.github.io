@@ -12,7 +12,7 @@ next_why: "The same distance, this time with angles."
 
 When I was studying mathematical engineering at INSA, there was a sentence written above the teachers' whiteboard: "In mathematics you don't understand things. You just get used to them." It is usually attributed to John von Neumann, and it has stayed with me. I got used to mathematics by computing with it and building things with it, and that has shaped what I like and what I don't.
 
-This post is about those tastes. They are only mine, and plenty of excellent mathematicians, including some of my coauthors, would disagree.
+This post is about those tastes. They are only mine, and plenty of excellent mathematicians would disagree.
 
 ## Problems, and people
 
