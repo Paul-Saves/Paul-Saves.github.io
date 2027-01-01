@@ -17,9 +17,9 @@ This note is about those tastes. They are only mine, and plenty of excellent mat
 
 ## Problems, and people
 
-Timothy Gowers once described two cultures in mathematics: problem-solvers and theory-builders [1]. Mathematics needs both, but I clearly belong to the first group. I like to start from a concrete question — often [at the border between disciplines]({% post_url 2026-12-24-multi-pluri-or-interdisciplinarity %}), whether designing greener aircraft, simulating [industrial symbiosis markets]({% post_url 2026-12-24-when-waste-finds-a-buyer %}), or testing [rules for learning agents]({% post_url 2026-12-24-do-agents-follow-the-rules-we-write %}) — and to end with software that someone else can actually run.
+Timothy Gowers once described two cultures in mathematics: problem-solvers and theory-builders [1]. Mathematics needs both, but I clearly belong to the first group. I like to start from a concrete question, often [at the border between disciplines]({% post_url 2026-12-24-multi-pluri-or-interdisciplinarity %}), such as simulating [industrial symbiosis markets]({% post_url 2026-12-24-when-waste-finds-a-buyer %}), or testing [rules for learning agents]({% post_url 2026-12-24-do-agents-follow-the-rules-we-write %}). And I like to end with software that someone else can actually run.
 
-Working on concrete questions across fields also means doing mathematics with other people. Paul Erdős is the great archetype: living by the motto "another roof, another proof", he travelled continuously and wrote with roughly 500 coauthors. His ideas travelled just as far — from the random graphs he studied with Alfréd Rényi to his probabilistic method, now a staple of computer science. On a much smaller scale, I try to follow the same rule: new journeys, new coauthors.
+Working on concrete questions across fields also means doing mathematics with other people. Paul Erdős is the great archetype: living by the motto "another roof, another proof", he travelled continuously and wrote with roughly 500 coauthors. His ideas travelled just as far, from the random graphs he studied with Alfréd Rényi to his probabilistic method, now a staple of computer science. On a much smaller scale, I try to follow the same rule: new journeys, new coauthors.
 
 Yet it is precisely Erdős's probabilistic method that brings out my second instinct about mathematics.
 
@@ -27,7 +27,7 @@ Yet it is precisely Erdős's probabilistic method that brings out my second inst
 
 The probabilistic method often proves that an object exists without putting it in your hands. It is a brilliant idea, and the proof is as certain as any other. Still, it leaves me slightly hungry: whenever I can, I want a construction I can compute with.
 
-That is also why Norman Wildberger's work [2] has made me think a great deal. Even without adopting his philosophical rejection of the real numbers, the question he asks is deeply refreshing for an applied mathematician: *how far can we push geometry and algebra using only exact rational arithmetic, before calling on square roots, angles, or transcendental functions?* When an argument stays in the world of fractions, you can check every step exactly — by hand or by computer — without rounding anything.
+That is also why Norman Wildberger's work [2] has made me think a great deal. I do not share his rejection of the real numbers, but it raises a refreshing question for an applied mathematician: *how far can we push geometry and algebra using only exact rational arithmetic, before calling on square roots, angles, or transcendental functions?* When an argument stays in the world of fractions, you can check every step exactly, by hand or by computer, without rounding anything.
 
 Two small proofs from my own work show what happens when you follow that instinct.
 
@@ -51,7 +51,7 @@ Following Wildberger's *rational trigonometry* [2], both the angles and the squa
 
 <p class="text-center"><strong>s(a, b) = d(a, b)² = (a − b)² / ( (1 + a²)(1 + b²) )</strong></p>
 
-Wildberger calls this quantity the *spread* between two lines — here, the lines of slopes a and b. I came across his work during [my Ph.D.](https://hal.science/tel-04439128), where thinking through this rational form made one of our kernels numerically cleaner and more stable. If a and b are fractions, so is s, and a direct algebraic expansion gives the *triple spread identity* for any three lines:
+Wildberger calls this quantity the *spread* between two lines, here the lines of slopes a and b. I came across his work during [my Ph.D.](https://hal.science/tel-04439128), where this algebraic distance made one of our kernels numerically more stable. If a and b are fractions, so is s, and a direct algebraic expansion gives the *triple spread identity* for any three lines:
 
 <p class="text-center"><strong>(s₁ + s₂ + s₃)² − 2(s₁² + s₂² + s₃²) = 4 s₁s₂s₃ ≥ 0</strong></p>
 
@@ -59,23 +59,23 @@ Write each s as d², and the left-hand side factors exactly like Heron's formula
 
 <p class="text-center"><strong>(d₁ + d₂ + d₃)(−d₁ + d₂ + d₃)(d₁ − d₂ + d₃)(d₁ + d₂ − d₃) ≥ 0</strong></p>
 
-Any two of the last three factors add up to 2d₁, 2d₂ or 2d₃, which are non-negative. If one of them were negative, the other three factors (including d₁ + d₂ + d₃) would all be strictly positive, making the product strictly negative — which it is not. So all three are non-negative, and that is the triangle inequality, without ever drawing an angle.
+Any two of the last three factors add up to 2d₁, 2d₂ or 2d₃, which are non-negative. If one of them were negative, the other three factors (including d₁ + d₂ + d₃) would all be strictly positive, making the product strictly negative, which it is not. So all three are non-negative, and that is the triangle inequality, without ever drawing an angle.
 
 Both of these examples arose while building Gaussian processes — which raises a natural question: why does someone drawn to exact, deterministic constructions spend so much time on probability?
 
 ## What probability is for
 
-"Only in default of certainty do we need probability," wrote Ludwig Wittgenstein in the *Tractatus* [3, 5.156]. A few years later, Frank Ramsey — who had helped translate the *Tractatus* into English as a teenager — defined probability as a degree of belief, subject to one demand: our beliefs must be consistent with one another [4].
+"Only in default of certainty do we need probability," wrote Ludwig Wittgenstein in the *Tractatus* [3, 5.156]. A few years later, Frank Ramsey, who had helped translate the *Tractatus* into English as a teenager, defined probability as a degree of belief, subject to one demand: our beliefs must be consistent with one another [4].
 
 That is exactly how I think about Gaussian processes. Run a deterministic simulator twice and you get the same answer twice; nothing in the underlying system is random. The uncertainty lives in our incomplete knowledge of a slow simulator, and it shrinks as we run more evaluations.
 
-And the thread loops neatly back to where we started: this is the same Frank Ramsey of Ramsey numbers — the stage for Erdős's most famous probabilistic proof.
+He is also the Ramsey of Ramsey numbers, the subject of Erdős's most famous probabilistic proof.
 
 ## In practice: mathematics others can check
 
 None of these tastes is a doctrine. I use exponentials, square roots and classical logic every day, and a Gaussian process leaves the world of fractions on its very first line. Real numbers are fine with me, as long as I can compute them and keep the approximation error under control.
 
-What ties all of these threads together — concrete problems, constructive arguments, exact checks, coherent uncertainty — is one simple requirement: other people should be able to verify what I did. Sometimes that means a [machine-checked proof in Lean 4]({% post_url 2026-12-24-a-triangle-inequality-in-one-line %}), sometimes a one-line counterexample like `0.65 < 0.6561`, and most often sharing code and data that others can genuinely reuse — which, as six disciplines reminded us in Toulouse, is [much harder than simply putting files online]({% post_url 2026-12-24-open-is-not-enough %}).
+What ties all this together is one simple requirement: other people should be able to check what I did. Sometimes that means a [machine-checked proof in Lean 4]({% post_url 2026-12-24-a-triangle-inequality-in-one-line %}), sometimes a one-line counterexample like `0.65 < 0.6561`, and most often sharing code and data that others can genuinely reuse. As six disciplines reminded us in Toulouse, that is [much harder than putting files online]({% post_url 2026-12-24-open-is-not-enough %}).
 
 ---
 

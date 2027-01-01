@@ -17,7 +17,7 @@ description: "Short, accessible articles by Dr. Paul Saves on mathematics, epist
 {% for post in featured_posts %}
 <article class="card border-0 bg-light shadow-sm" style="border-left: 4px solid var(--ieee-blue) !important;">
   <div class="card-body py-3">
-    <p class="x-small text-uppercase text-primary font-weight-bold mb-1" style="letter-spacing: 0.5px;">Start Here &middot; Overview</p>
+    <p class="x-small text-uppercase text-primary font-weight-bold mb-1" style="letter-spacing: 0.5px;">Start Here &middot; Personal note</p>
     <h2 class="h5 font-weight-bold mb-1"><a href="{{ post.url | relative_url }}" class="text-dark text-underline-hover">{{ post.title }}</a></h2>
     <p class="small text-secondary mb-2">{{ post.description }}</p>
     <a href="{{ post.url | relative_url }}" class="small font-weight-bold text-primary">Read the note &rarr;</a>
