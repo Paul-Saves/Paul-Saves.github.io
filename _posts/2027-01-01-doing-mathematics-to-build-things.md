@@ -29,6 +29,8 @@ The probabilistic method often proves that an object exists without putting it i
 
 That is also why Norman Wildberger's work [2] has made me think a great deal. I do not share his rejection of the real numbers, but it raises a refreshing question for an applied mathematician: *how far can we push geometry and algebra using only exact rational arithmetic, before calling on square roots, angles, or transcendental functions?* When an argument stays in the world of fractions, you can check every step exactly, by hand or by computer, without rounding anything.
 
+Working with computers makes this more than a matter of taste. A computer does not handle real numbers: it has a finite set of floating-point numbers, all of them fractions, and it rounds after almost every operation. The usual rules of algebra do not survive. In standard double precision, (0.1 + 0.2) + 0.3 and 0.1 + (0.2 + 0.3) give two different results. So a correlation matrix that is valid on paper can stop being valid once it is computed, and I like to know which parts of an argument do not depend on rounding.
+
 Two small proofs from my own work show what happens when you follow that instinct.
 
 ## Three correlations, checked by one multiplication
