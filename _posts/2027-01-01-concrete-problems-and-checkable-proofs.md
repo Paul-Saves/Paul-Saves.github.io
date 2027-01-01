@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Another Roof, Another Proof: How I Like My Mathematics"
+title: "Concrete Problems and Checkable Proofs"
 author: Paul Saves
 about_work: "Personal note"
 section: Epistemology and Open Science
@@ -42,7 +42,7 @@ In [another post]({% post_url 2026-12-24-a-triangle-inequality-in-one-line %}), 
 
 <p class="text-center"><strong>s(a, b) = d(a, b)² = (a − b)² / ( (1 + a²)(1 + b²) )</strong></p>
 
-Norman Wildberger calls this quantity the *spread* between two lines, here the lines of slopes a and b [2]. I came across his work during [my Ph.D.](https://hal.science/tel-04439128), where this distance made one of our kernels numerically more stable. If a and b are fractions, so is s, and for any three lines the spreads satisfy
+Norman Wildberger calls this quantity the *spread* between two lines, here the lines of slopes a and b [2]. I came across his work during [my Ph.D.](https://hal.science/tel-04439128), where this distance made one of our kernels numerically more stable. If a and b are fractions, so is s, and a direct algebraic expansion gives the *triple spread identity* for any three lines:
 
 <p class="text-center"><strong>(s₁ + s₂ + s₃)² − 2(s₁² + s₂² + s₃²) = 4 s₁s₂s₃ ≥ 0</strong></p>
 
@@ -50,7 +50,7 @@ Now write each s as d². The left side factors, exactly as in Heron's formula fo
 
 <p class="text-center"><strong>(d₁ + d₂ + d₃)(−d₁ + d₂ + d₃)(d₁ − d₂ + d₃)(d₁ + d₂ − d₃) ≥ 0</strong></p>
 
-Any two of the last three factors add up to 2d₁, 2d₂ or 2d₃, so at most one of them can be negative. If one were, the whole product would be negative, which it is not. So all three are non-negative, and that is the triangle inequality.
+Any two of the last three factors add up to 2d₁, 2d₂ or 2d₃, which are non-negative. If one of them were negative, the other three factors (including d₁ + d₂ + d₃) would all be strictly positive, making the product strictly negative — which it is not. So all three are non-negative, and that is the triangle inequality.
 
 ## What probability is for
 
