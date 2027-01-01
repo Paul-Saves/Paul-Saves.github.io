@@ -4,6 +4,7 @@ title: "Doing Mathematics to Build Things"
 author: Paul Saves
 about_work: "Personal note"
 section: Epistemology and Open Science
+featured: true
 date: 2027-01-01 12:00:00 +0100
 description: "Concrete problems, constructive proofs, exact arithmetic, and why probability belongs in deterministic simulations. A personal note tying together several threads of this blog."
 next_post: a-triangle-inequality-in-one-line
