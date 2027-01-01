@@ -44,7 +44,7 @@ Since α − β = (α − γ) + (γ − β), all we need is that &#124;sin(u + v
 
 <p class="text-center"><strong>|sin(u + v)| = |sin u · cos v + cos u · sin v| ≤ |sin u| + |sin v|</strong></p>
 
-because a cosine never exceeds 1 in absolute value. That is the whole proof.
+because a cosine never exceeds 1 in absolute value. That is the whole proof. (There is also [a proof without angles]({% post_url 2027-01-01-how-i-like-my-mathematics %}).)
 
 ## Asking a computer to check it
 
