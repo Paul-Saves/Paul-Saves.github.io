@@ -12,6 +12,8 @@ next_why: "The same distance, this time with angles."
 
 Mathematicians rarely state their tastes. Here are mine, Paul Saves. These are personal views, not results: they commit neither my coauthors nor my institutions. The two small proofs below are another matter, and anyone can check them.
 
+I studied mathematical engineering and modelling at INSA. Above the teachers' whiteboard was a sentence usually attributed to John von Neumann: "In mathematics you don't understand things. You just get used to them." I think that is where it started: you get used to things by using them, computing them and building with them.
+
 **Problems first.** I start from a concrete question, and I want the answer to end up as software that others can use. Timothy Gowers described two cultures in mathematics: solving problems and building theories [1]. Both are needed. I belong to the first. My view of working across disciplines, in [Multi-, Pluri- or Interdisciplinary?]({% post_url 2026-12-24-multi-pluri-or-interdisciplinarity %}), starts from the same place.
 
 **Mathematics is collective.** Paul Erdős travelled from one coauthor to the next. My version: new journeys, new coauthors.
