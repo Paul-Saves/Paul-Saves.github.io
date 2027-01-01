@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Concrete Problems and Checkable Proofs"
+title: "Doing Mathematics to Build Things"
 author: Paul Saves
 about_work: "Personal note"
 section: Epistemology and Open Science
