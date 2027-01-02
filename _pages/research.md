@@ -233,6 +233,18 @@ description: "Research agenda, projects (British Council, FRINDO-CLIMAI, ANR MIM
       </p>
 
       <div class="small border-top">
+        <!-- Jan 2027 L'Opinion year in review -->
+        <div class="d-flex flex-column flex-md-row py-2 border-bottom">
+          <div class="mr-md-4 mb-1 mb-md-0 flex-shrink-0" style="width: 225px;">
+            <span class="text-primary font-weight-bold mr-1">Jan. 2027</span>
+            <span class="text-dark font-weight-bold">&middot; L'Opinion Indépendante</span>
+          </div>
+          <div>
+            <a href="https://lopinion.com/articles/actualite/36706_toulouse-dix-avancees-scientifiques-marque-annee-2026" target="_blank" rel="noopener noreferrer" class="text-dark font-weight-bold text-underline-hover">« Toulouse : les dix avancées scientifiques qui ont marqué l'année 2026 »</a>
+            <span class="text-muted x-small ml-1">(Year in review, awards section: Grand Prix Pierre de Fermat &amp; IDA Frontier Prize)</span>
+          </div>
+        </div>
+
         <!-- Row 1: Dec 2026 L'Opinion Portrait + Prix Fermat -->
         <div class="d-flex flex-column flex-md-row py-2 border-bottom">
           <div class="mr-md-4 mb-1 mb-md-0 flex-shrink-0" style="width: 225px;">
